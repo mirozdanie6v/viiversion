@@ -26,6 +26,22 @@ The review covered the 16 public repositories present at the start of the audit,
 
 These links are point-in-time evidence. Current status is available in each repository's Actions tab.
 
+## Prepared verification fixes
+
+All three fixes passed their existing GitHub pull-request CI workflows:
+
+- [MAX TOUR #13](https://github.com/mirozdanie6v/MAX-TOUR/pull/13) — pinned patched Zod 4.6.7; [CI passed](https://github.com/mirozdanie6v/MAX-TOUR/actions/runs/46296892853). Local typecheck, 25 tests, build and production dependency audit passed. Development-dependency advisories remain a separate maintenance task.
+- [UNIQ #26](https://github.com/mirozdanie6v/uniq-smart-rent/pull/26) — portable build/lint scripts, explicit third-party isolation in local smoke, and an observable readiness wait for translations; [CI passed](https://github.com/mirozdanie6v/uniq-smart-rent/actions/runs/46296896776). Local 17 unit tests, smoke and E2E across eight viewport sizes/five languages passed.
+- [Clinic Framework #20](https://github.com/mirozdanie6v/clinic_template/pull/20) — normalize CRLF before matching generator markers; [CI passed](https://github.com/mirozdanie6v/clinic_template/actions/runs/46296890018). Local manual-fixture generation passed.
+
+These changes are not merged. Main-branch badges intentionally continue to show main's existing result. Merging can trigger live deployment workflows; release acceptance must account for the project's active deployment variant and cloud connections.
+
+## Final public presentation checks
+
+The published Profile README was checked without authentication at 1440 px and 390 px, with both light and dark system color schemes. Photographs and banner loaded, the business contact and all six project links were present, and no document-level horizontal overflow was detected. A narrow-screen project table was replaced with a list after visual inspection.
+
+The eight updated repository README pages returned HTTP 200, with no broken README images detected. Existing Mermaid frames were present in the seven technical README pages. A separate HTTP pass over **74 unique non-example README URLs** returned HTTP 200 for all 74. These checks do not verify every route, external anchor or behavior behind a link.
+
 ## Security and disclosure review
 
 Gitleaks **v8.30.1**, downloaded from its official release with SHA-256 verification, scanned the reachable history using `git --log-opts=--all` and fully redacted output. It raised **85 findings across eight repositories** before triage. Detection counts are not vulnerability counts.
