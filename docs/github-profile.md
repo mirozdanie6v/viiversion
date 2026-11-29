@@ -8,14 +8,17 @@ We are **Dmitrii Vladimirov and Olga Nogtich**. We build digital products and co
 
 ## Selected engineering work
 
-| Project | What you can inspect | Status / demonstration |
-| --- | --- | --- |
-| **[AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld)** | Vehicle catalog, Telegram workflows, Node.js, YDB and Yandex Cloud | Commercial client project · [Open application](https://awgcars.ru/) |
-| **[MAX TOUR](https://github.com/mirozdanie6v/MAX-TOUR)** | Travel booking, customer and operational workflows, Worker APIs and D1 | Interactive demo · [Open application](https://max-tour.viiversion.com/) |
-| **[UNIQ Smart Rent](https://github.com/mirozdanie6v/uniq-smart-rent)** | Rental catalog, tariff estimates and multilingual customer/team views | Working demo · [Open application](https://uniq-smart-rent.mirozdanie6v.workers.dev/) |
-| **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** | Scenario engine, Playwright recording, editorial pipeline, FFmpeg, REST/MCP | Engineering toolkit · [Run locally](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio#quick-start) |
-| **[Clinic Framework](https://github.com/mirozdanie6v/clinic_template)** | Client passports, source adapters and generated application data | Reusable framework · [Implementation guide](https://github.com/mirozdanie6v/clinic_template#client-passport) |
-| **[VIIVERSION](https://github.com/mirozdanie6v/viiversion)** | Detailed case studies, engineering standards and corporate website source | [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) |
+- **[AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld)** — Vehicle catalog, Telegram workflows, Node.js, YDB and Yandex Cloud. Commercial client project · [Open application](https://awgcars.ru/).
+
+- **[MAX TOUR](https://github.com/mirozdanie6v/MAX-TOUR)** — Travel booking, customer and operational workflows, Worker APIs and D1. Interactive demo · [Open application](https://max-tour.viiversion.com/).
+
+- **[UNIQ Smart Rent](https://github.com/mirozdanie6v/uniq-smart-rent)** — Rental catalog, tariff estimates and multilingual customer/team views. Working demo · [Open application](https://uniq-smart-rent.mirozdanie6v.workers.dev/).
+
+- **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — Scenario engine, Playwright recording, editorial pipeline, FFmpeg, REST/MCP. Engineering toolkit · [Run locally](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio#quick-start).
+
+- **[Clinic Framework](https://github.com/mirozdanie6v/clinic_template)** — Client passports, source adapters and generated application data. Reusable framework · [Implementation guide](https://github.com/mirozdanie6v/clinic_template#client-passport).
+
+- **[VIIVERSION](https://github.com/mirozdanie6v/viiversion)** — Detailed case studies, engineering standards and corporate website source. [Engineering portfolio](https://github.com/mirozdanie6v/viiversion).
 
 Demo interfaces may include simulated payments, public role switches or browser-local data. Each repository documents its scope, source branch and integration limits.
 
