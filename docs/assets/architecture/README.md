@@ -7,7 +7,10 @@ Static PNG delivery preserves readable intrinsic dimensions when GitHub's embedd
 To regenerate with Mermaid CLI and an installed Chromium:
 
 ```bash
-mmdc -i autoworld.mmd -o autoworld.svg -b '#ffffff'
+mmdc -i autoworld.mmd -o autoworld.svg -c render-config.json -b '#ffffff'
+mmdc -i autoworld.mmd -o autoworld.png -c render-config.json -b '#ffffff' -s 2
 ```
 
 Keep a readable fixed background and verify label visibility in both GitHub themes after updating the source.
+
+The configuration uses root-level `htmlLabels: false` so SVG labels remain portable. See the [official Mermaid configuration schema](https://mermaid.js.org/config/schema-docs/config). Generate PNG directly with Mermaid CLI/Chromium to preserve text spacing and the opaque background.
