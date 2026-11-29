@@ -1,55 +1,106 @@
-# VIIVERSION
+[![VIIVERSION — Engineering and product development](https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/github-banner.svg)](https://viiversion.com/)
 
-**Engineering & product development | Systems architecture | AI & automation**
+# VIIVERSION | Engineering & product development
 
-We design and build digital products, integrate existing business systems, and develop automation that connects customer-facing applications with operational workflows.
+We build digital products and connect them to the systems businesses already use. From customer-facing web and messaging applications to backend services, enterprise integrations and AI-enabled workflows.
 
-[Website](https://viiversion.com/) · [Russian website](https://ru.viiversion.com/) · [Contact](mailto:info@viiversion.com)
+[**Company website**](https://viiversion.com/) · [**Русская версия**](https://ru.viiversion.com/) · [**Contact the team**](mailto:info@viiversion.com)
+
+## Selected work
+
+### AutoWorld Georgia — automotive sales platform
+
+**Commercial client project** · Telegram Mini App · Backend & cloud integration
+
+Vehicle catalog, customer enquiries and sales workflows integrated with Telegram. The backend uses Node.js, Yandex Serverless Containers, YDB Serverless and object storage.
+
+<p><a href="https://awgcars.ru/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/autoworld-georgia.svg" width="520" alt="Illustrated flow from Telegram channel to bot and AutoWorld application"></a></p>
+
+*Illustrated channel-to-application flow.*
+
+[Open product](https://awgcars.ru/) · [Telegram bot](https://t.me/AutoWorld_Georgia_bot) · [Technical repository](https://github.com/mirozdanie6v/autoworld)
+
+### MAX TOUR — travel sales and operations
+
+**Full-stack interactive demo** · React · TypeScript · Cloudflare Workers & D1
+
+Tour catalog, booking, server-side pricing, isolated demo sessions and connected customer, manager, administrator and owner workflows. Real database persistence in the demo; live payment and production staff authorization are not connected.
+
+<p><a href="https://max-tour.viiversion.com/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/max-tour.webp" width="660" alt="MAX TOUR product screenshot"></a></p>
+
+[Open interactive demo](https://max-tour.viiversion.com/) · [Technical repository](https://github.com/mirozdanie6v/MAX-TOUR)
+
+### UNIQ Smart Rent — rental operations
+
+**Working demo** · TypeScript · Cloudflare · Multilingual UX
+
+Vehicle catalog, pricing estimates, booking lifecycle and role-specific views for customers, staff and owners. Live availability and operational integrations require business data and configuration.
+
+<p><a href="https://uniq-smart-rent.mirozdanie6v.workers.dev/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/uniq-smart-rent.webp" width="660" alt="UNIQ Smart Rent product screenshot"></a></p>
+
+[Open interactive demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Technical repository](https://github.com/mirozdanie6v/uniq-smart-rent)
+
+### More engineering work
+
+- **[VIIVERSION Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — AI-assisted scenario generation, browser automation, editorial pipeline, video rendering and REST/MCP service interfaces.
+- **[Clinic application framework](https://github.com/mirozdanie6v/clinic_template)** — reusable client configuration, data adapters and shared runtime model for customer applications and operational systems.
+- **[PET NIKA](https://github.com/mirozdanie6v/pet-nika)** — interactive veterinary prototype with customer accounts, pet profiles, bookings and administration. [Open prototype](https://pet-nika.viiversion.com/).
 
 ## Engineering capabilities
 
-| Area | Focus |
+| Discipline | Technologies and systems |
 | --- | --- |
-| Product engineering | Web applications, Telegram Mini Apps, customer portals, operational dashboards |
-| Systems integration | REST APIs, webhooks, CRM integrations, data synchronization |
-| AI engineering | AI assistants, tool-enabled agents, Model Context Protocol (MCP), workflow orchestration |
-| Backend & infrastructure | TypeScript, Python, Node.js, SQL, Cloudflare Workers, D1, Yandex Cloud |
-| Frontend & delivery | React, Next.js, Vite, multilingual interfaces, GitHub Actions, Playwright |
+| **Product & frontend** | TypeScript, React, Next.js, Vite, web applications, Telegram Mini Apps |
+| **Backend & integrations** | Node.js, Python, REST APIs, webhooks, CRM integrations |
+| **Data & enterprise systems** | SQL, Oracle, PL/SQL, ETL, D1, YDB, data synchronization |
+| **Cloud & delivery** | Cloudflare Workers, Yandex Cloud, GitHub Actions, Playwright, automated checks |
+| **AI engineering** | OpenAI APIs, tool-enabled agents, Model Context Protocol (MCP), workflow orchestration |
 
-## Selected engineering work
+## How we engineer
 
-| Project | Engineering scope | Status |
-| --- | --- | --- |
-| [AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld) · [Telegram app](https://t.me/AutoWorld_Georgia_bot) | Automotive catalog, lead capture, Telegram integration, Node.js, YDB and object storage | Operational application |
-| [MAX TOUR](https://github.com/mirozdanie6v/MAX-TOUR) · [Interactive demo](https://max-tour.viiversion.com/) | Multi-role travel sales workflows, server-side pricing, session isolation, React and Cloudflare D1 | Full-stack demo |
-| [UNIQ Smart Rent](https://github.com/mirozdanie6v/uniq-smart-rent) | Rental catalog, booking lifecycle, staff and owner interfaces, typed API and multilingual UX | Functional prototype |
-| [Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) | AI-assisted scenario planning, Playwright automation, video rendering, REST and MCP interfaces | Engineering toolkit |
-| [Clinic application framework](https://github.com/mirozdanie6v/clinic_template) | Reusable client configuration, data-source adapters and shared application data model | Reusable framework |
-| [PET NIKA](https://github.com/mirozdanie6v/pet-nika) | Client and admin experiences, pet profiles, appointment flows, Next.js and TypeScript | Interactive prototype |
+**Scope & architecture** → **Implementation & integration** → **Verification & delivery**
 
-## Engineering approach
+We define acceptance criteria, integration contracts and data boundaries; implement modular components; and use documented builds, automated checks and deployment verification where supported by the project.
 
-- Define product scope, acceptance criteria and integration boundaries before implementation.
-- Prefer modular architectures and documented interfaces over unnecessary system replacement.
-- Separate demonstrations from production data, authentication and payment workflows.
-- Use version control, automated checks, reproducible builds and deployment verification where supported by the project.
-- Keep credentials out of source control and review access boundaries before production rollout.
+- Keep existing business systems when integration is sufficient.
+- Distinguish working demos from live production systems.
+- Keep credentials out of version control and review authorization before production rollout.
+- Document interfaces, data flows and operational limitations.
 
-## Collaboration
+## The team
 
-We work with businesses and engineering teams on new product development, existing system integration, technical audits, and AI-enabled automation.
+<table>
+<tr>
+<td valign="top" width="50%">
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/team/dmitrii.webp" width="145" alt="Dmitrii Vladimirov"><br>
+<strong>Dmitrii Vladimirov</strong><br>
+Systems architecture · Databases · Integrations<br><br>
+Oracle, PL/SQL, ETL, Linux, APIs, telecom BSS and Revenue Assurance.
+</td>
+<td valign="top" width="50%">
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/team/olga.webp" width="145" alt="Olga Nogtich"><br>
+<strong>Olga Nogtich</strong><br>
+Product & AI systems engineering · Architecture · Interfaces<br><br>
+Product and system logic, AI automation, customer and operational workflows, technical implementation.
+</td>
+</tr>
+</table>
 
-Some proprietary and client repositories are private. Public repositories and interactive prototypes represent selected work; their individual READMEs document scope and limitations.
+## Work with us
 
-**Contact:** [info@viiversion.com](mailto:info@viiversion.com) · [viiversion.com](https://viiversion.com/)
+For product development, system integration, technical audits or AI automation, send us a description of your task: **[info@viiversion.com](mailto:info@viiversion.com)**.
+
+[viiversion.com](https://viiversion.com/) · [ru.viiversion.com](https://ru.viiversion.com/)
+
+Selected repositories are public for inspection; proprietary and client-confidential work remains private. Project READMEs describe the actual scope and limitations.
 
 ---
 
 ## About this repository
 
-This is the deployment repository for the VIIVERSION website.
+Deployment repository for the VIIVERSION corporate website.
 
 - Production website: https://viiversion.com/
 - Deployment target: https://landing.viiversion.workers.dev
-- The deployable site is maintained on the `viiversion` branch.
-- For implementation, architecture, build and QA documentation, see the [deployment branch README](https://github.com/mirozdanie6v/viiversion/blob/viiversion/README.md).
+- Deployable website source: [`viiversion` branch](https://github.com/mirozdanie6v/viiversion/tree/viiversion)
+- [Implementation, build and QA documentation](https://github.com/mirozdanie6v/viiversion/blob/viiversion/README.md)
