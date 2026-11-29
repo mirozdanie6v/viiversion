@@ -14,15 +14,15 @@ We build digital products and connect them to the systems businesses already use
 
 Vehicle catalog, customer enquiries and sales workflows integrated with Telegram. The backend uses Node.js, Yandex Serverless Containers, YDB Serverless and object storage.
 
-<p><a href="https://awgcars.ru/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/autoworld-georgia.svg" width="520" alt="Illustrated flow from Telegram channel to bot and AutoWorld application"></a></p>
+[![AutoWorld public vehicle catalog](docs/assets/demos/autoworld.webp)](docs/assets/demos/autoworld.gif)
 
-*Illustrated channel-to-application flow.*
+*Actual public catalog walkthrough. Open the image to load the short animation.*
 
 [Open product](https://awgcars.ru/) · [Telegram bot](https://t.me/AutoWorld_Georgia_bot) · [Technical repository](https://github.com/mirozdanie6v/autoworld)
 
 ### MAX TOUR — travel sales and operations
 
-**Full-stack interactive demo** · React · TypeScript · Cloudflare Workers & D1
+**Full-stack interactive demo** · Cloudflare Workers & D1
 
 Tour catalog, booking, server-side pricing, isolated demo sessions and connected customer, manager, administrator and owner workflows. Real database persistence in the demo; live payment and production staff authorization are not connected.
 
@@ -71,22 +71,23 @@ We define acceptance criteria, integration contracts and data boundaries; implem
 
 - [Engineering Handbook](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md) — our intended baseline for architecture, code review, tests, release readiness and security.
 - [Architecture Decision Record template](https://github.com/mirozdanie6v/viiversion/blob/main/docs/architecture-decision-template.md) — documenting tradeoffs and validation.
+- [Product walkthroughs](docs/assets/demos/README.md) — real recordings made with VIIVERSION Demo Studio; animations load only when opened.
 - [Security reporting](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md) — private vulnerability reporting.
 
-Each selected repository now includes a system overview, repeatable local verification commands and a link to workflow history. Where a CI workflow is verified to exist, its README displays a live GitHub Actions status badge.
+Selected repositories document source structure, local verification and workflow history. Live badges show the latest result of an existing workflow, including failures; they do not certify a deployment. See the [portfolio review](docs/github-portfolio-review.md) for the dated verification scope.
 
 ## The team
 
 <table>
 <tr>
 <td valign="top" width="50%">
-<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/team/dmitrii.webp" width="145" alt="Dmitrii Vladimirov"><br>
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/team/dmitrii.webp" width="145" alt="Dmitrii Vladimirov"><br>
 <strong>Dmitrii Vladimirov</strong><br>
 Systems architecture · Databases · Integrations<br><br>
 Oracle, PL/SQL, ETL, Linux, APIs, telecom BSS and Revenue Assurance.
 </td>
 <td valign="top" width="50%">
-<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/team/olga.webp" width="145" alt="Olga Nogtich"><br>
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/team/olga.webp" width="145" alt="Olga Nogtich"><br>
 <strong>Olga Nogtich</strong><br>
 Product & AI systems engineering · Architecture · Interfaces<br><br>
 Product and system logic, AI automation, customer and operational workflows, technical implementation.

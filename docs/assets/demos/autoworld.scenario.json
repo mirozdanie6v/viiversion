@@ -1,0 +1,54 @@
+{
+  "name": "AutoWorld public vehicle discovery",
+  "baseUrl": "https://awgcars.ru/",
+  "steps": [
+    {
+      "action": "goto",
+      "url": "/",
+      "label": "Public vehicle catalog",
+      "pauseAfterMs": 2500
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "button",
+        "name": "Смотреть каталог",
+        "exact": true
+      },
+      "pauseAfterMs": 1600
+    },
+    {
+      "action": "wait",
+      "ms": 1800
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "button",
+        "name": "Подробнее о BMW X4",
+        "exact": true
+      },
+      "pauseAfterMs": 1600
+    },
+    {
+      "action": "wait",
+      "ms": 2500
+    }
+  ],
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "defaultPauseMs": 500,
+  "presentation": {
+    "smartZoom": {
+      "scale": 1.06,
+      "transitionMs": 200
+    },
+    "focusRing": {
+      "enabled": true
+    }
+  }
+}

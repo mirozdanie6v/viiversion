@@ -1,0 +1,42 @@
+{
+  "name": "VIIVERSION engineering portfolio navigation",
+  "baseUrl": "https://viiversion.com/",
+  "steps": [
+    {
+      "action": "goto",
+      "url": "/",
+      "label": "VIIVERSION systems engineering",
+      "pauseAfterMs": 2500
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "text",
+        "value": "Посмотреть кейсы",
+        "exact": true
+      },
+      "label": "Explore real product cases",
+      "pauseAfterMs": 2500
+    },
+    {
+      "action": "scroll",
+      "y": 650,
+      "label": "Product and engineering evidence",
+      "pauseAfterMs": 2500
+    }
+  ],
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "defaultPauseMs": 500,
+  "presentation": {
+    "smartZoom": {
+      "scale": 1.06,
+      "transitionMs": 200
+    },
+    "focusRing": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "UNIQ rental catalog and vehicle detail",
+  "baseUrl": "https://uniq-smart-rent.mirozdanie6v.workers.dev/",
+  "steps": [
+    {
+      "action": "goto",
+      "url": "/",
+      "label": "Rental catalog demo",
+      "pauseAfterMs": 2200
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "button",
+        "name": "Весь каталог →",
+        "exact": true
+      },
+      "pauseAfterMs": 1600
+    },
+    {
+      "action": "wait",
+      "ms": 1500
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "text",
+        "value": "Honda Rebel 300",
+        "exact": true
+      },
+      "label": "Vehicle detail and published tariff",
+      "pauseAfterMs": 3000
+    }
+  ],
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "defaultPauseMs": 500,
+  "presentation": {
+    "smartZoom": {
+      "scale": 1.06,
+      "transitionMs": 200
+    },
+    "focusRing": {
+      "enabled": true
+    }
+  }
+}

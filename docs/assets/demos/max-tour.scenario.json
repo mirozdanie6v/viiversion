@@ -1,0 +1,61 @@
+{
+  "name": "MAX TOUR public tour discovery",
+  "baseUrl": "https://max-tour.viiversion.com/",
+  "steps": [
+    {
+      "action": "goto",
+      "url": "/",
+      "label": "Travel catalog demo",
+      "pauseAfterMs": 2500
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "button",
+        "name": "Выбрать тур",
+        "exact": true
+      },
+      "pauseAfterMs": 1600
+    },
+    {
+      "action": "wait",
+      "ms": 1000
+    },
+    {
+      "action": "fill",
+      "target": {
+        "by": "css",
+        "value": "input[placeholder*=\"Поиск\"]"
+      },
+      "value": "Далат",
+      "label": "Filter the tour catalog",
+      "pauseAfterMs": 1200
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "button",
+        "name": "Показать",
+        "exact": false
+      },
+      "label": "Apply catalog filters",
+      "pauseAfterMs": 3000
+    }
+  ],
+  "viewport": {
+    "width": 430,
+    "height": 900
+  },
+  "defaultPauseMs": 500,
+  "presentation": {
+    "smartZoom": {
+      "scale": 1.06,
+      "transitionMs": 200
+    },
+    "focusRing": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "project": "autoworld",
+    "recordedAtUtc": "2026-11-29T18:24:58.003Z",
+    "capture": "VIIVERSION Demo Studio runScenario, standard browser video",
+    "success": true,
+    "sourceUrl": "https://awgcars.ru/",
+    "deploymentRevision": "Not established; live public deployment was recorded",
+    "gifBytes": 1706984,
+    "editing": "MAX TOUR: approximately 2x playback; other clips: excerpt at original speed",
+    "dataBoundary": "Unauthenticated public browsing; no customer record entry, order submission or payment"
+  },
+  {
+    "project": "max-tour",
+    "recordedAtUtc": "2026-11-29T18:39:14.775Z",
+    "capture": "VIIVERSION Demo Studio runScenario, standard browser video",
+    "success": true,
+    "sourceUrl": "https://max-tour.viiversion.com/",
+    "deploymentRevision": "Not established; live public deployment was recorded",
+    "gifBytes": 2177503,
+    "editing": "MAX TOUR: approximately 2x playback; other clips: excerpt at original speed",
+    "dataBoundary": "Unauthenticated public browsing; no customer record entry, order submission or payment"
+  },
+  {
+    "project": "pet-nika",
+    "recordedAtUtc": "2026-11-29T18:25:57.201Z",
+    "capture": "VIIVERSION Demo Studio runScenario, standard browser video",
+    "success": true,
+    "sourceUrl": "https://pet-nika.viiversion.com/",
+    "deploymentRevision": "Not established; live public deployment was recorded",
+    "gifBytes": 978836,
+    "editing": "MAX TOUR: approximately 2x playback; other clips: excerpt at original speed",
+    "dataBoundary": "Unauthenticated public browsing; no customer record entry, order submission or payment"
+  },
+  {
+    "project": "uniq-smart-rent",
+    "recordedAtUtc": "2026-11-29T18:25:39.359Z",
+    "capture": "VIIVERSION Demo Studio runScenario, standard browser video",
+    "success": true,
+    "sourceUrl": "https://uniq-smart-rent.mirozdanie6v.workers.dev/",
+    "deploymentRevision": "Not established; live public deployment was recorded",
+    "gifBytes": 2380230,
+    "editing": "MAX TOUR: approximately 2x playback; other clips: excerpt at original speed",
+    "dataBoundary": "Unauthenticated public browsing; no customer record entry, order submission or payment"
+  },
+  {
+    "project": "viiversion",
+    "recordedAtUtc": "2026-11-29T18:26:10.711Z",
+    "capture": "VIIVERSION Demo Studio runScenario, standard browser video",
+    "success": true,
+    "sourceUrl": "https://viiversion.com/",
+    "deploymentRevision": "Not established; live public deployment was recorded",
+    "gifBytes": 1071680,
+    "editing": "MAX TOUR: approximately 2x playback; other clips: excerpt at original speed",
+    "dataBoundary": "Unauthenticated public browsing; no customer record entry, order submission or payment"
+  }
+]

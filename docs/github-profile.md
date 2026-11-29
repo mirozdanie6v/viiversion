@@ -1,103 +1,55 @@
-[![VIIVERSION — Engineering and product development](https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/github-banner.svg)](https://viiversion.com/)
+[![VIIVERSION — Engineering and product development](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/github-banner.svg)](https://viiversion.com/)
 
-# Dmitrii Vladimirov & Olga Nogtich | VIIVERSION
+# VIIVERSION · Engineering & product development
 
-We build digital products and connect them to the systems businesses already use. From customer-facing web and messaging applications to backend services, enterprise integrations and AI-enabled workflows.
+We are **Dmitrii Vladimirov and Olga Nogtich**. We build digital products and connect them to the systems businesses already use: web applications, Telegram Mini Apps, backend services, enterprise integrations and AI workflows.
 
-[**Company website**](https://viiversion.com/) · [**Русская версия**](https://ru.viiversion.com/) · [**Contact the team**](mailto:info@viiversion.com)
+[**Company website**](https://viiversion.com/) · [**Русская версия**](https://ru.viiversion.com/) · [**Discuss a project**](mailto:info@viiversion.com)
 
-## Selected work
+## Selected engineering work
 
-### AutoWorld Georgia — automotive sales platform
+| Project | What you can inspect | Status / demonstration |
+| --- | --- | --- |
+| **[AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld)** | Vehicle catalog, Telegram workflows, Node.js, YDB and Yandex Cloud | Commercial client project · [Open application](https://awgcars.ru/) |
+| **[MAX TOUR](https://github.com/mirozdanie6v/MAX-TOUR)** | Travel booking, customer and operational workflows, Worker APIs and D1 | Interactive demo · [Open application](https://max-tour.viiversion.com/) |
+| **[UNIQ Smart Rent](https://github.com/mirozdanie6v/uniq-smart-rent)** | Rental catalog, tariff estimates and multilingual customer/team views | Working demo · [Open application](https://uniq-smart-rent.mirozdanie6v.workers.dev/) |
+| **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** | Scenario engine, Playwright recording, editorial pipeline, FFmpeg, REST/MCP | Engineering toolkit · [Run locally](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio#quick-start) |
+| **[Clinic Framework](https://github.com/mirozdanie6v/clinic_template)** | Client passports, source adapters and generated application data | Reusable framework · [Implementation guide](https://github.com/mirozdanie6v/clinic_template#client-passport) |
+| **[VIIVERSION](https://github.com/mirozdanie6v/viiversion)** | Detailed case studies, engineering standards and corporate website source | [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) |
 
-**Commercial client project** · Telegram Mini App · Backend & cloud integration
+Demo interfaces may include simulated payments, public role switches or browser-local data. Each repository documents its scope, source branch and integration limits.
 
-Vehicle catalog, customer enquiries and sales workflows integrated with Telegram. The backend uses Node.js, Yandex Serverless Containers, YDB Serverless and object storage.
+## Technical focus
 
-<p><a href="https://awgcars.ru/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/autoworld-georgia.svg" width="520" alt="Illustrated flow from Telegram channel to bot and AutoWorld application"></a></p>
+**Product:** TypeScript, React, Next.js, web applications and Telegram Mini Apps.
 
-*Illustrated channel-to-application flow.*
+**Systems:** Node.js, Python, REST APIs, webhooks, SQL, Oracle, PL/SQL and ETL.
 
-[Open product](https://awgcars.ru/) · [Telegram bot](https://t.me/AutoWorld_Georgia_bot) · [Technical repository](https://github.com/mirozdanie6v/autoworld)
+**Delivery:** Cloudflare Workers, Yandex Cloud, GitHub Actions and Playwright.
 
-### MAX TOUR — travel sales and operations
+**AI:** Tool-enabled agents, OpenAI APIs, MCP and workflow orchestration.
 
-**Full-stack interactive demo** · React · TypeScript · Cloudflare Workers & D1
+We define acceptance criteria and data boundaries, document interfaces and architectural decisions, and verify builds and representative user journeys. Live workflow badges report the latest workflow result; a public demo is not a production-readiness certification.
 
-Tour catalog, booking, server-side pricing, isolated demo sessions and connected customer, manager, administrator and owner workflows. Real database persistence in the demo; live payment and production staff authorization are not connected.
+[Engineering Handbook](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md) · [Architecture decisions](https://github.com/mirozdanie6v/viiversion/blob/main/docs/architecture-decision-template.md) · [Security reporting](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md)
 
-<p><a href="https://max-tour.viiversion.com/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/max-tour.webp" width="660" alt="MAX TOUR product screenshot"></a></p>
+## Founders
 
-[Open interactive demo](https://max-tour.viiversion.com/) · [Technical repository](https://github.com/mirozdanie6v/MAX-TOUR)
-
-### UNIQ Smart Rent — rental operations
-
-**Working demo** · TypeScript · Cloudflare · Multilingual UX
-
-Vehicle catalog, pricing estimates, booking lifecycle and role-specific views for customers, staff and owners. Live availability and operational integrations require business data and configuration.
-
-<p><a href="https://uniq-smart-rent.mirozdanie6v.workers.dev/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/uniq-smart-rent.webp" width="660" alt="UNIQ Smart Rent product screenshot"></a></p>
-
-[Open interactive demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Technical repository](https://github.com/mirozdanie6v/uniq-smart-rent)
-
-### More engineering work
-
-- **[VIIVERSION Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — AI-assisted scenario generation, browser automation, editorial pipeline, video rendering and REST/MCP service interfaces.
-- **[Clinic application framework](https://github.com/mirozdanie6v/clinic_template)** — reusable client configuration, data adapters and shared runtime model for customer applications and operational systems.
-- **[PET NIKA](https://github.com/mirozdanie6v/pet-nika)** — interactive veterinary prototype with customer accounts, pet profiles, bookings and administration. [Open prototype](https://pet-nika.viiversion.com/).
-
-## Engineering capabilities
-
-| Discipline | Technologies and systems |
-| --- | --- |
-| **Product & frontend** | TypeScript, React, Next.js, Vite, web applications, Telegram Mini Apps |
-| **Backend & integrations** | Node.js, Python, REST APIs, webhooks, CRM integrations |
-| **Data & enterprise systems** | SQL, Oracle, PL/SQL, ETL, D1, YDB, data synchronization |
-| **Cloud & delivery** | Cloudflare Workers, Yandex Cloud, GitHub Actions, Playwright, automated checks |
-| **AI engineering** | OpenAI APIs, tool-enabled agents, Model Context Protocol (MCP), workflow orchestration |
-
-## How we engineer
-
-**Scope & architecture** → **Implementation & integration** → **Verification & delivery**
-
-We define acceptance criteria, integration contracts and data boundaries; implement modular components; and use documented builds, automated checks and deployment verification where supported by the project.
-
-- Keep existing business systems when integration is sufficient.
-- Distinguish working demos from live production systems.
-- Keep credentials out of version control and review authorization before production rollout.
-- Document interfaces, data flows and operational limitations.
-
-## Engineering standards & technical evidence
-
-- [Engineering Handbook](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md) — our intended baseline for architecture, code review, tests, release readiness and security.
-- [Architecture Decision Record template](https://github.com/mirozdanie6v/viiversion/blob/main/docs/architecture-decision-template.md) — documenting tradeoffs and validation.
-- [Security reporting](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md) — private vulnerability reporting.
-
-Each selected repository now includes a system overview, repeatable local verification commands and a link to workflow history. Where a CI workflow is verified to exist, its README displays a live GitHub Actions status badge.
-
-## The team
-
-<table>
-<tr>
-<td valign="top" width="50%">
-<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/team/dmitrii.webp" width="145" alt="Dmitrii Vladimirov"><br>
+<table><tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/team/dmitrii.webp" width="120" alt="Dmitrii Vladimirov"><br>
 <strong>Dmitrii Vladimirov</strong><br>
 Systems architecture · Databases · Integrations<br><br>
 Oracle, PL/SQL, ETL, Linux, APIs, telecom BSS and Revenue Assurance.
 </td>
-<td valign="top" width="50%">
-<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/team/olga.webp" width="145" alt="Olga Nogtich"><br>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/team/olga.webp" width="120" alt="Olga Nogtich"><br>
 <strong>Olga Nogtich</strong><br>
 Product & AI systems engineering · Architecture · Interfaces<br><br>
-Product and system logic, AI automation, customer and operational workflows, technical implementation.
+Product and system logic, AI automation, customer and operational workflows.
 </td>
-</tr>
-</table>
+</tr></table>
 
-## Work with us
+For product development, integrations, technical audits or AI automation: **[info@viiversion.com](mailto:info@viiversion.com)**.
 
-For product development, system integration, technical audits or AI automation, send us a description of your task: **[info@viiversion.com](mailto:info@viiversion.com)**.
-
-[viiversion.com](https://viiversion.com/) · [ru.viiversion.com](https://ru.viiversion.com/)
-
-Selected repositories are public for inspection; proprietary and client-confidential work remains private. Project READMEs describe the actual scope and limitations.
+Public repositories are available for technical inspection. Reuse rights depend on the applicable license and rights-holder permission.

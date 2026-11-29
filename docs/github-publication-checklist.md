@@ -1,5 +1,20 @@
 # GitHub publication checklist
 
+Last reviewed: **2026-11-30**. See the [dated portfolio audit](github-portfolio-review.md) for verification scope, repository disposition recommendations and limitations.
+
+## Publication state
+
+| Item | State |
+| --- | --- |
+| Public account Profile README | Published in `mirozdanie6v/mirozdanie6v`; source maintained in `docs/github-profile.md` |
+| Descriptions, homepages and Topics | Applied and read back for the seven featured/public portfolio projects |
+| Existing banners and founders' photographs | Preserved; profile photographs have stable copies under `docs/assets/team/` |
+| Social Preview graphics | Seven 1280 × 640 PNGs prepared; GitHub Settings upload still required |
+| Real demonstrations | Five public browsing walkthroughs captured using Demo Studio; static previews link to optional GIFs |
+| Name/Bio, avatar and six pins | Authenticated UI completion remains pending; do not treat API metadata changes as these settings |
+| Corporate organization | Launch assets, README and access/migration proposal prepared; organization creation remains pending |
+| Destructive/account-ownership changes | No deletion, visibility change, license assignment or repository transfer performed |
+
 ## Account presentation
 - Display name: Dmitrii Vladimirov & Olga Nogtich | VIIVERSION
 - Bio: Engineering & product development · Systems architecture · AI agents & integrations

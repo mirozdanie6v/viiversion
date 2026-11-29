@@ -1,0 +1,63 @@
+{
+  "name": "PET NIKA services and appointment interface",
+  "baseUrl": "https://pet-nika.viiversion.com/",
+  "steps": [
+    {
+      "action": "goto",
+      "url": "/",
+      "label": "Veterinary application prototype",
+      "pauseAfterMs": 2200
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "button",
+        "name": "Услуги",
+        "exact": true
+      },
+      "pauseAfterMs": 1600
+    },
+    {
+      "action": "wait",
+      "ms": 1600
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "button",
+        "name": "Запись",
+        "exact": true
+      },
+      "pauseAfterMs": 1600
+    },
+    {
+      "action": "wait",
+      "ms": 2500
+    },
+    {
+      "action": "assert",
+      "target": {
+        "by": "text",
+        "value": "Выберите услугу",
+        "exact": true
+      },
+      "assertion": "visible"
+    }
+  ],
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "defaultPauseMs": 500,
+  "presentation": {
+    "smartZoom": {
+      "scale": 1.06,
+      "transitionMs": 200
+    },
+    "focusRing": {
+      "enabled": true
+    }
+  }
+}
