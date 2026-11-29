@@ -42,6 +42,8 @@ The published Profile README was checked without authentication at 1440 px and 3
 
 The eight updated repository README pages returned HTTP 200, with no broken README images detected. Existing Mermaid frames were present in the seven technical README pages. A separate HTTP pass over **74 unique non-example README URLs** returned HTTP 200 for all 74. These checks do not verify every route, external anchor or behavior behind a link.
 
+A deeper visual inspection found that embedded Mermaid frames were blank in the verification browser. All seven sources were therefore parsed and rendered with official Mermaid CLI **12.2.0**. Repository READMEs now use the resulting static SVGs and link to editable `.mmd` files. This avoids dependence on the embedded GitHub renderer while preserving reproducible diagram sources.
+
 ## Security and disclosure review
 
 Gitleaks **v8.30.1**, downloaded from its official release with SHA-256 verification, scanned the reachable history using `git --log-opts=--all` and fully redacted output. It raised **85 findings across eight repositories** before triage. Detection counts are not vulnerability counts.

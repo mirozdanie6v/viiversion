@@ -9,6 +9,7 @@ Last reviewed: **2026-11-30**. See the [dated portfolio audit](github-portfolio-
 | Public account Profile README | Published in `mirozdanie6v/mirozdanie6v`; source maintained in `docs/github-profile.md` |
 | Descriptions, homepages and Topics | Applied and read back for the seven featured/public portfolio projects |
 | Existing banners and founders' photographs | Preserved; profile photographs have stable copies under `docs/assets/team/` |
+| Architecture diagrams | Seven Mermaid sources rendered to portable SVG using the official CLI; READMEs link to editable `.mmd` sources |
 | Social Preview graphics | Seven 1280 × 640 PNGs prepared; GitHub Settings upload still required |
 | Real demonstrations | Five public browsing walkthroughs captured using Demo Studio; static previews link to optional GIFs |
 | Name/Bio, avatar and six pins | Authenticated UI completion remains pending; do not treat API metadata changes as these settings |

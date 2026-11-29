@@ -1,0 +1,6 @@
+flowchart LR
+  A[Client passport] --> B[Build and validation]
+  C[External provider adapters] --> B
+  B --> D[Generated clinic model]
+  B --> E[Shared client data]
+  E --> F["Mini App and project-specific adapters"]
