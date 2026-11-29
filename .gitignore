@@ -10,7 +10,5 @@ backups/
 *.vii-backup
 *.dpapi
 *.key.pem
-*.sql
 *.sqlite*
-*.zip
 __pycache__/
