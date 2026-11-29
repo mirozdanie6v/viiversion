@@ -6,21 +6,28 @@ We are **Dmitrii Vladimirov and Olga Nogtich**. We build digital products and co
 
 [**Company website**](https://viiversion.com/) · [**Русская версия**](https://ru.viiversion.com/) · [**Discuss a project**](mailto:info@viiversion.com)
 
-## Selected engineering work
+## Selected client solutions
 
-- **[AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld)** — Vehicle catalog, Telegram workflows, Node.js, YDB and Yandex Cloud. Commercial client project · [Open application](https://awgcars.ru/).
+- **[AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld)** — Commercial automotive sales application: Telegram, vehicle catalog and cloud backend. [Open application](https://awgcars.ru/).
+- **[MAX TOUR](https://github.com/mirozdanie6v/MAX-TOUR)** — Full-stack travel sales and operations demo. [Open application](https://max-tour.viiversion.com/).
+- **[UNIQ Smart Rent](https://github.com/mirozdanie6v/uniq-smart-rent)** — Rental catalog, pricing and role-based workflows. [Open demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/).
+- **[The Cloud](https://thecloud.viiversion.com/)** — Restaurant table-reservation prototype.
+- **[LUME](https://lume.viiversion.com/)** — Multilingual restaurant guest app: menu, reservations and concierge prototype.
+- **[Love Travel](https://lovetravel.viiversion.com/)** — Travel catalog and booking integration demo.
+- **[AVE Dental](https://ave-dental-miniapp.vercel.app/)** · **[PET NIKA](https://pet-nika.viiversion.com/)** · **[TRUE SURF](https://truesurf-app.viiversion.com/)** · **[G-Beauty](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/)** — Industry-specific interactive prototypes.
 
-- **[MAX TOUR](https://github.com/mirozdanie6v/MAX-TOUR)** — Travel booking, customer and operational workflows, Worker APIs and D1. Interactive demo · [Open application](https://max-tour.viiversion.com/).
+## Proprietary software & engineering tools
 
-- **[UNIQ Smart Rent](https://github.com/mirozdanie6v/uniq-smart-rent)** — Rental catalog, tariff estimates and multilingual customer/team views. Working demo · [Open application](https://uniq-smart-rent.mirozdanie6v.workers.dev/).
+- **[Universal Proposal Orchestrator / Proposal Studio](https://viiversion.com/proposal-studio/)** — Agent-plugin package for business research, solution architecture, commercial proposals, independent reviews and PDF delivery.
+- **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — Scenario engine, Playwright capture, semantic editing, FFmpeg and REST/MCP. [Real product recordings](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos).
+- **Mini App Factory** — Multi-agent product engineering and controlled release platform, under development.
+- **VIIVERSION AI Engineer** — Verified WordPress engineering agent, under development.
+- **Event Video Human Editor** — Local semantic video-analysis prototype.
+- **[Clinic Framework](https://github.com/mirozdanie6v/clinic_template)** — Reusable client configuration and data-source adapters.
 
-- **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — Scenario engine, Playwright recording, editorial pipeline, FFmpeg, REST/MCP. Engineering toolkit · [Run locally](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio#quick-start).
+**[Explore our full engineering portfolio and case studies](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)**
 
-- **[Clinic Framework](https://github.com/mirozdanie6v/clinic_template)** — Client passports, source adapters and generated application data. Reusable framework · [Implementation guide](https://github.com/mirozdanie6v/clinic_template#client-passport).
-
-- **[VIIVERSION](https://github.com/mirozdanie6v/viiversion)** — Detailed case studies, engineering standards and corporate website source. [Engineering portfolio](https://github.com/mirozdanie6v/viiversion).
-
-Demo interfaces may include simulated payments, public role switches or browser-local data. Each repository documents its scope, source branch and integration limits.
+Commercial projects, prototypes and products under development are labeled separately. Live integrations, payments and authorization depend on project scope. Private product source remains private.
 
 ## Technical focus
 
