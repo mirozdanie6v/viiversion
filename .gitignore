@@ -1,0 +1,16 @@
+node_modules/
+public/
+.wrangler/
+.dev.vars*
+.env*
+!.env.example
+# Backup payloads and recovery material must never enter Git.
+private-backups/
+backups/
+*.vii-backup
+*.dpapi
+*.key.pem
+*.sql
+*.sqlite*
+*.zip
+__pycache__/
