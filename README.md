@@ -40,11 +40,59 @@ Vehicle catalog, pricing estimates, booking lifecycle and role-specific views fo
 
 [Open interactive demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Technical repository](https://github.com/mirozdanie6v/uniq-smart-rent)
 
-### More engineering work
+### The Cloud — restaurant reservations
 
-- **[VIIVERSION Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — AI-assisted scenario generation, browser automation, editorial pipeline, video rendering and REST/MCP service interfaces.
-- **[Clinic application framework](https://github.com/mirozdanie6v/clinic_template)** — reusable client configuration, data adapters and shared runtime model for customer applications and operational systems.
-- **[PET NIKA](https://github.com/mirozdanie6v/pet-nika)** — interactive veterinary prototype with customer accounts, pet profiles, bookings and administration. [Open prototype](https://pet-nika.viiversion.com/).
+**Interactive prototype** · Hospitality · Guest reservation flow
+
+Branded restaurant booking experience, designed around a direct table-request journey and staff confirmation.
+
+[Open prototype](https://thecloud.viiversion.com/) · [Case overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#the-cloud--restaurant-reservation-experience)
+
+### LUME — Sky Dining & Bar
+
+**Interactive prototype** · Hospitality · Multilingual guest application
+
+Mobile-first menu discovery, dining-space selection, reservation steps, guest interface and concierge experience in English, Russian and Vietnamese.
+
+[Open prototype](https://lume.viiversion.com/) · [Case overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#lume--sky-dining--bar)
+
+### More client solutions
+
+- **Love Travel** — travel catalog, consultation and Bókun integration demo. [Application](https://lovetravel.viiversion.com/) · [Source](https://github.com/mirozdanie6v/LoveTravel-).
+- **AVE Dental** — multilingual clinic booking prototype. [Application](https://ave-dental-miniapp.vercel.app/).
+- **PET NIKA** — veterinary client and admin prototype. [Application](https://pet-nika.viiversion.com/) · [Source](https://github.com/mirozdanie6v/pet-nika).
+- **TRUE SURF** — booking and client profile prototype. [Application](https://truesurf-app.viiversion.com/) · [Source](https://github.com/mirozdanie6v/true-surf).
+- **G-Beauty** — beauty booking and operational prototype. [Application](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/).
+- **Russian Information Center** — travel sales system concept. [Application](https://rusinfocenter.viiversion.com/).
+
+## Proprietary software & AI engineering
+
+### Universal Proposal Orchestrator / Proposal Studio
+
+**Agent-plugin package** · AI orchestration · Document automation
+
+A structured proposal-generation workflow, from business research and diagnosis through solution architecture, commercial modeling, independent quality reviews, design and PDF delivery. Includes validated artifact contracts and bounded revision loops.
+
+[Product information](https://viiversion.com/proposal-studio/) · [Engineering overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#universal-proposal-orchestrator--viiversion-proposal-studio)
+
+### VIIVERSION Demo Studio
+
+**Public engineering toolkit** · Playwright · FFmpeg · REST / MCP
+
+AI-assisted scenario generation, automated browser capture, semantic timelines and edited product videos.
+
+[![Actual AutoWorld walkthrough recorded with Demo Studio](docs/assets/demos/autoworld.webp)](docs/assets/demos/autoworld.gif)
+
+[Source and quick start](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Real recorded walkthroughs](docs/assets/demos/README.md)
+
+### Other engineering products
+
+- **Mini App Factory** — persistent multi-agent engineering pipeline, approval gates, preview and build lineage. Under development.
+- **VIIVERSION AI Engineer** — verified WordPress change automation with typed plans, approvals, verification and undo. Under development.
+- **Event Video Human Editor** — local semantic video-analysis research prototype.
+- **[Clinic Application Framework](https://github.com/mirozdanie6v/clinic_template)** — reusable configuration, data adapters and runtime data generation.
+
+[Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
 
 ## Engineering capabilities
 
