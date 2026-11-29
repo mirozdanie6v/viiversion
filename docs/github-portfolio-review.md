@@ -40,9 +40,11 @@ These changes are not merged. Main-branch badges intentionally continue to show 
 
 The published Profile README was checked without authentication at 1440 px and 390 px, with both light and dark system color schemes. Photographs and banner loaded, the business contact and all six project links were present, and no document-level horizontal overflow was detected. A narrow-screen project table was replaced with a list after visual inspection.
 
-The eight updated repository README pages returned HTTP 200, with no broken README images detected. Existing Mermaid frames were present in the seven technical README pages. A separate HTTP pass over **74 unique non-example README URLs** returned HTTP 200 for all 74. These checks do not verify every route, external anchor or behavior behind a link.
+The eight updated repository README pages returned HTTP 200, with no broken README images detected. A separate HTTP pass over **88 unique non-example README URLs**, including architecture assets and sources, returned HTTP 200 for all 88. These checks do not verify every route, external anchor or behavior behind a link.
 
-A deeper visual inspection found that embedded Mermaid frames were blank in the verification browser. All seven sources were therefore parsed and rendered with official Mermaid CLI **12.2.0**. Repository READMEs now use the resulting static SVGs and link to editable `.mmd` files. This avoids dependence on the embedded GitHub renderer while preserving reproducible diagram sources.
+A deeper visual inspection found that embedded Mermaid frames were blank in the verification browser. All seven sources were therefore parsed and rendered with official Mermaid CLI **12.2.0**. Repository READMEs use static PNG display exports, with SVG originals and editable `.mmd` files retained. This avoids dependence on the embedded GitHub renderer and inconsistent SVG intrinsic sizing while preserving reproducible diagram sources.
+
+Descriptions and Topics were also completed for the nine remaining public repositories, with explicit historical/placeholder/prototype labels where appropriate. Verified live homepages were added where available; no unverified application URL was invented.
 
 ## Security and disclosure review
 
