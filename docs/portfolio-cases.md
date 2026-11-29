@@ -1,0 +1,86 @@
+# Client solutions & proprietary engineering
+
+[← Engineering portfolio](https://github.com/mirozdanie6v/viiversion)
+
+The portfolio distinguishes commercial client projects, inspectable prototypes, reusable tools and software under development. Private source repositories remain private.
+
+## Client solutions
+
+### The Cloud — restaurant reservation experience
+
+**Interactive restaurant prototype.** A branded guest-facing reservation experience that demonstrates the table-request journey. Designed as an entry point for direct restaurant bookings and subsequent staff confirmation.
+
+[Open restaurant prototype](https://thecloud.viiversion.com/)
+
+Live table inventory, payments, manager-side processing and messaging integrations are not certified by this case study.
+
+### LUME — Sky Dining & Bar
+
+**Interactive restaurant prototype.** A mobile-first multilingual application with menu discovery, dining-space exploration, reservation steps, guest interface and a concierge experience. English, Russian and Vietnamese localization; modular static web UI with routing and reservation-domain logic.
+
+[Open restaurant prototype](https://lume.viiversion.com/)
+
+The interface demonstrates the guest journey; live reservation delivery, deposit settlement and external concierge providers are not certified here.
+
+### Other client solutions
+
+| Project | Demonstrated scope | Evidence |
+| --- | --- | --- |
+| AutoWorld Georgia | Commercial automotive sales application; catalog, Telegram and enquiries | [Application](https://awgcars.ru/) · [Source](https://github.com/mirozdanie6v/autoworld) |
+| MAX TOUR | Full-stack travel sales and role-based operations demo | [Application](https://max-tour.viiversion.com/) · [Source](https://github.com/mirozdanie6v/MAX-TOUR) |
+| UNIQ Smart Rent | Rental catalog, pricing and request lifecycle; manager-confirmation boundary | [Application](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Source](https://github.com/mirozdanie6v/uniq-smart-rent) |
+| Love Travel | Travel catalog, consultation and operational interfaces; Bókun integration boundary | [Demo](https://lovetravel.viiversion.com/) · [Source](https://github.com/mirozdanie6v/LoveTravel-) |
+| AVE Dental | Multilingual clinic booking prototype | [Prototype](https://ave-dental-miniapp.vercel.app/) |
+| PET NIKA | Veterinary customer profiles, appointment flow and admin demo | [Prototype](https://pet-nika.viiversion.com/) · [Source](https://github.com/mirozdanie6v/pet-nika) |
+| TRUE SURF | Booking, client profile and repeat-visit flow | [Prototype](https://truesurf-app.viiversion.com/) · [Source](https://github.com/mirozdanie6v/true-surf) |
+| G-Beauty | Landing, booking and demo workspace | [Prototype](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/) · [Source](https://github.com/mirozdanie6v/gbeauty-production) |
+| Russian Information Center | Travel customer journey and sales-system concept | [Concept](https://rusinfocenter.viiversion.com/) · [Source](https://github.com/mirozdanie6v/rusinfocenter) |
+
+## Proprietary software & engineering tools
+
+### Universal Proposal Orchestrator / VIIVERSION Proposal Studio
+
+**Implemented agent-plugin package; public product information.** A structured AI-assisted pipeline for producing tailored commercial proposals: research, evidence-based diagnosis, solution architecture, commercial model, independent reviews, writing, visual design and PDF delivery.
+
+```text
+Business brief → Research → Diagnosis → Solution & commercial model
+→ Review gates → Proposal content → Design → PDF
+```
+
+The implementation uses staged skill orchestration, typed artifact contracts, bounded revisions and offline package/schema validation. Proposal Studio is the branded portable product package. Source is private; store listing and release approval are not claimed.
+
+[Product information](https://viiversion.com/proposal-studio/)
+
+### VIIVERSION Demo Studio
+
+**Public engineering toolkit.** Converts a web walkthrough goal into an executable scenario, captures real application interactions with Playwright, produces a semantic timeline and renders edited video using FFmpeg. Includes REST/MCP interfaces and optional AI-assisted planning and narration.
+
+```text
+Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → MP4
+```
+
+[Source and setup](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Actual recorded walkthroughs](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos)
+
+### Mini App Factory
+
+**Proprietary platform under development.** Contract-driven multi-agent engineering pipeline for client-specific Mini Apps and landing pages, with persistent orchestration, approvals, build lineage and preview QA. Controlled production release is still in progress; no public subscription launch is claimed.
+
+### VIIVERSION AI Engineer
+
+**Proprietary engineering product under development.** Verified WordPress change workflow built around typed plans, deterministic approvals, snapshots, execution, result verification and undo. Production readiness and reliability benchmarks are not claimed.
+
+### Event Video Human Editor
+
+**Research and engineering prototype.** Local semantic video analysis using vision-language models and OpenCV, creating structured evidence for editorial decisions. Full automated editing is not claimed.
+
+### Clinic Application Framework
+
+**Reusable public engineering framework.** Client configuration, provider adapters and shared runtime data generation for customer applications and operational workflows.
+
+[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
+
+---
+
+[Company website](https://viiversion.com/) · [Contact](mailto:info@viiversion.com)
+
+Status statements reflect documented source scope. Newly listed public demo URLs are documented project addresses, not a fresh uptime certification. No confidential client records, private repository links or proprietary source files are included.
