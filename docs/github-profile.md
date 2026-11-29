@@ -67,6 +67,14 @@ We define acceptance criteria, integration contracts and data boundaries; implem
 - Keep credentials out of version control and review authorization before production rollout.
 - Document interfaces, data flows and operational limitations.
 
+## Engineering standards & technical evidence
+
+- [Engineering Handbook](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md) — our intended baseline for architecture, code review, tests, release readiness and security.
+- [Architecture Decision Record template](https://github.com/mirozdanie6v/viiversion/blob/main/docs/architecture-decision-template.md) — documenting tradeoffs and validation.
+- [Security reporting](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md) — private vulnerability reporting.
+
+Each selected repository now includes a system overview, repeatable local verification commands and a link to workflow history. Where a CI workflow is verified to exist, its README displays a live GitHub Actions status badge.
+
 ## The team
 
 <table>
