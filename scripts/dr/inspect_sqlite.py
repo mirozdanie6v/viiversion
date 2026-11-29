@@ -8,6 +8,7 @@ import sqlite3
 import sys
 import tempfile
 import zipfile
+from contextlib import closing
 
 
 def fingerprint(connection):
@@ -32,13 +33,13 @@ def fingerprint(connection):
 
 
 def restore_sql(data):
-    with sqlite3.connect(':memory:') as source:
+    with closing(sqlite3.connect(':memory:')) as source:
         # A dump must not attach or write any filesystem database.
         source.set_authorizer(lambda action, *args: sqlite3.SQLITE_DENY if action in (sqlite3.SQLITE_ATTACH, sqlite3.SQLITE_DETACH) else sqlite3.SQLITE_OK)
         source.executescript(data.decode('utf8'))
         source.commit()
         before = fingerprint(source)
-        with sqlite3.connect(':memory:') as restored:
+        with closing(sqlite3.connect(':memory:')) as restored:
             source.backup(restored)
             after = fingerprint(restored)
         if before != after:
@@ -65,9 +66,9 @@ def restore_do(data, scratch_root):
                 raise ValueError('scratch path escaped protected root')
             for name in names:
                 (work / name).write_bytes(archive.read(name))
-            with sqlite3.connect(work / 'main.sqlite') as source:
+            with closing(sqlite3.connect(work / 'main.sqlite')) as source:
                 before = fingerprint(source)
-                with sqlite3.connect(':memory:') as restored:
+                with closing(sqlite3.connect(':memory:')) as restored:
                     source.backup(restored)
                     after = fingerprint(restored)
                 if before != after:

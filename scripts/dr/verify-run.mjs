@@ -38,15 +38,16 @@ async function files(root) {
   const result = [];
   for (const entry of entries) {
     const target = path.join(root, entry.name);
+    if (entry.isDirectory() && ['archives', 'readback'].includes(entry.name)) continue;
     if (entry.isSymbolicLink()) throw new Error('Symlinks forbidden in backup archive');
     if (entry.isDirectory()) result.push(...await files(target));
     else if (entry.name.endsWith('.vii-backup')) result.push(target);
   }
   return result;
 }
-export async function verifyRun(root) {
+export async function verifyRun(root, keyRoot = root) {
   root = path.resolve(root);
-  const key = await recoveryKey(root);
+  const key = await recoveryKey(keyRoot);
   const reportsPath = path.join(root, 'verified-manifest.json');
   let reports = [];
   try { reports = JSON.parse(await fs.readFile(reportsPath, 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
@@ -82,5 +83,5 @@ export async function verifyRun(root) {
   return { files: reports.length, d1: reports.filter(r => r.sqlite?.integrity === 'ok').length, durableObjects: objectIds.size, failures: reports.filter(r => !r.verified).length };
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  verifyRun(process.argv[2]).then(r => { console.log(JSON.stringify(r)); if (r.failures) process.exitCode = 1; }).catch(() => { console.error('Backup verification failed; protected details omitted.'); process.exitCode = 1; });
+  verifyRun(process.argv[2], process.argv[3]).then(r => { console.log(JSON.stringify(r)); if (r.failures) process.exitCode = 1; }).catch(() => { console.error('Backup verification failed; protected details omitted.'); process.exitCode = 1; });
 }

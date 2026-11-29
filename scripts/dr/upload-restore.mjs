@@ -13,7 +13,7 @@ async function upload(root) {
   const receipts = [];
   for (const task of tasks) {
     if (!task.testDatabaseName.startsWith('vii213-restore-')) throw new Error('Test database required');
-    if (!/^d1\/[a-zA-Z0-9_-]+\.sql$/.test(task.source)) throw new Error('Invalid source');
+    if (!/^d1(?:-import)?\/[a-zA-Z0-9_-]+\.sql$/.test(task.source)) throw new Error('Invalid source');
     const data = open(JSON.parse(await fs.readFile(path.join(root, task.source + '.vii-backup'), 'utf8')), key);
     if (createHash('md5').update(data).digest('hex') !== task.etag) throw new Error('Source digest mismatch');
     const url = new URL(task.upload_url);
