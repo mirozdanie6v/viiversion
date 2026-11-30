@@ -65,7 +65,7 @@ export async function verifyRun(root, keyRoot = root) {
       report.innerSha256 = sha256(data);
     }
     const name = envelope.header.name;
-    if (name.startsWith('d1/')) report.sqlite = await inspect({ kind: 'd1', data: data.toString('base64') });
+    if (name.startsWith('d1/') || name.startsWith('d1-import-v2/')) report.sqlite = await inspect({ kind: 'd1', data: data.toString('base64') });
     if (name.startsWith('do/')) {
       const bundle = JSON.parse(data);
       const entries = Array.isArray(bundle) ? bundle : bundle.entries;
@@ -80,7 +80,7 @@ export async function verifyRun(root, keyRoot = root) {
     console.log(JSON.stringify({ verified: report.verified, name, durableObjects: report.durableObjects?.length }));
   }
   const objectIds = new Set(reports.flatMap(r => (r.durableObjects || []).filter(d => d.integrity === 'ok').map(d => d.class + ':' + d.id)));
-  return { files: reports.length, d1: reports.filter(r => r.sqlite?.integrity === 'ok').length, durableObjects: objectIds.size, failures: reports.filter(r => !r.verified).length };
+  return { files: reports.length, d1: reports.filter(r => r.name.startsWith('d1/') && r.sqlite?.integrity === 'ok').length, durableObjects: objectIds.size, failures: reports.filter(r => !r.verified).length };
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   verifyRun(process.argv[2], process.argv[3]).then(r => { console.log(JSON.stringify(r)); if (r.failures) process.exitCode = 1; }).catch(() => { console.error('Backup verification failed; protected details omitted.'); process.exitCode = 1; });

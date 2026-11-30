@@ -25,18 +25,18 @@ async function main(root) {
   const privateKey = await recoveryKey(root);
   const publicKey = await fs.readFile(path.join(root, 'recipient.pem'));
   const reports = [];
-  await fs.mkdir(path.join(root, 'd1-import'), { recursive: true });
+  await fs.mkdir(path.join(root, 'd1-import-v2'), { recursive: true });
   for (const file of await fs.readdir(path.join(root, 'd1'))) {
     if (!file.endsWith('.sql.vii-backup')) continue;
     const original = open(JSON.parse(await fs.readFile(path.join(root, 'd1', file))), privateKey);
     const result = await prepare(original);
     const normalized = Buffer.from(result.normalized, 'base64');
     const name = file.slice(0, -'.sql.vii-backup'.length);
-    const source = 'd1-import/' + name + '.sql';
+    const source = 'd1-import-v2/' + name + '.sql';
     await fs.writeFile(path.join(root, source + '.vii-backup'), JSON.stringify(seal(normalized, source, publicKey)));
     reports.push({ name, originalSource: 'd1/' + name + '.sql', source, etag: createHash('md5').update(normalized).digest('hex'), ...result.evidence });
     console.log(JSON.stringify({ name, ...result.evidence }));
   }
-  await fs.writeFile(path.join(root, 'prepared-imports.json'), JSON.stringify(reports, null, 2));
+  await fs.writeFile(path.join(root, 'prepared-imports-v2.json'), JSON.stringify(reports, null, 2));
 }
 main(process.argv[2]).catch(() => { console.error('D1 import preparation failed; protected details omitted.'); process.exitCode = 1; });

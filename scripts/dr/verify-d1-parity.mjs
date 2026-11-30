@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { open } from './envelope.mjs';
+import { open, sha256 } from './envelope.mjs';
 import { recoveryKey } from './verify-run.mjs';
 
 async function main(root) {
@@ -18,7 +18,8 @@ async function main(root) {
     const result = restored.find(r => r.name === 'd1/' + source.name + '.sql');
     if (!result) throw new Error('Missing restored database');
     const sourceSchema = normalize(source.schema), targetSchema = normalize(result.schema);
-    return { name: source.name, tables: Object.keys(source.counts).length, schemaObjects: sourceSchema.length, schemaMatch: JSON.stringify(sourceSchema) === JSON.stringify(targetSchema), countsMatch: Object.entries(source.counts).every(([table, count]) => result.counts[table] === count), integrity: result.integrity };
+    const canonical = sourceSchema.toSorted((a,b) => a[0] === b[0] ? (a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : 0) : (a[0] < b[0] ? -1 : 1));
+    return { name: source.name, tables: Object.keys(source.counts).length, schemaObjects: sourceSchema.length, schemaSha256: sha256(JSON.stringify(canonical)), schemaMatch: JSON.stringify(sourceSchema) === JSON.stringify(targetSchema), countsMatch: Object.entries(source.counts).every(([table, count]) => result.counts[table] === count), integrity: result.integrity };
   });
   await fs.writeFile(path.join(root, 'd1-parity-evidence.json'), JSON.stringify(reports, null, 2));
   console.log(JSON.stringify(reports));

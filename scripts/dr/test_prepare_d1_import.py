@@ -16,6 +16,13 @@ class PreparationTests(unittest.TestCase):
         self.assertLess(normalized.index(b'CREATE TABLE branches'), normalized.index(b'INSERT INTO child'))
         self.assertTrue(proof['foreignKeysEnabled'])
         self.assertTrue(proof['dataMatch'])
+        self.assertTrue(proof['statementCommitParity'])
+        self.assertLess(normalized.index(b'INSERT INTO branches'), normalized.index(b'INSERT INTO child'))
+
+    def test_cyclic_table_dependencies_fail_closed(self):
+        data = b'CREATE TABLE a(id INTEGER PRIMARY KEY,b INTEGER REFERENCES b(id)); CREATE TABLE b(id INTEGER PRIMARY KEY,a INTEGER REFERENCES a(id));'
+        with self.assertRaises(ValueError):
+            module.prepare(data)
 
     def test_semicolons_and_trigger_bodies_are_not_split(self):
         data = b"CREATE TABLE t(value TEXT); INSERT INTO t VALUES('one;two'); CREATE TRIGGER keep AFTER INSERT ON t BEGIN SELECT 1; SELECT 2; END;"

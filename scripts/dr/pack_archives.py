@@ -17,7 +17,9 @@ def pack(root, max_bytes=70 * 1024 * 1024):
     catalog = json.loads(catalog_path.read_text()) if catalog_path.exists() else []
     known = {entry['encryptedSha256'] for part in catalog for entry in part['files']}
     reports = json.loads((root / 'verified-manifest.json').read_text())
-    pending = [r for r in reports if r['verified'] and r['encryptedSha256'] not in known]
+    # Keep the previous failed import variants locally for diagnosis, but do not
+    # present them as the recommended cloud recovery path in external archives.
+    pending = [r for r in reports if r['verified'] and r['encryptedSha256'] not in known and not r.get('name', '').startswith('d1-import/')]
     directory = root / 'archives'
     directory.mkdir(exist_ok=True)
     while pending:
