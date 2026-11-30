@@ -5,6 +5,7 @@ on:
     paths:
       - 'site_assets/home-review05.html'
       - 'scripts/build-product-site.py'
+      - 'scripts/site_content.py'
       - 'scripts/build-proposal-pages.py'
       - '.github/workflows/deploy-production.yml'
   workflow_dispatch:
@@ -32,6 +33,12 @@ jobs:
           grep -Fq 'VII-HOME-REVIEW05-PRODUCTION' public/index.html
           grep -Fq 'VII-HOME-REVIEW05-PRODUCTION' public/en/index.html
           grep -Fq 'class="lead-form"' public/contact/index.html
+          for section in solutions industries products cases enterprise software partners about contact privacy; do
+            test -s "public/$section/index.html"
+            test -s "public/en/$section/index.html"
+            grep -Fq "href=\"/$section/\"" public/index.html
+            grep -Fq "href=\"/en/$section/\"" public/en/index.html
+          done
           node --check src/worker.js
           npx wrangler deploy --dry-run --outdir /tmp/viiversion-worker
       - name: Publish existing Worker

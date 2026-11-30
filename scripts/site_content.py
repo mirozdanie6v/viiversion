@@ -101,17 +101,17 @@ TEAM = {
 
 NAV = {
     "ru": [
-        ("Системы", "/#systems"),
+        ("Решения", "/solutions/"),
         ("Кейсы", "/cases/"),
-        ("Отрасли", "/#industries"),
+        ("Отрасли", "/industries/"),
         ("Компоненты", "/products/"),
         ("Инженерия", "/enterprise/"),
         ("О нас", "/about/"),
     ],
     "en": [
-        ("Systems", "/#systems"),
+        ("Solutions", "/solutions/"),
         ("Cases", "/cases/"),
-        ("Industries", "/#industries"),
+        ("Industries", "/industries/"),
         ("Building blocks", "/products/"),
         ("Engineering", "/enterprise/"),
         ("About", "/about/"),

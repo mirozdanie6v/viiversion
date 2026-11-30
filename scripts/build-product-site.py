@@ -1009,7 +1009,7 @@ for lang in LANGS:
     h = re.sub(r"<title>.*?</title>", f"<title>{escape(title)}</title>" + meta, review_template, count=1)
     if lang == "en":
         h = h.replace('<html lang="ru">','<html lang="en">',1)
-        for path in ("contact", "products", "cases", "enterprise", "privacy"):
+        for path in ("contact", "products", "cases", "enterprise", "privacy", "solutions", "industries", "about", "software", "partners"):
             h = h.replace(f'href="/{path}/"', f'href="/en/{path}/"')
         for a,b in (("Продукты","Products"),("Кейсы","Cases"),("Конфиденциальность","Privacy")):
             h = h.replace(f">{a}</a>", f">{b}</a>")
