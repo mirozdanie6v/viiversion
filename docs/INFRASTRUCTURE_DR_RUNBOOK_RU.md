@@ -28,13 +28,15 @@ SHA-256; recipient текущего запуска — RSA 3072. PKCS#8 private 
 копирование пароля в clipboard автоматически):
 
 ```powershell
-powershell.exe -NoProfile -STA -File viiversion/scripts/dr/copy-recovery-password.ps1 -BackupRoot private-backups -CopyToClipboard
+powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File viiversion/scripts/dr/copy-recovery-password.ps1 -BackupRoot private-backups -CopyToClipboard
 ```
 
 Команда помещает пароль в clipboard без вывода и без plaintext-файла. Сохранить
 его в независимый менеджер паролей, затем очистить clipboard. Не вставлять пароль
 в чат. До подтверждения независимого хранения VII-213 не считать завершённой
 для сценария потери компьютера/Windows-профиля.
+`-ExecutionPolicy Bypass` действует только для этого процесса: постоянные
+политики Windows не меняются. Это нужно при стандартном запрете запуска `.ps1`.
 
 ## Состав исходного снимка 29 ноября
 
