@@ -38,6 +38,12 @@
   QA не отправляет email/webhook. Исправление webhook для QA пока в PR #45.
   Повторная отправка пользовательской формы с новым ID отдельно не проверена;
   проверка alarm replay не доказывает end-to-end submission idempotency.
+- Demo Studio local fallback на commit `802dad6a4c12e8dc3e0091a163b1973f7f88c16a`:
+  настоящий `runScenario`/Playwright прошёл goto → click → assert на синтетической
+  localhost-странице. Записан WebM 27 004 bytes, декодирование Chromium 640×480
+  PASS, requests=1/writes=0; Containers и платные API не использовались.
+  TypeScript PASS. Это подтверждает capture по требованию на существующем Windows
+  компьютере, не полную замену server job queue, final renderer, TTS или Showreel.
 
 ## Что ещё делаю автоматически
 
@@ -49,7 +55,8 @@
    Клиентские media не помещать в GitHub; источник остаётся для rollback.
 4. Проверка Browser lifecycle/429, quotas AI/Workflow и graceful degradation.
 5. Проверка существующего local/Docker runner для Demo Studio/Showreel,
-   сохранение artifacts/state и диагностика `clientDisconnected`.
+   server job queue, final renderer/TTS, сохранение artifacts/state и диагностика
+   `clientDisconnected`. Базовый локальный capture уже подтверждён выше.
 6. Автоматические browser/API сценарии с synthetic data и stub integrations:
    booking, роли, валидация, повторные запросы, отказ провайдера и восстановление.
    Новых платных подписок или распределения одного workload ради обхода квот нет.
@@ -126,7 +133,7 @@ DR-QA заявки/уведомления, без платежей, реальн
 другая постоянно включённая машина, указать название и защищённый способ доступа
 (не пароль). Если её нет — выбрать запуск по требованию на существующем компьютере
 или временную паузу тяжёлой генерации Demo Studio/Showreel с сохранением разработок.
-Новые платные машины не создавать. Конкретный локальный runner проверяет агент;
+Новые платные машины не создавать. Базовый локальный capture проверен агентом;
 круглосуточную доступность владельческой машины нельзя вывести из source/API.
 
 ## Источники ограничений
