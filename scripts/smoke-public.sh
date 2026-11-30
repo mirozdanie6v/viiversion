@@ -41,7 +41,8 @@ check_absent() {
 }
 
 # Canonical commercial architecture.
-check "$BASE/" "Четыре контура одной цифровой системы"
+check "$BASE/" "VII-HOME-REVIEW05-PRODUCTION"
+check "$BASE/" "Искусственный интеллект, системная интеграция и автоматизация бизнеса"
 check "$BASE/products/" "Онлайн-бронирование"
 check "$BASE/products/online-booking/" "Первый пакет"
 check "$BASE/products/system-integration/" "Интеграция двух систем"
@@ -50,7 +51,7 @@ check "$BASE/industries/tourism/" "Типовой цифровой контур"
 check "$BASE/software/" "Proposal Studio"
 check "$BASE/partners/" "Mini App Factory"
 check "$BASE/enterprise/" "Сложные внутренние системы"
-check "$BASE/en/" "We design and build digital systems around the real business process"
+check "$BASE/en/" "Artificial intelligence, systems integration and business automation"
 check "$BASE/sitemap.xml" "viiversion.com/products/online-booking/"
 
 # Legacy commercial URLs must remain non-indexable compatibility pages.

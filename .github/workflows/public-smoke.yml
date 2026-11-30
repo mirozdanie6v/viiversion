@@ -52,16 +52,15 @@ jobs:
           fetch_page "$CUSTOM/sitemap.xml" "$sitemap"
           fetch_page "$CUSTOM/assets/cases/max-tour.webp" "$shot"
 
-          require_text "$main" "Четыре контура одной цифровой системы" "system-first home"
-          require_text "$main" "Системы, которые можно открыть и проверить" "proof before catalogue"
-          require_text "$main" "Компоненты — ниже уровнем, чем сама система" "building blocks below systems"
+          require_text "$main" "VII-HOME-REVIEW05-PRODUCTION" "approved homepage"
+          require_text "$main" "Искусственный интеллект, системная интеграция и автоматизация бизнеса" "approved hero"
           reject_text "$main" 'data-industry-tab="enterprise"' "enterprise industry tab"
           require_text "$product" "Первый пакет" "canonical product starter"
           require_text "$product" "8–18M ₫" "canonical product price"
           require_text "$software" "Программные продукты VIIVERSION" "software path"
           require_text "$partners" "Для агентств, интеграторов и платформ" "partner path"
           require_text "$cases" "ИНТЕРАКТИВНОЕ ДЕМО" "proof status"
-          require_text "$en" "We design and build digital systems around the real business process" "aligned English hero"
+          require_text "$en" "Artificial intelligence, systems integration and business automation" "aligned English hero"
           require_text "$privacy" "Заявки" "lead privacy page"
           require_text "$privacy" "Cloudflare" "lead storage disclosure"
           require_text "$oldmodule" "noindex,follow" "old module noindex"
@@ -72,13 +71,13 @@ jobs:
 
           for _ in $(seq 1 40); do
             code="$(curl -sS --connect-timeout 10 --max-time 20 -o "$api" -w '%{http_code}' "$CUSTOM/api/leads/health" || true)"
-            if [[ "$code" == "200" ]] && grep -Fq '"version":"canonical-v3"' "$api"; then
-              echo "OK lead API canonical-v3"
+            if [[ "$code" == "200" ]] && grep -Fq '"version":"canonical-v4-verified-inboxes"' "$api"; then
+              echo "OK lead API canonical-v4-verified-inboxes"
               break
             fi
             sleep 6
           done
-          grep -Fq '"version":"canonical-v3"' "$api" || { echo "FAIL lead API canonical-v3" >&2; exit 1; }
+          grep -Fq '"version":"canonical-v4-verified-inboxes"' "$api" || { echo "FAIL lead API canonical-v4-verified-inboxes" >&2; exit 1; }
 
           # Exercise real Durable Object storage with a disposable QA record.
           code="$(curl -sS -o "$api" -w '%{http_code}' -X POST "$CUSTOM/api/leads" -H 'content-type: application/json' --data '{"contact":"qa@example.invalid","task":"QA storage probe","qa":true}' || true)"

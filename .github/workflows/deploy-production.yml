@@ -1,0 +1,45 @@
+name: Deploy VIIVERSION production
+on:
+  push:
+    branches: [viiversion]
+    paths:
+      - 'site_assets/home-review05.html'
+      - 'scripts/build-product-site.py'
+      - '.github/workflows/deploy-production.yml'
+  workflow_dispatch:
+concurrency:
+  group: viiversion-production
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_ACCOUNT_ID: f4935962036fd500d34335e0b174b227
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Build and validate
+        run: |
+          set -euo pipefail
+          npm run build
+          grep -Fq 'VII-HOME-REVIEW05-PRODUCTION' public/index.html
+          grep -Fq 'VII-HOME-REVIEW05-PRODUCTION' public/en/index.html
+          grep -Fq 'class="lead-form"' public/contact/index.html
+          node --check src/worker.js
+          npx wrangler deploy --dry-run --outdir /tmp/viiversion-worker
+      - name: Publish existing Worker
+        run: |
+          test -n "${CLOUDFLARE_API_TOKEN:-}" || { echo "::error::Repository CLOUDFLARE_API_TOKEN is unavailable"; exit 1; }
+          npx wrangler deploy
+      - name: Verify custom domain and worker endpoint
+        run: |
+          set -euo pipefail
+          for host in https://viiversion.com https://landing.viiversion.workers.dev; do
+            BASE="$host" bash scripts/smoke-public.sh
+          done

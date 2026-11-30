@@ -998,6 +998,45 @@ for lang in LANGS:
             pages[rel]=redirect_page(lang,target)
             redirect_rels.add(rel)
 
+# Production homepage: approved Review 05. Existing product routes, lead API and proof pages remain intact.
+review_template = (ROOT / "site_assets" / "home-review05.html").read_text(encoding="utf-8")
+for lang in LANGS:
+    canonical = BASE + loc(lang, "/")
+    alt = BASE + alternate(lang, "/")
+    desc = BRAND[lang]["hero_lead"]
+    title = "VIIVERSION — " + ("Искусственный интеллект, системная интеграция и автоматизация бизнеса" if lang == "ru" else "Artificial intelligence, systems integration and business automation")
+    meta = f'<meta name="description" content="{escape(desc)}"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="ru" href="{BASE}/"><link rel="alternate" hreflang="en" href="{BASE}/en/"><link rel="alternate" hreflang="x-default" href="{BASE}/"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}"><meta property="og:url" content="{canonical}">'
+    h = re.sub(r"<title>.*?</title>", f"<title>{escape(title)}</title>" + meta, review_template, count=1)
+    if lang == "en":
+        h = h.replace('<html lang="ru">','<html lang="en">',1)
+        for path in ("contact", "products", "cases", "enterprise", "privacy"):
+            h = h.replace(f'href="/{path}/"', f'href="/en/{path}/"')
+        for a,b in (("Продукты","Products"),("Кейсы","Cases"),("Конфиденциальность","Privacy")):
+            h = h.replace(f">{a}</a>", f">{b}</a>")
+    pages[("" if lang == "ru" else "en/") + "index.html"] = h
+
+# Shared brand tokens for generated product, case, industry and contact pages.
+CSS += r'''
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&family=Onest:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+:root{--ink:#130E0C;--muted:#62574F;--line:#E5DDD6;--soft:#FAF8F6;--soft2:#F0E9E3;--blue:#25649A;--navy:#130E0C;--r:8px;--shadow:0 12px 36px rgba(19,14,12,.06);--vii-azure:#80C5FF;--vii-champagne:#E2B979}
+body{background:#FAF8F6;color:var(--ink);font-family:Onest,system-ui,sans-serif}
+h1,h2,h3,.brand-word{font-family:Geologica,Onest,system-ui,sans-serif}
+.eyebrow,.kicker,.status{font-family:"JetBrains Mono",monospace;letter-spacing:.055em}
+.site-header{background:rgba(250,248,246,.96);border-color:var(--line)}
+.hero,.page-hero{background:#130E0C;color:#FAF8F6}
+.hero p,.page-hero p{color:#BBAEA6}
+.hero .eyebrow,.page-hero .eyebrow,.hero .text-link,.page-hero .text-link{color:#80C5FF}
+.page-hero .breadcrumb,.page-hero .breadcrumb a{color:#BBAEA6}
+.card,.component-card,.btn-secondary,.lang-link{border-color:var(--line);border-radius:8px}
+.header-cta,.btn{border-radius:8px}
+.header-cta,.btn-primary{background:#130E0C;color:#FAF8F6}
+.header-cta:hover,.btn-primary:hover{background:#25649A;color:#FAF8F6}
+.hero .btn-primary,.page-hero .btn-primary{background:#80C5FF;color:#130E0C}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #25649A;outline-offset:3px}
+'''
+# CSS @import must precede all other rules.
+CSS = CSS[CSS.rfind("@import url("):CSS.rfind("@import url(")+CSS[CSS.rfind("@import url("):].index(";")+1] + "\n" + CSS[:CSS.rfind("@import url(")] + CSS[CSS.rfind("@import url(")+CSS[CSS.rfind("@import url("):].index(";")+1:]
+
 assets=PUBLIC/"assets"
 assets.mkdir(parents=True,exist_ok=True)
 team_src=ROOT/"site_assets"/"team"
@@ -1053,8 +1092,9 @@ home_text=(PUBLIC/"index.html").read_text(encoding="utf-8")
 for bad in ("коммерческих ядер","buyer journey","Entry offers","client work","Большая продажа"):
     if bad in home_text:
         raise SystemExit("Client-facing jargon leaked into home: "+bad)
-for marker in ("Разработка кастомных ИТ-систем, мобильных приложений и сквозных интеграций.","Связываем ваши сайты, облачные сервисы, CRM и мессенджеры в единый автоматизированный контур. Строим модульную архитектуру, которая позволяет внедрять решения поэтапно и масштабировать бизнес без остановки текущих операций.","Четыре контура одной цифровой системы","Системы, которые можно открыть и проверить","Компоненты — ниже уровнем, чем сама система"):
+for marker in ("VII-HOME-REVIEW05-PRODUCTION", "Искусственный интеллект, системная интеграция и автоматизация бизнеса", "Привлечь больше клиентов", "Управлять бизнесом эффективнее", 'id="taskpanel"', 'id="team"'):
     if marker not in home_text:
         raise SystemExit("Product site QA missing: "+marker)
+
 
 print(f"PASS: VIIVERSION canonical product site generated: {len(pages)} pages including noindex legacy redirects + assets + sitemap.")
