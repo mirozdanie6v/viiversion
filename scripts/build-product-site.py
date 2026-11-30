@@ -1013,6 +1013,17 @@ for lang in LANGS:
             h = h.replace(f'href="/{path}/"', f'href="/en/{path}/"')
         for a,b in (("Продукты","Products"),("Кейсы","Cases"),("Конфиденциальность","Privacy")):
             h = h.replace(f">{a}</a>", f">{b}</a>")
+    # Render business goals into HTML for no-JS readers and crawlers. Client JS retains disclosure behavior.
+    import json as _home_json
+    _home_goals = _home_json.JSONDecoder().raw_decode(review_template.split("const DATA=", 1)[1])[0][lang]
+    _home_buttons = "".join(
+        f'<button class="tile" aria-expanded="false" aria-controls="taskpanel" type="button" data-i="{i}" data-accent="{"gold" if i < 3 else "azure"}"><strong>{escape(goal["t"])}</strong><svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+        for i, goal in enumerate(_home_goals)
+    )
+    assert len(_home_goals) == 6
+    h = h.replace('<div class="tiles" id="tiles"></div>', '<div class="tiles" id="tiles">' + _home_buttons + '</div>', 1)
+    if lang == "en":
+        h = h.replace('>Обсудить задачу</a>', '>Discuss your project</a>', 1).replace('>Посмотреть проекты</a>', '>Explore our projects</a>', 1)
     pages[("" if lang == "ru" else "en/") + "index.html"] = h
 
 # Shared brand tokens for generated product, case, industry and contact pages.
