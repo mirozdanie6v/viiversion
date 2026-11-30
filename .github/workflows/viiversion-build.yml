@@ -46,13 +46,12 @@ jobs:
           test -s public/assets/cases/uniq-smart-rent.webp
           test -s public/assets/cases/pet-nika.webp
 
-          grep -Fq "Разработка кастомных ИТ-систем, мобильных приложений и сквозных интеграций." public/index.html
-          grep -Fq "Четыре контура одной цифровой системы" public/index.html
-          grep -Fq "Системы, которые можно открыть и проверить" public/index.html
-          grep -Fq "Компоненты — ниже уровнем, чем сама система" public/index.html
-          grep -Fq 'data-industry-tab="hotels"' public/index.html
-          grep -Fq 'data-industry-tab="shops"' public/index.html
-          ! grep -Fq 'data-industry-tab="enterprise"' public/index.html
+          grep -Fq 'VII-HOME-REVIEW05-PRODUCTION' public/index.html
+          grep -Fq "Искусственный интеллект, системная интеграция и автоматизация бизнеса" public/index.html
+          grep -Fq 'id="taskpanel"' public/index.html
+          grep -Fq 'id="team"' public/index.html
+          grep -Fq 'Привлечь больше клиентов' public/index.html
+          grep -Fq 'Artificial intelligence, systems integration and business automation' public/en/index.html
 
           grep -Fq "Первый пакет" public/products/online-booking/index.html
           grep -Fq "8–18M ₫" public/products/online-booking/index.html
@@ -69,7 +68,7 @@ jobs:
 
           grep -Fq '/api/leads' public/assets/viiversion.js
           grep -Fq 'landingPage' public/assets/viiversion.js
-          grep -Fq 'class="lead-form"' public/index.html
+          grep -Fq 'class="lead-form"' public/contact/index.html
           grep -Fq 'href="/en/products/"' public/en/index.html
           grep -Fq 'href="/en/cases/"' public/en/index.html
           grep -Fq 'href="/en/enterprise/"' public/en/index.html
