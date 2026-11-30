@@ -63,7 +63,11 @@ Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → M
 
 ### Mini App Factory
 
-**Proprietary platform under development.** Contract-driven multi-agent engineering pipeline for client-specific Mini Apps and landing pages, with persistent orchestration, approvals, build lineage and preview QA. Controlled production release is still in progress; no public subscription launch is claimed.
+**Proprietary platform under development.** Contract-driven multi-agent engineering for client-specific Mini Apps and web experiences. Persistent Cloudflare orchestration coordinates isolated Workers AI specialists, validates handoffs, maintains client-code lineage and generates immutable previews with browser QA evidence. G0–G9 are documented as complete; controlled production release and the end-to-end Golden Run remain outstanding.
+
+[![Mini App Factory architecture and engineering](assets/mini-app-factory-cover.svg)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
+
+[Read the full engineering case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
 
 ### VIIVERSION AI Engineer
 
