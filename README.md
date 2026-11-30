@@ -6,6 +6,19 @@ We build digital products and connect them to the systems businesses already use
 
 [**Company website**](https://viiversion.com/) · [**Русская версия**](https://ru.viiversion.com/) · [**Contact the team**](mailto:info@viiversion.com)
 
+<!-- case-library-navigation:start -->
+## Explore the case library
+
+**[All product and engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)** · [Verification and known issues](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/verification-2026-11-30.md)
+
+- **Commerce & rental:** [AutoWorld](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) · [UNIQ Smart Rent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md).
+- **Travel & activities:** [MAX TOUR Mini App](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) · [Love Travel](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lovetravel.md) · [Russian Information Center](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/rusinfocenter.md) · [TRUE SURF](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [MAX TOUR website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour-website.md).
+- **Hospitality:** [LUME](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lume.md) · [The Cloud](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/the-cloud.md).
+- **Health & beauty:** [AVE Dental](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ave-dental.md) · [PET NIKA](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/pet-nika.md) · [G-Beauty](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/g-beauty.md).
+- **Engineering products:** [Proposal Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/proposal-studio.md) · [Demo Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md) · [Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md) · [AI Engineer](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ai-engineer.md) · [Event Video Human Editor](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/event-video-human-editor.md) · [Clinic Framework](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/clinic-framework.md) · [VIIVERSION website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/viiversion-website.md).
+
+<!-- case-library-navigation:end -->
+
 ## Selected work
 
 ### AutoWorld Georgia — automotive sales platform
@@ -55,6 +68,10 @@ Branded restaurant booking experience, designed around a direct table-request jo
 Mobile-first menu discovery, dining-space selection, reservation steps, guest interface and concierge experience in English, Russian and Vietnamese.
 
 [Open prototype](https://lume.viiversion.com/) · [Case overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#lume--sky-dining--bar)
+
+<p><a href="docs/cases/lume.md"><img src="docs/assets/demos/lume.webp" width="245" alt="LUME — actual guest interface"></a> <a href="docs/cases/the-cloud.md"><img src="docs/assets/demos/the-cloud.webp" width="245" alt="The Cloud — actual guest interface"></a></p>
+
+[LUME walkthrough and engineering case](docs/cases/lume.md) · [The Cloud walkthrough and engineering case](docs/cases/the-cloud.md)
 
 ### More client solutions
 

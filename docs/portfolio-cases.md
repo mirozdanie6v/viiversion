@@ -4,6 +4,8 @@
 
 The portfolio distinguishes commercial client projects, inspectable prototypes, reusable tools and software under development. Private source repositories remain private.
 
+[**Browse the expanded case library: detailed product pages, recordings and technical evidence**](cases/README.md)
+
 ## Client solutions
 
 ### The Cloud — restaurant reservation experience

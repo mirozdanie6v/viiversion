@@ -53,5 +53,27 @@
     "gifBytes": 1071680,
     "editing": "MAX TOUR: approximately 2x playback; other clips: excerpt at original speed",
     "dataBoundary": "Unauthenticated public browsing; no customer record entry, order submission or payment"
+  },
+  {
+    "project": "lume",
+    "recordedAtUtc": "2026-11-30T07:31:38.481Z",
+    "capture": "VIIVERSION Demo Studio runScenario, standard browser video",
+    "success": true,
+    "sourceUrl": "https://lume.viiversion.com/",
+    "deploymentRevision": "Not established; live public deployment was recorded",
+    "gifBytes": 2686379,
+    "editing": "14-second excerpt at original speed, 5 fps, 360 px wide",
+    "dataBoundary": "Unauthenticated public guest navigation; no admin views, customer records, booking submission, AI request or payment"
+  },
+  {
+    "project": "the-cloud",
+    "recordedAtUtc": "2026-11-30T07:31:57.815Z",
+    "capture": "VIIVERSION Demo Studio runScenario, standard browser video",
+    "success": true,
+    "sourceUrl": "https://thecloud.viiversion.com/",
+    "deploymentRevision": "Not established; live public deployment was recorded",
+    "gifBytes": 2816064,
+    "editing": "14-second excerpt at original speed, 5 fps, 360 px wide",
+    "dataBoundary": "Unauthenticated public guest navigation; no admin views, customer records, booking submission, AI request or payment"
   }
 ]

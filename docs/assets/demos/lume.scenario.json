@@ -1,0 +1,49 @@
+{
+  "name": "LUME public menu and reservation interface",
+  "baseUrl": "https://lume.viiversion.com/",
+  "steps": [
+    {
+      "action": "goto",
+      "url": "/",
+      "pauseAfterMs": 3500
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "link",
+        "name": "Explore menu",
+        "exact": true
+      },
+      "pauseAfterMs": 2500
+    },
+    {
+      "action": "wait",
+      "ms": 2000
+    },
+    {
+      "action": "click",
+      "target": {
+        "by": "role",
+        "value": "link",
+        "name": "Reserve",
+        "exact": true
+      },
+      "pauseAfterMs": 2500
+    },
+    {
+      "action": "wait",
+      "ms": 3000
+    }
+  ],
+  "viewport": {
+    "width": 430,
+    "height": 900
+  },
+  "defaultPauseMs": 500,
+  "presentation": {
+    "focusRing": {
+      "enabled": true
+    }
+  }
+}
