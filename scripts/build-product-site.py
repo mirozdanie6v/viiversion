@@ -1035,7 +1035,9 @@ h1,h2,h3,.brand-word{font-family:Geologica,Onest,system-ui,sans-serif}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #25649A;outline-offset:3px}
 '''
 # CSS @import must precede all other rules.
-CSS = CSS[CSS.rfind("@import url("):CSS.rfind("@import url(")+CSS[CSS.rfind("@import url("):].index(";")+1] + "\n" + CSS[:CSS.rfind("@import url(")] + CSS[CSS.rfind("@import url(")+CSS[CSS.rfind("@import url("):].index(";")+1:]
+_font_start = CSS.rfind("@import url(")
+_font_end = CSS.index("\n", _font_start)
+CSS = CSS[_font_start:_font_end] + "\n" + CSS[:_font_start] + CSS[_font_end:]
 
 assets=PUBLIC/"assets"
 assets.mkdir(parents=True,exist_ok=True)
