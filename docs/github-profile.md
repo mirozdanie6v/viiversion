@@ -20,7 +20,7 @@ We are **Dmitrii Vladimirov and Olga Nogtich**. We build digital products and co
 
 - **[Universal Proposal Orchestrator / Proposal Studio](https://viiversion.com/proposal-studio/)** — Agent-plugin package for business research, solution architecture, commercial proposals, independent reviews and PDF delivery.
 - **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — Scenario engine, Playwright capture, semantic editing, FFmpeg and REST/MCP. [Real product recordings](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos).
-- **Mini App Factory** — Multi-agent product engineering and controlled release platform, under development.
+- **[Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)** — Proprietary contract-driven AI engineering platform: persistent multi-agent orchestration, isolated specialists, reusable capabilities, exact-commit previews, browser QA and controlled release. G0–G9 documented complete; production release under development.
 - **VIIVERSION AI Engineer** — Verified WordPress engineering agent, under development.
 - **Event Video Human Editor** — Local semantic video-analysis prototype.
 - **[Clinic Framework](https://github.com/mirozdanie6v/clinic_template)** — Reusable client configuration and data-source adapters.
