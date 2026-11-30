@@ -1,0 +1,143 @@
+# Cloudflare Free: готовность и единый список владельца
+
+Состояние: 1 декабря 2026, Asia/Bangkok. Проект P-VII-14, срок 8 декабря.
+**NO-GO для переключения основного аккаунта.** Удалений и смены тарифа нет.
+Разрешение загрузить архивы в Drive не означает разрешения удалить ресурсы.
+
+## Автоматически проверено
+
+- Резервирование: 13 D1, 52 R2, 6 780 DO; все 9 внешних архивов проверены
+  обратным скачиванием, 184 ciphertext payloads без пропусков. Полное evidence —
+  `INFRASTRUCTURE_DR_EVIDENCE_2026-11-30.md`.
+- 22 read-only HTTP проверки PASS: основные сайты, RU/Yandex, health API,
+  закрытый lead admin API, AWG/alias, Love Travel, UNIQ, MAX TOUR и прототипы.
+  Это проверка доступности/типов/health semantics, не полная бизнес-приёмка.
+- MX направлены в Cloudflare; SPF/DMARC опубликованы. RU CNAME направлен в
+  Yandex API Gateway; RU health API отвечает. Это не доказательство независимого
+  origin: отказ Cloudflare origin через Yandex ещё нужно эмулировать в staging.
+- Все 9 основных DO namespaces SQLite-backed; старого KV backend не обнаружено.
+- D1 сейчас 18: 13 исходных и 5 временных restore copies. Удаление только временных
+  оставит 13, то есть выше Free лимита 10.
+- Наблюдаемое GraphQL окно 24–30 ноября UTC; 30 ноября неполный день, до ~17:33 UTC.
+  Source D1 peak: 138 631 reads/day и 2 585 writes/day. С restore copies account
+  peak: 179 914 reads и 57 064 writes. Free: 5 млн reads / 100 тыс. writes в день.
+- DO peak: 769 requests/day, 16.97 GB-s/day, 3 822 rows read/day и 1 046 written/day;
+  exceededCpuErrors=0. Free: 100 тыс. requests / 13 тыс. GB-s / 5 млн reads /
+  100 тыс. writes в день. Всякий дневной пик — наблюдение, не гарантия будущего.
+- Browser observed peak: 151 121 ms/day (~2.52 мин), ниже 10 мин/day Free.
+  Длительные сохранённые сессии, concurrency и исчерпание квоты ещё нужно проверить.
+- 208 DO errors в том же окне относятся к Demo Studio `clientDisconnected`;
+  у landing, IntegrationStore и BookingSession в этой выборке ошибок нет.
+  Причина отключений Demo Studio ещё расследуется; не считать это CPU failure.
+- TRUE SURF: отдельный static export, CI и local workerd/Chromium PASS,
+  [PR #3](https://github.com/mirozdanie6v/true-surf/pull/3). Production не переключён.
+- PET NIKA: отдельный assets-only build, root/index HTML byte parity,
+  `/miniapp`, языки/роли/localStorage и 404 PASS на двух ширинах;
+  [PR #5](https://github.com/mirozdanie6v/pet-nika/pull/5). Production не переключён.
+- Lead recovery tests: запись до почты, ack/receipt, outbox/retry и отказ storage;
+  QA не отправляет email/webhook. Исправление webhook для QA пока в PR #45.
+  Повторная отправка пользовательской формы с новым ID отдельно не проверена;
+  проверка alarm replay не доказывает end-to-end submission idempotency.
+
+## Что ещё делаю автоматически
+
+1. Проверка CI и безопасная интеграция веток; реальный Free staging для static
+   и динамических маршрутов, включая CPU ceiling и 50 D1 queries/invocation.
+2. Анализ зависимостей, traffic и source кандидатов D1; подготовка точного плана
+   сокращения 13 исходных баз до 8–10 без утраты записей. Свежий backup перед изменениями.
+3. Раздача 52 публичных изображений через Assets с сохранением URL/MIME/checksums.
+   Клиентские media не помещать в GitHub; источник остаётся для rollback.
+4. Проверка Browser lifecycle/429, quotas AI/Workflow и graceful degradation.
+5. Проверка существующего local/Docker runner для Demo Studio/Showreel,
+   сохранение artifacts/state и диагностика `clientDisconnected`.
+6. Автоматические browser/API сценарии с synthetic data и stub integrations:
+   booking, роли, валидация, повторные запросы, отказ провайдера и восстановление.
+   Новых платных подписок или распределения одного workload ради обхода квот нет.
+
+Read-only HTTP suite: `node scripts/infra/public-readiness.mjs report.json`.
+Изолированные тесты заявок/HTTP runner: `node --test scripts/infra/*.test.mjs`.
+Ручной запуск CI `Infrastructure public readiness` делает только GET; расписание
+не создавалось. Содержимое страниц, клиентские записи и токены в отчёт не входят.
+
+## Все действия и ручные тесты владельца — единый блок
+
+Ответы можно дать одним сообщением по A1–A6. Никаких секретных значений в чат.
+Не нужно повторять HTTP/SQL/backup/CI проверки выше. Приёмка A5 нужна после
+готовности соответствующего staging; сейчас рабочие приложения не переключаются.
+
+**A1 — независимое хранение recovery password.** Из каталога проекта вручную:
+
+```powershell
+powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File viiversion/scripts/dr/copy-recovery-password.ps1 -BackupRoot private-backups -CopyToClipboard
+```
+
+Сохранить из clipboard в свой независимый менеджер паролей, затем очистить
+clipboard. Команда не выводит пароль и не пишет plaintext-файл; policy действует
+только на процесс. Ответ: «A1 — сохранён отдельно». Пока пароль только под DPAPI,
+потеря Windows-профиля остаётся риском, VII-213 In Progress.
+
+**A2 — согласование только временной очистки.** В аккаунте
+`f4935962036fd500d34335e0b174b227` перечислены изолированные тесты и транспорт.
+Все внешние архивы уже проверены. Ответ: «A2 — разрешаю весь список» либо номера
+строк. До явного ответа ничего не удалять. Рабочие исходные ресурсы сюда не входят.
+
+| № | Тип / имя | ID / назначение |
+| --- | --- | --- |
+| 1 | D1 `vii213-restore-viiversion-brain-v2-1130` | `4af1fc4a-ed89-432a-8587-e2e53a87a214` |
+| 2 | D1 `vii213-restore-viiversion-analytics-v2-1130` | `3677ebed-ca29-485c-a99d-27cadec4e957` |
+| 3 | D1 `vii213-restore-uniq-smart-rent-demo-db-v2-1130` | `6970bf78-eada-4ae2-a82d-862f54d45234` |
+| 4 | D1 `vii213-restore-uniq-smart-rent-db-v2-1130` | `801f7491-f7d7-466f-8b80-bd6abd62f41e` |
+| 5 | D1 `vii213-restore-uniq-smart-rent-db` | `01923771-d156-4cb0-9215-4eeaa1ffb8ca` |
+| 6 | Worker `viiversion-dr-transfer-20261129` | Истёкший read-only транспорт |
+| 7 | R2 bucket `viiversion-dr-transfer-20261129` | Зашифрованные транспортные копии |
+
+**A3 — классификация старых данных и внешних потребителей.** Для
+`max-tour-demo` (113 orders / 2 outbox), `max-tour-demo-v28-db` (10 orders),
+`love-travel-demo` (5 orders) указать: реальные / тестовые / неизвестно;
+нужны ли старые ссылки/API клиентам или партнёрам. Это классификация, не разрешение
+удалить. После технической проверки будет отдельный точный список на согласование.
+Неизвестные записи считаются нужными. Уже отключённые три preview Worker остаются
+сохранёнными, их отключение не равно удалению.
+
+**A4 — независимые копии существующих интеграционных секретов.** Указать только
+защищённый путь/название хранилища, если оно доступно агенту, или подтвердить
+владельческое хранение. В первую очередь `SESSION_VAULT_KEY` Personal Web и
+`DATA_ENCRYPTION_KEY` integration, затем действующие Bókun/Telegram keys/tokens,
+webhook/admin tokens. Cloudflare API выдаёт имена, исходные значения не извлекает.
+В доступных checkout найдены только `.env.example`; независимая копия не подтверждена.
+Не менять encryption keys, namespace IDs и существующие логины ради теста.
+
+**A5 — один согласованный пакет живой приёмки.** Разрешить только явно помеченные
+DR-QA заявки/уведомления, без платежей, реальных заказов и рассылки клиентам.
+Технические отправки, проверку сохранения/повторов и логи выполняет агент;
+от владельца требуется подтверждение конечного результата, где нет доступа к inbox
+или требуется реальный Telegram/телефон/2FA. Без разрешения внешних отправок нет.
+
+| Сервис | Что подтверждает владелец | Ограничение |
+| --- | --- | --- |
+| viiversion.com + RU | По одной маркированной заявке с каждого домена дошли на info@viiversion.com; поля читаются, нет дублей | Сохранить ID, без реальных клиентских данных |
+| AutoWorld / Telegram | Одна тестовая заявка/уведомление дошла в нужный рабочий чат; ссылка открывает нужный контекст | Согласованный тестовый получатель |
+| Love Travel / Bókun | Итог sandbox-сценария соответствует наличию/статусу у провайдера | Нужен разрешённый sandbox; не включать отключённый CLIENT_BOOKING_ENABLED, не оплачивать/бронировать реальный тур |
+| UNIQ | Сценарий пользователя и сотрудника, тестовая заявка/статус и Telegram результат корректны | Изолированные тестовые данные/получатель |
+| Telegram Mini Apps (TRUE SURF, PET NIKA и используемые прототипы) | На реальном телефоне открываются из Telegram, работает возврат/кнопки/viewport; язык и demo state сохраняются | Local Chromium уже проверен; это проверка native bridge, не повтор HTTP smoke |
+| Personal Web | При необходимости вход/2FA одного выбранного сервиса; после тестового восстановления доступ сохраняется | Сессии не сбрасывать, токены/пароли не экспортировать открыто |
+
+**A6 — доступность существующего host для тяжёлых задач.** Если есть VPS/Yandex/
+другая постоянно включённая машина, указать название и защищённый способ доступа
+(не пароль). Если её нет — выбрать запуск по требованию на существующем компьютере
+или временную паузу тяжёлой генерации Demo Studio/Showreel с сохранением разработок.
+Новые платные машины не создавать. Конкретный локальный runner проверяет агент;
+круглосуточную доступность владельческой машины нельзя вывести из source/API.
+
+## Источники ограничений
+
+- [D1 limits](https://developers.cloudflare.com/d1/platform/limits/),
+  [D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/).
+- [DO pricing](https://developers.cloudflare.com/durable-objects/platform/pricing/).
+- [Browser Run limits](https://developers.cloudflare.com/browser-run/limits/).
+- [Containers pricing](https://developers.cloudflare.com/containers/platform/pricing/): Free N/A.
+- [Workers limits](https://developers.cloudflare.com/workers/platform/limits/).
+
+Блок A не заменяет технические GO gates VII-214–VII-220. До их прохождения
+основной аккаунт на Free не переключать. Перед финальным cutover — свежая копия
+и доказательство непрерывности новых записей.
