@@ -5,6 +5,7 @@ on:
     paths:
       - 'site_assets/home-review05.html'
       - 'scripts/build-product-site.py'
+      - 'scripts/build-proposal-pages.py'
       - '.github/workflows/deploy-production.yml'
   workflow_dispatch:
 concurrency:

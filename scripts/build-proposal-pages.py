@@ -7,7 +7,7 @@ import shutil
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / 'public'
 SOURCE = ROOT / 'proposal-studio'
-home = (PUBLIC / 'index.html').read_text(encoding='utf-8')
+home = (PUBLIC / 'products' / 'index.html').read_text(encoding='utf-8')
 logo_match = re.search(r'<img class="vii-logo"[^>]*>', home)
 if not logo_match:
     raise SystemExit('Existing VIIVERSION logo missing; refusing unbranded output')
