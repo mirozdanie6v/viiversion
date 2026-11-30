@@ -85,9 +85,18 @@ AI-assisted scenario generation, automated browser capture, semantic timelines a
 
 [Source and quick start](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Real recorded walkthroughs](docs/assets/demos/README.md)
 
+### Mini App Factory — contract-driven AI engineering platform
+
+**Proprietary platform under development** · Durable Objects · Workflows · Workers AI · MCP
+
+A persistent multi-agent engineering system for producing client-specific Mini Apps and web experiences. It combines executable contracts, isolated specialists, reusable capabilities, versioned client code, immutable previews and browser QA evidence. Foundation through preview QA gates G0–G9 are documented as complete; controlled release and end-to-end validation remain outstanding.
+
+[![Mini App Factory engineering case](docs/assets/mini-app-factory-cover.svg)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
+
+[Read the detailed architecture and implementation case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
+
 ### Other engineering products
 
-- **Mini App Factory** — persistent multi-agent engineering pipeline, approval gates, preview and build lineage. Under development.
 - **VIIVERSION AI Engineer** — verified WordPress change automation with typed plans, approvals, verification and undo. Under development.
 - **Event Video Human Editor** — local semantic video-analysis research prototype.
 - **[Clinic Application Framework](https://github.com/mirozdanie6v/clinic_template)** — reusable configuration, data adapters and runtime data generation.
