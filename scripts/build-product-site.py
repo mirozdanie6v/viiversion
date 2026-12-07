@@ -1063,7 +1063,7 @@ case_src=ROOT/"site_assets"/"cases"
 case_dst=assets/"cases"
 case_dst.mkdir(parents=True,exist_ok=True)
 if case_src.exists():
-    for screenshot in [*case_src.glob("*.webp"), *case_src.glob("*.svg")]:
+    for screenshot in [*case_src.glob("*.webp"), *case_src.glob("*.svg"), *case_src.glob("*.jpg")]:
         shutil.copy2(screenshot,case_dst/screenshot.name)
 (assets/"viiversion.css").write_text(CSS,encoding="utf-8")
 (assets/"viiversion.js").write_text(JS,encoding="utf-8")
