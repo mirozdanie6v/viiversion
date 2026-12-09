@@ -64,6 +64,12 @@ binding: shared runner выбирает настоящую базу по име�
 
 ## Сохранившиеся legacy deployment paths
 
+Обновление после этого аудита: владелец разрешил архивировать и удалить две старые
+пары Worker/D1. Все четыре legacy deployment paths отключены (`disabled_manually`),
+четыре актуальных v28 runner остаются active. Старые URL закрыты. Удаление ожидает
+проверенной внешней копии; orphan `1973...` сохраняется. Подробности и актуальный
+gate — `LEGACY_TOUR_RETIREMENT_2026-12-09.md`. Далее описан исходный статус аудита.
+
 [Старый deploy-lovetravel.yml](https://github.com/mirozdanie6v/rusinfocenter/blob/5660348e4fb3d102bdd08578a075bd5040d163fd/.github/workflows/deploy-lovetravel.yml)
 предусматривает проверку UUID `082e...`, migrations/seed и прикрепление
 `lovetravel.viiversion.com` к `love-travel-demo`. GitHub workflow state=active.
