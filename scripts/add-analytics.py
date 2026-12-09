@@ -13,7 +13,7 @@ for path in Path('public').rglob('*.html'):
         changed = True
 
     if 'dashboard.viiversion.com/tracker.js' not in text and '</body>' in text:
-        text = text.replace('</body>', f'  {TRACKER}\\n</body>', 1)
+        text = text.replace('</body>', f'  {TRACKER}\n</body>', 1)
         changed = True
 
     if changed:

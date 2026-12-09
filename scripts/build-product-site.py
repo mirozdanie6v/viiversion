@@ -1017,7 +1017,7 @@ for lang in LANGS:
     import json as _home_json
     _home_goals = _home_json.JSONDecoder().raw_decode(review_template.split("const DATA=", 1)[1])[0][lang]
     _home_buttons = "".join(
-        f'<button class="tile" aria-expanded="false" aria-controls="taskpanel" type="button" data-i="{i}" data-accent="{"gold" if i < 3 else "azure"}"><strong>{escape(goal["t"])}</strong><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>'
+        f'<button class="tile" aria-expanded="false" aria-controls="taskpanel" type="button" data-i="{i}" data-accent="{"gold" if i < 3 else "azure"}"><strong>{escape(goal["t"])}</strong><svg class="ico" aria-hidden="true"><use href="#chevron"/></svg></button>'
         for i, goal in enumerate(_home_goals)
     )
     assert len(_home_goals) == 6

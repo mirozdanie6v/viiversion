@@ -36,8 +36,8 @@ for source, (route, title, description) in pages.items():
 '''
     (destination / 'index.html').write_text(page, encoding='utf-8')
 shutil.copyfile(SOURCE / 'style.css', PUBLIC / 'proposal-studio' / 'style.css')
-footer_links = '<div class="wrap" data-proposal-studio-links style="padding:16px 0;display:flex;gap:18px;flex-wrap:wrap;font-size:14px"><a href="/proposal-studio/">Proposal Studio</a><a href="/proposal-studio/support/">Support</a><a href="/proposal-studio/privacy/">Privacy</a><a href="/proposal-studio/terms/">Terms</a></div>'
-for filename in ('index.html', 'preview.html'):
+footer_links = '<div class="wrap" data-proposal-studio-links style="padding:16px 24px;display:flex;gap:18px;flex-wrap:wrap;font-size:14px"><a href="/proposal-studio/">Proposal Studio</a><a href="/proposal-studio/support/">Support</a><a href="/proposal-studio/privacy/">Privacy</a><a href="/proposal-studio/terms/">Terms</a></div>'
+for filename in ('index.html', 'en/index.html', 'preview.html'):
     file = PUBLIC / filename
     text = file.read_text(encoding='utf-8')
     if 'data-proposal-studio-links' not in text:
