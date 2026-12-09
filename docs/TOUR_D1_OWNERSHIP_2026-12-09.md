@@ -3,6 +3,11 @@
 Read-only аудит P-VII-14 / VII-215. Удалений, deploy, migrations, seed, reset,
 изменений DNS/bindings или реальных бронирований в этом проходе не выполнялось.
 
+После аудита владелец разрешил вывести две старые demo системы. Их Workers/D1
+удалены после проверенного внешнего архива и восстановления; legacy deploy paths
+отключены. Orphan `1973...` сохранён. Актуальное evidence:
+`LEGACY_TOUR_RETIREMENT_2026-12-09.md`. Матрица ниже фиксирует состояние до удаления.
+
 ## Проверенный scope
 
 - `mirozdanie6v/MAX-TOUR`: main `1c517c0dd30ef5b322f7ece326fe5598a9933b9a`,
@@ -66,8 +71,8 @@ binding: shared runner выбирает настоящую базу по име�
 
 Обновление после этого аудита: владелец разрешил архивировать и удалить две старые
 пары Worker/D1. Все четыре legacy deployment paths отключены (`disabled_manually`),
-четыре актуальных v28 runner остаются active. Старые URL закрыты. Удаление ожидает
-проверенной внешней копии; orphan `1973...` сохраняется. Подробности и актуальный
+четыре актуальных v28 runner остаются active. Обе пары удалены после проверенной
+внешней копии и восстановления; orphan `1973...` сохраняется. Подробности и актуальный
 gate — `LEGACY_TOUR_RETIREMENT_2026-12-09.md`. Далее описан исходный статус аудита.
 
 [Старый deploy-lovetravel.yml](https://github.com/mirozdanie6v/rusinfocenter/blob/5660348e4fb3d102bdd08578a075bd5040d163fd/.github/workflows/deploy-lovetravel.yml)
