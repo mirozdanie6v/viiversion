@@ -38,6 +38,11 @@ Product cases, reusable engineering tools and documented proprietary research. E
 - **[Event Video Human Editor](event-video-human-editor.md)** — Research and engineering prototype.
 - **[Mini App Factory](mini-app-factory.md)** — Proprietary platform under development.
 
+## Small commercial services
+
+- **[Data Converter — CSV ↔ JSON](data-converter.md)** — Manually ordered, validated file conversion; pilot enquiries welcome.
+- **[Document Engine — PDF production](document-engine.md)** — Manual document formatting pilot.
+
 ## Evidence and status
 
 [Public-interface verification and known issues](verification-2026-11-30.md) · [Actual product recordings](../assets/demos/README.md) · [Public repository audit](../github-portfolio-review.md)
