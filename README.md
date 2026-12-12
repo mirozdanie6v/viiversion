@@ -19,6 +19,10 @@ We build digital products and connect them to the systems businesses already use
 
 <!-- case-library-navigation:end -->
 
+## Quick engineering services
+
+- [**CSV ↔ JSON data conversion**](docs/cases/data-converter.md) — a bounded, validated file-conversion pilot from USD 5 equivalent. Direct enquiries: [info@viiversion.com](mailto:info@viiversion.com?subject=CSV%20JSON%20conversion%20pilot).
+
 ## Selected work
 
 ### AutoWorld Georgia — automotive sales platform
