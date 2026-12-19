@@ -18,7 +18,7 @@ const page = (body,status=200,more={}) => new Response('<!doctype html><html lan
 const redirect = (url,cookies=[]) => {const h=new Headers({...headers,Location:url});for(const c of cookies)h.append("Set-Cookie",c);return new Response(null,{status:303,headers:h});};
 const json = (o,status=200) => new Response(JSON.stringify(o,null,2),{status,headers:{...headers,"Content-Type":"application/json"}});
 async function limitedText(r){const reader=r.body?.getReader(); if(!reader)return "";let total=0;let chunks=[];try{for(;;){const {done,value}=await reader.read();if(done)break;total+=value.length;if(total>262144)throw Error("Upstream response too large");chunks.push(value)}}finally{await reader.cancel().catch(()=>{})}let b=new Uint8Array(total),i=0;for(const c of chunks){b.set(c,i);i+=c.length}return dec.decode(b);}
-async function request(url,options){const r=await fetch(url,{...options,redirect:"manual",signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error("Upstream HTTP "+r.status);return [r,await limitedText(r)];}
+async function request(url,options){const r=await fetch(url,{...options,redirect:"manual",signal:AbortSignal.timeout(10000)});if(!r.ok){const e=Error("Upstream HTTP "+r.status);e.status=r.status;const h=r.headers.get("Retry-After");const secs=h?(/^\d+$/.test(h)?Number(h):Math.ceil((Date.parse(h)-Date.now())/1000)):300;e.retryAfter=Number.isFinite(secs)?Math.max(1,Math.min(secs,86400)):300;throw e;}return [r,await limitedText(r)];}
 async function oauth(url,body,form=false){const [,t]=await request(url,{method:"POST",headers:{"Content-Type":form?"application/x-www-form-urlencoded":"application/json",Accept:"application/json"},body:form?new URLSearchParams(body):JSON.stringify(body)});return JSON.parse(t);}
 async function mcpList(token){
  let session="",version=protocol,id=0;
@@ -62,10 +62,17 @@ export default {async fetch(req,env){
  if(p==="/"&&req.method==="GET"){const token=await open(env,getCookie(req,"oauth"));return formPage('<p>Read-only authentication and MCP tool discovery. Publishing is disabled.</p>'+(token?.kind==="oauth"?'<p>OAuth session available.</p><p><a href="/tools">Inspect authenticated MCP tools</a></p>':'<form method="post" action="/connect"><button>Connect SideProjectors</button></form>')+'<form method="post" action="/logout"><button>Clear local session</button></form>');}
  if(p==="/connect"&&req.method==="POST"){
  const callback=u.origin+"/callback",state=rand(),verifier=rand(),challenge=b64(await digest(verifier));
- const client=await oauth(base+"/oauth/register",{client_name:"VIIVERSION Marketplace Publisher",redirect_uris:[callback],grant_types:["authorization_code","refresh_token"],response_types:["code"],token_endpoint_auth_method:"none",scope:"mcp:use"});
+ const saved=await open(env,getCookie(req,"client"));
+ const cooldown=await open(env,getCookie(req,"cooldown"));
+ let client=env.OAUTH_CLIENT_ID?{client_id:env.OAUTH_CLIENT_ID}:saved?.kind==="client"&&saved.callback===callback?{client_id:saved.client_id}:null;
+ if(!client){
+ if(cooldown?.kind==="cooldown")return page("<p>SideProjectors rate limit is active. Please wait "+Math.ceil((cooldown.exp-Date.now())/1000)+" seconds before trying again.</p><p><a href='/'>Back</a></p>",429,{"Retry-After":String(Math.ceil((cooldown.exp-Date.now())/1000))});
+ try{client=await oauth(base+"/oauth/register",{client_name:"VIIVERSION Marketplace Publisher",redirect_uris:[callback],grant_types:["authorization_code","refresh_token"],response_types:["code"],token_endpoint_auth_method:"none",scope:"mcp:use"});}
+ catch(e){if(e.status!==429)throw e; const ttl=e.retryAfter;return page("<p>SideProjectors temporarily limited OAuth registration. Wait "+ttl+" seconds before retrying. No automatic retries.</p><p><a href='/'>Back</a></p>",429,{"Retry-After":String(ttl),"Set-Cookie":cookie("cooldown",await seal(env,{kind:"cooldown",exp:Date.now()+ttl*1000}),ttl)});}
+ }
  if(!client.client_id||client.token_endpoint_auth_method&&client.token_endpoint_auth_method!=="none")throw Error("Unexpected client registration");
  const authorize=new URL(base+"/oauth/authorize");authorize.search=new URLSearchParams({response_type:"code",client_id:client.client_id,redirect_uri:callback,state,code_challenge:challenge,code_challenge_method:"S256",scope:"mcp:use",resource});
- return redirect(authorize.toString(),[cookie("state",await seal(env,{kind:"state",state,verifier,client_id:client.client_id,exp:Date.now()+600000}),600)]);
+ return redirect(authorize.toString(),[cookie("state",await seal(env,{kind:"state",state,verifier,client_id:client.client_id,exp:Date.now()+600000}),600),cookie("client",await seal(env,{kind:"client",client_id:client.client_id,callback,exp:Date.now()+2592000000}),2592000),cookie("cooldown","",0)]);
  }
  if(p==="/callback"&&req.method==="GET"){
  const pending=await open(env,getCookie(req,"state")),code=u.searchParams.get("code"),state=u.searchParams.get("state");
