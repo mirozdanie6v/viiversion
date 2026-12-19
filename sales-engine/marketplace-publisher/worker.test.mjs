@@ -41,3 +41,15 @@ test("mock OAuth PKCE and MCP handshake; mutation prohibited",async()=>{
  assert.equal(calls.length,5);
  }finally{globalThis.fetch=original}
 });
+test("Android missing/null Origin requires bound encrypted form nonce",async()=>{
+ const home=await worker.fetch(req("/"),env);
+ const csrf=(await home.text()).match(/name="csrf" value="([^"]+)"/)[1];
+ const c=jar(home);
+ const post=(originValue,cookieValue,nonce)=>worker.fetch(req("/login",{method:"POST",headers:{...headers(cookieValue),...(originValue===undefined?{}:{Origin:originValue})},body:"code=test-owner-code&csrf="+nonce}),env);
+ assert.equal((await post("null","",csrf)).status,403);
+ assert.equal((await post("null",c,"wrong")).status,403);
+ assert.equal((await post("https://wrong.example",c,csrf)).status,403);
+ assert.equal((await post("null",c,csrf)).status,303);
+ const noOrigin=await worker.fetch(req("/login",{method:"POST",headers:{Cookie:c,"Content-Type":"application/x-www-form-urlencoded"},body:"code=test-owner-code&csrf="+csrf}),env);
+ assert.equal(noOrigin.status,303);
+});
