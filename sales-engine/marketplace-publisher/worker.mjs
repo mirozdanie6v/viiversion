@@ -12,7 +12,7 @@ async function seal(env,v) { const iv=crypto.getRandomValues(new Uint8Array(12))
 async function open(env,s) { try{const [i,c]=s.split(".");const d=JSON.parse(dec.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:unb64(i)},await key(env),unb64(c))));return d.exp>Date.now()?d:null;}catch{return null;} }
 const cookie = (n,v,age) => "__Host-"+n+"="+v+"; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age="+age;
 const getCookie = (req,n) => (req.headers.get("Cookie")||"").split(/;\s*/).find(v=>v.startsWith("__Host-"+n+"="))?.split("=").slice(1).join("=")||"";
-const headers = {"Cache-Control":"no-store","Referrer-Policy":"no-referrer","X-Content-Type-Options":"nosniff","X-Frame-Options":"DENY","Content-Security-Policy":"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"};
+const headers = {"Cache-Control":"no-store","Referrer-Policy":"same-origin","X-Content-Type-Options":"nosniff","X-Frame-Options":"DENY","Content-Security-Policy":"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"};
 const esc = s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const page = (body,status=200,more={}) => new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VIIVERSION Marketplace Publisher</title><style>body{font:16px system-ui;max-width:680px;margin:48px auto;padding:0 20px;color:#20302d}button,input{font:inherit;padding:10px;margin:6px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>VIIVERSION Marketplace Publisher</h1>'+body+'</html>',{status,headers:{...headers,"Content-Type":"text/html; charset=utf-8",...more}});
 const redirect = (url,cookies=[]) => {const h=new Headers({...headers,Location:url});for(const c of cookies)h.append("Set-Cookie",c);return new Response(null,{status:303,headers:h});};
@@ -37,15 +37,29 @@ export default {async fetch(req,env){
  const u=new URL(req.url),p=u.pathname;
  if(p==="/health"&&req.method==="GET")return json({service:"marketplace-publisher",version:"0.1.0",publicationEnabled:false});
  if(!env.ADMIN_CODE||!env.SESSION_SECRET||!env.PUBLIC_ORIGIN||u.origin!==env.PUBLIC_ORIGIN)return page("<p>Configuration required.</p>",503);
- if(req.method==="POST"&&req.headers.get("Origin")!==u.origin)return page("<p>Invalid request origin.</p>",403);
+ if(req.method==="POST"){
+ const origin=req.headers.get("Origin");
+ if(origin!==u.origin){
+  if(origin&&origin!=="null")return page("<p>Invalid request origin. Open the publisher home page again.</p>",403);
+  const csrf=await open(env,getCookie(req,"csrf"));
+  const size=Number(req.headers.get("content-length")||0);
+  if(csrf?.kind!=="csrf"||size>4096)return page("<p>Form session expired. <a href='/'>Open the publisher again</a>.</p>",403);
+  const f=await req.clone().formData();
+  if(!await same(String(f.get("csrf")||""),csrf.nonce))return page("<p>Invalid form session. <a href='/'>Open the publisher again</a>.</p>",403);
+ }
+ }
+ const formPage=async(body,status=200)=>{
+ const nonce=rand(), hidden='<input type="hidden" name="csrf" value="'+nonce+'">';
+ return page(body.replaceAll("</form>",hidden+"</form>"),status,{"Set-Cookie":cookie("csrf",await seal(env,{kind:"csrf",nonce,exp:Date.now()+1800000}),1800)});
+ };
  const admin=await open(env,getCookie(req,"admin"));
  if(p==="/login"&&req.method==="POST"){
  if(Number(req.headers.get("content-length")||0)>2048)return page("<p>Request too large.</p>",413);
  const f=await req.formData();if(!await same(String(f.get("code")||""),env.ADMIN_CODE))return page("<p>Access denied.</p>",403);
  return redirect("/",[cookie("admin",await seal(env,{kind:"admin",exp:Date.now()+3600000}),3600)]);
  }
- if(admin?.kind!=="admin")return page('<p>Owner-only access. Enter the setup code.</p><form method="post" action="/login"><input type="password" name="code" required autocomplete="off"><button>Unlock</button></form>',401);
- if(p==="/"&&req.method==="GET"){const token=await open(env,getCookie(req,"oauth"));return page('<p>Read-only authentication and MCP tool discovery. Publishing is disabled.</p>'+(token?.kind==="oauth"?'<p>OAuth session available.</p><p><a href="/tools">Inspect authenticated MCP tools</a></p>':'<form method="post" action="/connect"><button>Connect SideProjectors</button></form>')+'<form method="post" action="/logout"><button>Clear local session</button></form>');}
+ if(admin?.kind!=="admin")return formPage('<p>Owner-only access. Enter the setup code.</p><form method="post" action="/login"><input type="password" name="code" required autocomplete="off"><button>Unlock</button></form>',401);
+ if(p==="/"&&req.method==="GET"){const token=await open(env,getCookie(req,"oauth"));return formPage('<p>Read-only authentication and MCP tool discovery. Publishing is disabled.</p>'+(token?.kind==="oauth"?'<p>OAuth session available.</p><p><a href="/tools">Inspect authenticated MCP tools</a></p>':'<form method="post" action="/connect"><button>Connect SideProjectors</button></form>')+'<form method="post" action="/logout"><button>Clear local session</button></form>');}
  if(p==="/connect"&&req.method==="POST"){
  const callback=u.origin+"/callback",state=rand(),verifier=rand(),challenge=b64(await digest(verifier));
  const client=await oauth(base+"/oauth/register",{client_name:"VIIVERSION Marketplace Publisher",redirect_uris:[callback],grant_types:["authorization_code","refresh_token"],response_types:["code"],token_endpoint_auth_method:"none",scope:"mcp:use"});
