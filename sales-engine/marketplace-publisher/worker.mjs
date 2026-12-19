@@ -18,7 +18,7 @@ const page = (body,status=200,more={}) => new Response('<!doctype html><html lan
 const redirect = (url,cookies=[]) => {const h=new Headers({...headers,Location:url});for(const c of cookies)h.append("Set-Cookie",c);return new Response(null,{status:303,headers:h});};
 const json = (o,status=200) => new Response(JSON.stringify(o,null,2),{status,headers:{...headers,"Content-Type":"application/json"}});
 async function limitedText(r){const reader=r.body?.getReader(); if(!reader)return "";let total=0;let chunks=[];try{for(;;){const {done,value}=await reader.read();if(done)break;total+=value.length;if(total>262144)throw Error("Upstream response too large");chunks.push(value)}}finally{await reader.cancel().catch(()=>{})}let b=new Uint8Array(total),i=0;for(const c of chunks){b.set(c,i);i+=c.length}return dec.decode(b);}
-async function request(url,options){const r=await fetch(url,{...options,redirect:"error",signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error("Upstream HTTP "+r.status);return [r,await limitedText(r)];}
+async function request(url,options){const r=await fetch(url,{...options,redirect:"manual",signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error("Upstream HTTP "+r.status);return [r,await limitedText(r)];}
 async function oauth(url,body,form=false){const [,t]=await request(url,{method:"POST",headers:{"Content-Type":form?"application/x-www-form-urlencoded":"application/json",Accept:"application/json"},body:form?new URLSearchParams(body):JSON.stringify(body)});return JSON.parse(t);}
 async function mcpList(token){
  let session="",version=protocol,id=0;
