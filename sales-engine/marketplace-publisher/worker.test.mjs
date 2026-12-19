@@ -53,3 +53,17 @@ test("Android missing/null Origin requires bound encrypted form nonce",async()=>
  const noOrigin=await worker.fetch(req("/login",{method:"POST",headers:{Cookie:c,"Content-Type":"application/x-www-form-urlencoded"},body:"code=test-owner-code&csrf="+csrf}),env);
  assert.equal(noOrigin.status,303);
 });
+test("provider rate limit is honored and registered client reused",async()=>{
+ const previous=globalThis.fetch;let count=0,rate=true;
+ globalThis.fetch=async(url,opts)=>{assert.ok(url.endsWith("/oauth/register"));count++;
+ return rate?new Response("limited",{status:429,headers:{"Retry-After":"60"}}):new Response(JSON.stringify({client_id:"stable-client",token_endpoint_auth_method:"none"}),{headers:{"content-type":"application/json"}})};
+ try{
+ const login=await worker.fetch(req("/login",{method:"POST",headers:headers(),body:"code=test-owner-code"}),env), admin=jar(login);
+ const connect=(c)=>worker.fetch(req("/connect",{method:"POST",headers:headers(c)}),env);
+ const blocked=await connect(admin);assert.equal(blocked.status,429);assert.equal(blocked.headers.get("Retry-After"),"60");
+ assert.equal((await connect(admin+"; "+jar(blocked))).status,429);assert.equal(count,1);
+ rate=false;const registered=await connect(admin);assert.equal(registered.status,303);const client=cookies(registered).find(c=>c.startsWith("__Host-client=")).split(";")[0];assert.equal(count,2);
+ const repeated=await connect(admin+"; "+client);assert.equal(repeated.status,303);assert.equal(count,2);
+ assert.equal(new URL(repeated.headers.get("Location")).searchParams.get("client_id"),"stable-client");
+ }finally{globalThis.fetch=previous}
+});
