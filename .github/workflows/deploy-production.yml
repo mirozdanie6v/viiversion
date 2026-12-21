@@ -7,6 +7,7 @@ on:
       - 'scripts/build-product-site.py'
       - 'scripts/site_content.py'
       - 'scripts/build-proposal-pages.py'
+      - 'site_assets/demo/restaurant-sales/basket-seafood/**'
       - '.github/workflows/deploy-production.yml'
   workflow_dispatch:
 concurrency:
@@ -50,4 +51,12 @@ jobs:
           set -euo pipefail
           for host in https://viiversion.com https://landing.viiversion.workers.dev; do
             BASE="$host" bash scripts/smoke-public.sh
+          done
+          for host in https://viiversion.com https://landing.viiversion.workers.dev; do
+            curl -fsSL --retry 4 --retry-delay 5 "$host/demo/basket-seafood/" -o /tmp/basket-index.html
+            curl -fsSL --retry 4 --retry-delay 5 "$host/demo/basket-seafood/menu.html" -o /tmp/basket-menu.html
+            grep -Fq 'menu-preview' /tmp/basket-index.html
+            grep -Fq 'Grilled prawns' /tmp/basket-menu.html
+            grep -Fq 'not the official restaurant menu' /tmp/basket-menu.html
+            echo "Basket Seafood routes verified: $host"
           done

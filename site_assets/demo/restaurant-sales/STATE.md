@@ -31,3 +31,6 @@ Target: https://viiversion.com/demo/basket-seafood/ and menu.html.
 
 ## User-authorized concept delivery
 RS-01 deferred with partial evidence; proceed with existing Maps image and source capture link. Seven-section presentation retained and four-page graphic menu concept expanded. Eight illustrative bilingual dishes and prices added to interactive menu; explicitly not official. RS-06 active: CI and live visual acceptance pending. Original photos not locally embedded; existing remote image retained. No Browser Rendering calls.
+
+## RS-06/07 deployment correction
+CI 465ed9d: Build check, build QA and public smoke passed; smoke did not test Basket routes. Production workflow did not trigger on Basket files. Added scoped trigger and route-specific post-deploy content checks for both hosts. Live and visual acceptance pending; RS-01 remains deferred.

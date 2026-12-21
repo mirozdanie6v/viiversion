@@ -35,7 +35,8 @@
     {
       "id": "RS-06",
       "title": "Content, visual and mobile QA",
-      "status": "active"
+      "status": "active",
+      "note": "General build and QA passed; route-specific publication and visual acceptance pending."
     },
     {
       "id": "RS-07",
