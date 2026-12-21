@@ -16,3 +16,9 @@ Target: https://viiversion.com/demo/basket-seafood/ and menu.html.
 - Stale checkpoint closed successfully: [run 50857512091](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857512091), response `ok:true,closed:true,workspaceId:null`.
 - Clean Google Maps start attempted: [run 50857611737](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857611737), failed at `launch` with `BROWSER_FAILURE` before page access. This is a Personal Web/Cloudflare Browser Run launch blocker; it does not establish Google Maps access restrictions.
 - Next: diagnose Cloudflare Browser launch/runtime health, repair minimally, verify bridge with public fixture before retrying real restaurant gallery. Do not mark menu, photographs or RS-01 complete.
+
+## RS-01 Cloudflare account verification — 2026-12-22
+- Cloudflare account `viiversion` contains `viiversion-personal-web-staging` deployed 2026-12-07; bindings include Browser Run `BROWSER` and `BROWSER_WORKSPACES`, so missing binding is not established as a cause.
+- Direct Cloudflare Browser Rendering `/content` probe using `https://example.com/` returned HTTP 429, error code 2001 `Rate limit exceeded`, with provider retry interval 23055 seconds (~6h24m). This is verified account-level Browser Rendering rate-limit evidence; not a reason to change code, credentials, or redeploy the Worker. Do not repeat the probe until allowed.
+- Existing Personal Web browser `start` run 50857611737 failed at `launch` with masked `BROWSER_FAILURE`. The 429 supports capacity/quota exhaustion as a likely cause but does not independently prove the precise launch failure. Original Basket Seafood menu and photographs remain unverified.
+- Next: when Cloudflare quota permits, run a fresh minimal browser test and only then reopen Google Maps/gallery; otherwise use existing authorized photo artifacts/restaurant-supplied materials, keeping provenance. RS-01 active.
