@@ -1,37 +1,41 @@
 {
   "version": 1,
-  "active": "RS-01",
+  "active": "RS-06",
   "operations": [
     {
       "id": "RS-01",
       "title": "Verify original menu, prices, photos, Maps and competitors",
-      "status": "active",
-      "evidence_status": "partial: Maps screenshot verified; 12 gallery thumbnail URLs recovered; menu, prices, image contents and rights pending"
+      "status": "deferred",
+      "evidence_status": "Partial evidence accepted for concept by user; original menu pending."
     },
     {
       "id": "RS-02",
       "title": "Visual concept based on actual brand",
-      "status": "pending"
+      "status": "done",
+      "note": "Concept implementation only; visual acceptance pending."
     },
     {
       "id": "RS-03",
       "title": "Graphic menu, Maps comparison, QR and seasonal creative",
-      "status": "pending"
+      "status": "done",
+      "note": "Concept implementation only; visual acceptance pending."
     },
     {
       "id": "RS-04",
       "title": "Complete seven presentation screens",
-      "status": "pending"
+      "status": "done",
+      "note": "Concept implementation only; visual acceptance pending."
     },
     {
       "id": "RS-05",
       "title": "Interactive multilingual presentation and menu",
-      "status": "pending"
+      "status": "done",
+      "note": "Concept implementation only; visual acceptance pending."
     },
     {
       "id": "RS-06",
       "title": "Content, visual and mobile QA",
-      "status": "pending"
+      "status": "active"
     },
     {
       "id": "RS-07",
