@@ -11,3 +11,8 @@ Target: https://viiversion.com/demo/basket-seafood/ and menu.html.
 - Recovery `read` [run 50857099108](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857099108) failed at restore; `diagnostics` [run 50857237264](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857237264) also failed at restore. Old workspace cannot be trusted; do not replay click.
 - Fresh public Google Maps browser start [run 50857355248](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857355248) was requested. Its outcome and original gallery assets must be checked before claiming recovery.
 - Original menu, prices and source photographs remain unverified. RS-01 stays active; RS-02 remains pending. No restaurant profile edits or client contact.
+
+## RS-01 confirmed recovery outcome — 2026-12-22
+- Stale checkpoint closed successfully: [run 50857512091](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857512091), response `ok:true,closed:true,workspaceId:null`.
+- Clean Google Maps start attempted: [run 50857611737](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857611737), failed at `launch` with `BROWSER_FAILURE` before page access. This is a Personal Web/Cloudflare Browser Run launch blocker; it does not establish Google Maps access restrictions.
+- Next: diagnose Cloudflare Browser launch/runtime health, repair minimally, verify bridge with public fixture before retrying real restaurant gallery. Do not mark menu, photographs or RS-01 complete.
