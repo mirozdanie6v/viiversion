@@ -5,7 +5,8 @@
     {
       "id": "RS-01",
       "title": "Verify original menu, prices, photos, Maps and competitors",
-      "status": "active"
+      "status": "active",
+      "evidence_status": "partial: Maps screenshot verified; 12 gallery thumbnail URLs recovered; menu, prices, image contents and rights pending"
     },
     {
       "id": "RS-02",
