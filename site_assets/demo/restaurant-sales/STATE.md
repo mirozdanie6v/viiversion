@@ -5,3 +5,9 @@ Active: RS-01 — verify original materials and provenance. Do not substitute de
 Linear creation blocked: workspace free issue limit (HTTP 400). GitHub queue is authoritative until Linear can be synchronized.
 Source: https://docs.google.com/document/d/13JxrE3o5QIYocgy2qTMFFGr93GpZ3tBLj5sO5PDfEcE/edit
 Target: https://viiversion.com/demo/basket-seafood/ and menu.html.
+
+## RS-01 browser recovery — 2026-12-22
+- Failure [run 50843565762](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50843565762): browser recycled; attempted `click` on stale workspace before inspection, `BROWSER_FAILURE` at execute stage. Not a gallery/content failure.
+- Recovery `read` [run 50857099108](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857099108) failed at restore; `diagnostics` [run 50857237264](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857237264) also failed at restore. Old workspace cannot be trusted; do not replay click.
+- Fresh public Google Maps browser start [run 50857355248](https://github.com/mirozdanie6v/viiversion-personal-web/actions/runs/50857355248) was requested. Its outcome and original gallery assets must be checked before claiming recovery.
+- Original menu, prices and source photographs remain unverified. RS-01 stays active; RS-02 remains pending. No restaurant profile edits or client contact.
