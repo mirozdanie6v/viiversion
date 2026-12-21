@@ -34,3 +34,6 @@ RS-01 deferred with partial evidence; proceed with existing Maps image and sourc
 
 ## RS-06/07 deployment correction
 CI 465ed9d: Build check, build QA and public smoke passed; smoke did not test Basket routes. Production workflow did not trigger on Basket files. Added scoped trigger and route-specific post-deploy content checks for both hosts. Live and visual acceptance pending; RS-01 remains deferred.
+
+## Seven-screen revision
+Implemented single active screen, swipe, arrows, dots, keyboard, zoom, two QR sign layouts, commercial terms and expandable demo menu cards. Existing remote photo and QR service retained; no original menu or dish photos added. RS-06 remains active until visual and functional acceptance. Previous production 50862218094 passed both routes. RS-01 deferred.

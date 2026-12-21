@@ -36,7 +36,7 @@
       "id": "RS-06",
       "title": "Content, visual and mobile QA",
       "status": "active",
-      "note": "General build and QA passed; route-specific publication and visual acceptance pending."
+      "note": "Seven-screen navigation, zoom, two QR signs and commercial terms implemented; browser and scan acceptance pending."
     },
     {
       "id": "RS-07",
