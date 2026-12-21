@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "active": "RS-06",
+  "active": "RS-02",
   "operations": [
     {
       "id": "RS-01",
@@ -11,37 +11,38 @@
     {
       "id": "RS-02",
       "title": "Visual concept based on actual brand",
-      "status": "done",
-      "note": "Concept implementation only; visual acceptance pending."
+      "status": "active",
+      "note": "Structure v1.4 approved; art direction awaiting approval."
     },
     {
       "id": "RS-03",
       "title": "Graphic menu, Maps comparison, QR and seasonal creative",
-      "status": "done",
-      "note": "Concept implementation only; visual acceptance pending."
+      "status": "pending",
+      "note": "Await approved artwork; previous implementation rejected."
     },
     {
       "id": "RS-04",
       "title": "Complete seven presentation screens",
-      "status": "done",
-      "note": "Concept implementation only; visual acceptance pending."
+      "status": "pending",
+      "note": "Await approved artwork; previous implementation rejected."
     },
     {
       "id": "RS-05",
       "title": "Interactive multilingual presentation and menu",
-      "status": "done",
-      "note": "Concept implementation only; visual acceptance pending."
+      "status": "pending",
+      "note": "Await approved artwork; previous implementation rejected."
     },
     {
       "id": "RS-06",
       "title": "Content, visual and mobile QA",
-      "status": "active",
-      "note": "Seven-screen navigation, zoom, two QR signs and commercial terms implemented; browser and scan acceptance pending."
+      "status": "pending",
+      "note": "Await approved artwork; previous implementation rejected."
     },
     {
       "id": "RS-07",
       "title": "Publish and verify live routes and QR",
-      "status": "pending"
+      "status": "pending",
+      "note": "Await approved artwork; previous implementation rejected."
     }
   ]
 }

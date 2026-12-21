@@ -37,3 +37,6 @@ CI 465ed9d: Build check, build QA and public smoke passed; smoke did not test Ba
 
 ## Seven-screen revision
 Implemented single active screen, swipe, arrows, dots, keyboard, zoom, two QR sign layouts, commercial terms and expandable demo menu cards. Existing remote photo and QR service retained; no original menu or dish photos added. RS-06 remains active until visual and functional acceptance. Previous production 50862218094 passed both routes. RS-01 deferred.
+
+## Approved v1.4 structure — current state
+RS-02 active; RS-01 deferred, RS-03–07 pending. Prior implementation rejected. User authorized publication of the standalone schematic archive only, not production redesign. Exact Drive HTML copied to /demo/basket-seafood/wireframes-v14.html; live verification pending. Linear document: https://linear.app/viiversion/document/basket-seafood-plan-rs-01-rs-07-v14-b543e27c132c

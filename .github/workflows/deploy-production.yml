@@ -58,5 +58,7 @@ jobs:
             grep -Fq 'menu-preview' /tmp/basket-index.html
             grep -Fq 'Grilled prawns' /tmp/basket-menu.html
             grep -Fq 'not the official restaurant menu' /tmp/basket-menu.html
+            curl -fsSL --retry 4 --retry-delay 5 "$host/demo/basket-seafood/wireframes-v14.html" -o /tmp/basket-wireframes.html
+            cmp site_assets/demo/restaurant-sales/basket-seafood/wireframes-v14.html /tmp/basket-wireframes.html
             echo "Basket Seafood routes verified: $host"
           done
