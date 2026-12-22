@@ -26,7 +26,7 @@ for route in ('', 'support', 'privacy', 'terms'):
     text = path.read_text(encoding='utf-8')
     page = Page()
     page.feed(text)
-    assert page.h1 == 1 and page.english, path
+    assert page.h1 == 1 and (page.english or not route), path
     assert page.scripts == 0, f'Unexpected script: {path}'
     assert 'lorem-ipsum' not in text and 'TODO' not in text, path
     for link in page.links:
@@ -38,6 +38,17 @@ for route in ('', 'support', 'privacy', 'terms'):
             target /= 'index.html'
         assert target.is_file(), f'Broken local link: {link}'
     assert f'https://viiversion.com/proposal-studio/{route + "/" if route else ""}' in text
+for lang, prefix, other in (('ru', '', '/en/proposal-studio/'), ('en', 'en/', '/proposal-studio/')):
+    path = ROOT / prefix / 'proposal-studio/index.html'
+    text = path.read_text(encoding='utf-8')
+    page = Page()
+    page.feed(text)
+    assert page.h1 == 1 and page.scripts == 0
+    assert f'<html lang="{lang}">' in text
+    assert other in page.links
+    assert '/assets/viiversion.css' in page.links
+    assert f'https://viiversion.com/{prefix}proposal-studio/' in text
+    assert 'id="english"' not in text
 support = (ROOT / 'proposal-studio' / 'support' / 'index.html').read_text(encoding='utf-8')
 assert 'mailto:info@viiversion.com' in support
 assert 'https://t.me/Flyer_Flyer' in support
