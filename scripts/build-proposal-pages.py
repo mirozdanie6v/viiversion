@@ -55,8 +55,8 @@ for lang, content in (('ru', ru), ('en', en)):
     prefix = '/en' if lang == 'en' else ''
     path = prefix + '/proposal-studio/'
     other = '/proposal-studio/' if lang == 'en' else '/en/proposal-studio/'
-    corporate = (PUBLIC / ('en/index.html' if lang == 'en' else 'index.html')).read_text(encoding='utf-8')
-    header_match = re.search(r'<header class="site-header">.*?</header>', corporate, re.S)
+    corporate = (PUBLIC / ('en/products/index.html' if lang == 'en' else 'products/index.html')).read_text(encoding='utf-8')
+    header_match = re.search(r'<header\b[^>]*class="site-header(?: [^"]*)?"[^>]*>.*?</header>', corporate, re.S)
     assert header_match, 'Corporate header missing'
     header = header_match.group(0)
     header, count = re.subn(r'<a class="lang-link"[^>]*>.*?</a>', f'<a class="lang-link" href="{other}" lang="{"ru" if lang == "en" else "en"}" hreflang="{"ru" if lang == "en" else "en"}">{"RU" if lang == "en" else "EN"}</a>', header, count=1, flags=re.S)
