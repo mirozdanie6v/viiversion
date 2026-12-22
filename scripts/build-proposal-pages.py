@@ -36,6 +36,43 @@ for source, (route, title, description) in pages.items():
 '''
     (destination / 'index.html').write_text(page, encoding='utf-8')
 shutil.copyfile(SOURCE / 'style.css', PUBLIC / 'proposal-studio' / 'style.css')
+
+# Product landing uses the corporate design system; legal routes remain unchanged.
+product = (SOURCE / 'product.html').read_text(encoding='utf-8')
+ru, separator, old_en = product.partition('<section id="english"')
+assert separator and ru.count('<p class="language">') == 1
+ru = re.sub(r'<p class="language">.*?</p>', '', ru, count=1)
+en = """<p class="eyebrow">VIIVERSION Proposal Studio</p>
+<h1>Proposals built around your client's business.</h1>
+<p class="lead">Turn a brief, research and source materials into a tailored commercial proposal: an evidence-led solution, structure, copy and visual direction.</p>
+<p class="note">Preparing for Plugins Directory submission. Directory installation is not yet available.</p>
+<section class="panel"><h2>What you get</h2><ul><li>Analysis of the client's business and the problem the proposal should solve.</li><li>Solution strategy, reasoning and proposal structure.</li><li>Proposal copy and visual recommendations.</li><li>Review of facts, logic, completeness and readiness for delivery.</li></ul><p>Final files and export formats depend on the tools available in ChatGPT or Codex. If export is unavailable, the plugin must report that limitation rather than claim a file was created.</p></section>
+<h2>Getting started</h2><p>Describe the client, proposal goal, your service and constraints. Attach a brief, company materials and verified case studies if available. Missing information should lead to clarification or explicit assumptions.</p>
+<blockquote class="note">Prepare a commercial proposal for this client using the attached brief. First identify verified facts and missing information, then propose a solution and draft the proposal.</blockquote>
+<h2>What to know</h2><p>No separate VIIVERSION account, API key or backend connection is required. Research and file creation depend on available tools. Review results before sending them to a client. Revenue, conversion and commercial success are not guaranteed.</p>
+<a class="button" href="/proposal-studio/support/">Support and questions</a>"""
+for lang, content in (('ru', ru), ('en', en)):
+    prefix = '/en' if lang == 'en' else ''
+    path = prefix + '/proposal-studio/'
+    other = '/proposal-studio/' if lang == 'en' else '/en/proposal-studio/'
+    corporate = (PUBLIC / ('en/index.html' if lang == 'en' else 'index.html')).read_text(encoding='utf-8')
+    header_match = re.search(r'<header class="site-header">.*?</header>', corporate, re.S)
+    assert header_match, 'Corporate header missing'
+    header = header_match.group(0)
+    header, count = re.subn(r'<a class="lang-link"[^>]*>.*?</a>', f'<a class="lang-link" href="{other}" lang="{"ru" if lang == "en" else "en"}" hreflang="{"ru" if lang == "en" else "en"}">{"RU" if lang == "en" else "EN"}</a>', header, count=1, flags=re.S)
+    assert count == 1
+    header = re.sub(r'<button class="mobile-toggle".*?</button>', '', header, flags=re.S)
+    header = header.replace('href="#contact"', f'href="{prefix}/#contact"')
+    title = 'VIIVERSION Proposal Studio'
+    desc = pages['product'][2] if lang == 'ru' else 'Tailored commercial proposals: research, strategy, copy and quality review.'
+    hero, sep, rest = content.partition('<section class="panel">')
+    assert sep
+    localized = f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="https://viiversion.com{path}"><link rel="alternate" hreflang="ru" href="https://viiversion.com/proposal-studio/"><link rel="alternate" hreflang="en" href="https://viiversion.com/en/proposal-studio/"><link rel="stylesheet" href="/assets/viiversion.css"><style>.proposal-copy{{padding:48px 0 72px;max-width:780px}}.proposal-copy p,.proposal-copy li{{line-height:1.7}}.proposal-copy h2{{margin-top:32px}}.proposal-copy .button{{display:inline-block;background:#145dff;color:white;padding:12px 20px;border-radius:8px}}.page-hero .note{{font-size:14px}}@media(max-width:760px){{.site-header .nav{{display:none}}.site-header .header-actions{{display:flex}}}}</style></head><body>{header}<main id="main"><section class="page-hero"><div class="wrap">{hero}</div></section><div class="wrap proposal-copy">{sep}{rest}</div></main><footer class="footer"><div class="wrap"><a href="{prefix}/">VIIVERSION</a> · <a href="/proposal-studio/support/">{"Поддержка" if lang == "ru" else "Support"}</a> · <a href="/proposal-studio/privacy/">{"Конфиденциальность" if lang == "ru" else "Privacy"}</a> · <a href="/proposal-studio/terms/">{"Условия" if lang == "ru" else "Terms"}</a></div></footer></body></html>"""
+    destination = PUBLIC / path.strip('/')
+    destination.mkdir(parents=True, exist_ok=True)
+    assert localized.count('<h1>') == 1 and f'href="{other}"' in localized
+    (destination / 'index.html').write_text(localized, encoding='utf-8')
+
 footer_links = '<div class="wrap" data-proposal-studio-links style="padding:16px 24px;display:flex;gap:18px;flex-wrap:wrap;font-size:14px"><a href="/proposal-studio/">Proposal Studio</a><a href="/proposal-studio/support/">Support</a><a href="/proposal-studio/privacy/">Privacy</a><a href="/proposal-studio/terms/">Terms</a></div>'
 for filename in ('index.html', 'en/index.html', 'preview.html'):
     file = PUBLIC / filename
@@ -43,5 +80,5 @@ for filename in ('index.html', 'en/index.html', 'preview.html'):
     if 'data-proposal-studio-links' not in text:
         if '</footer>' not in text:
             raise SystemExit(f'Missing footer in {filename}')
-        file.write_text(text.replace('</footer>', footer_links + '</footer>', 1), encoding='utf-8')
+        file.write_text(text.replace('</footer>', (footer_links.replace('href="/proposal-studio/"','href="/en/proposal-studio/"') if filename == 'en/index.html' else footer_links) + '</footer>', 1), encoding='utf-8')
 print('PASS: four bilingual Proposal Studio pages added; existing landing preserved.')
