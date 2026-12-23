@@ -116,8 +116,25 @@ for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-deve
     dot_html = (dot_source / f'{dot_lang}.html').read_text(encoding='utf-8')
     assert dot_html.count('<!--VII_PRODUCT_LOGO-->') == 1
     assert dot_html.count('<h1>') == 1 and f'<html lang="{dot_lang}">' in dot_html
-    assert dot_html.count('https://nakopay.com/l/plink_p8xtib652l') == 2
+    dot_checkout = 'https://nakopay.com/l/plink_p8xtib652l'
+    assert dot_html.count(f'href="{dot_checkout}"') == 2
+    dot_schema = re.findall(r'<script type="application/ld\+json">(.*?)</script>', dot_html, re.S)
+    assert len(dot_schema) == 1
+    dot_offer = json.loads(dot_schema[0])['offers']
+    assert dot_offer['priceCurrency'] == 'USD' and dot_offer['price'] == dot_price
+    assert dot_offer['url'] == dot_checkout
     dot_destination = PUBLIC / dot_path
     dot_destination.mkdir(parents=True, exist_ok=True)
     (dot_destination / 'index.html').write_text(dot_html.replace('<!--VII_PRODUCT_LOGO-->', dot_mark.group(0)), encoding='utf-8')
+# Both standalone DDS language URLs are canonical and indexable; add them without changing other routes.
+dot_sitemap = PUBLIC / 'sitemap.xml'
+dot_xml = dot_sitemap.read_text(encoding='utf-8')
+dot_urls = ('https://viiversion.com/dot-development-system/', 'https://viiversion.com/en/dot-development-system/')
+for dot_url in dot_urls:
+    dot_loc = f'<loc>{dot_url}</loc>'
+    if dot_loc not in dot_xml:
+        assert dot_xml.count('</urlset>') == 1
+        dot_xml = dot_xml.replace('</urlset>', f'  <url>{dot_loc}</url>\n</urlset>', 1)
+    assert dot_xml.count(dot_loc) == 1
+dot_sitemap.write_text(dot_xml, encoding='utf-8')
 print('PASS: standalone Dot Development System RU and EN pages generated.')
