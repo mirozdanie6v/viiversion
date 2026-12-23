@@ -82,3 +82,16 @@ for filename in ('index.html', 'en/index.html', 'preview.html'):
             raise SystemExit(f'Missing footer in {filename}')
         file.write_text(text.replace('</footer>', (footer_links.replace('href="/proposal-studio/"','href="/en/proposal-studio/"') if filename == 'en/index.html' else footer_links) + '</footer>', 1), encoding='utf-8')
 print('PASS: four bilingual Proposal Studio pages added; existing landing preserved.')
+
+# Standalone Dot Development System landing pages; do not edit corporate navigation or other product pages.
+# Source/template changes must be bundled with this deployment-triggered builder.
+dot_source = ROOT / 'site_assets' / 'dot-development-system'
+for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-development-system')):
+    dot_html = (dot_source / f'{dot_lang}.html').read_text(encoding='utf-8')
+    assert dot_html.count('<!--VII_PRODUCT_LOGO-->') == 1
+    assert dot_html.count('<h1>') == 1 and f'<html lang="{dot_lang}">' in dot_html
+    assert dot_html.count('https://nakopay.com/l/plink_p8xtib652l') == 2
+    dot_destination = PUBLIC / dot_path
+    dot_destination.mkdir(parents=True, exist_ok=True)
+    (dot_destination / 'index.html').write_text(dot_html.replace('<!--VII_PRODUCT_LOGO-->', logo), encoding='utf-8')
+print('PASS: standalone Dot Development System RU and EN pages generated.')
