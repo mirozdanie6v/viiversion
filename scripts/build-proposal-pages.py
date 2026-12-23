@@ -86,6 +86,22 @@ print('PASS: four bilingual Proposal Studio pages added; existing landing preser
 # Standalone Dot Development System landing pages; do not edit corporate navigation or other product pages.
 # Source/template changes must be bundled with this deployment-triggered builder.
 dot_source = ROOT / 'site_assets' / 'dot-development-system'
+# Reuse the published homepage's actual wordmark and keep DDS assets isolated.
+dot_home = (ROOT / 'site_assets' / 'home-review05.html').read_text(encoding='utf-8')
+dot_mark = re.search(r'<svg class="brandmark"[^>]*>.*?</svg>', dot_home, re.S)
+assert dot_mark, 'Corporate homepage brandmark missing'
+dot_media = PUBLIC / 'dot-development-system' / 'media'
+dot_media.mkdir(parents=True, exist_ok=True)
+import hashlib
+import json
+dot_assets = json.loads((dot_source / 'marketing-assets.json').read_text(encoding='utf-8'))
+assert len(dot_assets) >= 10
+for dot_name, dot_meta in dot_assets.items():
+    assert re.fullmatch(r'[a-z0-9-]+\.webp', dot_name)
+    dot_asset = dot_source / dot_name
+    assert hashlib.sha256(dot_asset.read_bytes()).hexdigest() == dot_meta['sha256'], dot_name
+    shutil.copyfile(dot_asset, dot_media / dot_name)
+shutil.copyfile(dot_source / 'product.css', PUBLIC / 'dot-development-system' / 'product.css')
 for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-development-system')):
     dot_html = (dot_source / f'{dot_lang}.html').read_text(encoding='utf-8')
     assert dot_html.count('<!--VII_PRODUCT_LOGO-->') == 1
@@ -93,5 +109,5 @@ for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-deve
     assert dot_html.count('https://nakopay.com/l/plink_p8xtib652l') == 2
     dot_destination = PUBLIC / dot_path
     dot_destination.mkdir(parents=True, exist_ok=True)
-    (dot_destination / 'index.html').write_text(dot_html.replace('<!--VII_PRODUCT_LOGO-->', logo), encoding='utf-8')
+    (dot_destination / 'index.html').write_text(dot_html.replace('<!--VII_PRODUCT_LOGO-->', dot_mark.group(0)), encoding='utf-8')
 print('PASS: standalone Dot Development System RU and EN pages generated.')
