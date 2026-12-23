@@ -12,7 +12,7 @@
       "id": "RS-02",
       "title": "Visual concept based on actual brand",
       "status": "active",
-      "note": "Structure v1.4 approved; art direction awaiting approval."
+      "note": "Separate interactive v1.5 published and source bytes verified; browser visual QA and user art approval pending. RS-01 remains deferred."
     },
     {
       "id": "RS-03",
@@ -30,7 +30,7 @@
       "id": "RS-05",
       "title": "Interactive multilingual presentation and menu",
       "status": "pending",
-      "note": "Await approved artwork; previous implementation rejected."
+      "note": "Standalone multilingual HTML v1.5 implemented; simulated interaction checks passed; visual/mobile acceptance pending."
     },
     {
       "id": "RS-06",

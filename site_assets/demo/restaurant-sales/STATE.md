@@ -40,3 +40,7 @@ Implemented single active screen, swipe, arrows, dots, keyboard, zoom, two QR si
 
 ## Approved v1.4 structure — current state
 RS-02 active; RS-01 deferred, RS-03–07 pending. Prior implementation rejected. User authorized publication of the standalone schematic archive only, not production redesign. Exact Drive HTML copied to /demo/basket-seafood/wireframes-v14.html; live verification pending. Linear document: https://linear.app/viiversion/document/basket-seafood-plan-rs-01-rs-07-v14-b543e27c132c
+
+## V1.5 standalone interactive presentation — 2026-12-23
+- Added separate `basket-seafood/presentation-v15.html` only; original routes and DNS unchanged. Commit `ec4f44c5688460ad6d8451c0ecda0d86fceab1cf`. Source blob `85ca3a60b91f67e629b732c6de4c40ac736b3b3f`; both HTTPS hosts returned HTTP 200 and identical blob bytes. Public URL: https://viiversion.com/demo/basket-seafood/presentation-v15.html.
+- Build check 51366412691, build QA 51366412613, smoke 51366412584 and production deploy 51366412833 succeeded. JS syntax and 21 simulated screen/language renders, filter and comparison state verified. Actual mobile/browser visual QA and user approval still pending; no claim of approved art direction. CC0 illustration credited; original menu and photos not verified, mock QR inactive. RS-02 remains active until visual approval; production redesign not substituted for separate concept delivery.
