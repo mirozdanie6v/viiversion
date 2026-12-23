@@ -2,16 +2,18 @@
   "ru-case.webp": {
     "width": 1200,
     "height": 630,
-    "sha256": "ed2e1db6c940c5c976d68e144589e0289c876e46ec1403ac781dbc028e2e4f54",
-    "source_sha256": "9e37a3e11fb6e6cbd391c48809083585dc6383fb62572f6f57c24c966fa1d8ef",
-    "source": "VIIVERSION-Facebook-RU-case.png"
+    "sha256": "372eaf2d36cff7d08c262a6c28ec87d8a1cb3605dc3223a4bed942e6fa7b8d8a",
+    "source_sha256": "29f66c1dcf884d93eb7a0f857c4c95746c9200f341eba2c5e254ef2565f3e822",
+    "source": "VIIVERSION-Facebook-RU-case-price10.png",
+    "price_usd": 10
   },
   "en-case.webp": {
     "width": 1200,
     "height": 630,
-    "sha256": "f761a18603c8da1272014b1076a2441b91ad3cd166e502f51aca5e5c054e8410",
-    "source_sha256": "43224a53e6fa6ae64cd773e0aa007d36699dde3f1889042a8210e4cfb612dfd4",
-    "source": "VIIVERSION-Facebook-EN-case.png"
+    "sha256": "0f9bf8f9eb7f17db5389911dcb1f9a928b66135d276e68dddf0e29276e6a469d",
+    "source_sha256": "888c340d5c7fb06a1d32781886bd9ec7e1774307f0f3183178ede1f2223eb9e6",
+    "source": "VIIVERSION-Facebook-EN-case-price10.png",
+    "price_usd": 10
   },
   "ru-workflow.webp": {
     "width": 1024,
@@ -30,16 +32,18 @@
   "ru-product.webp": {
     "width": 1024,
     "height": 1280,
-    "sha256": "04500176f0ab8f813fcf7f936bd2a967571804f1c7f037b4e162cd1a6747a080",
-    "source_sha256": "b7a1abd2b31ddfb52ed25d3eae6a3dec8d85d70a50914044c495ab8594761ed7",
-    "source": "VIIVERSION-Instagram-RU-CTA.png"
+    "sha256": "07235a99e6f22c01a0201af3796d87fd615562196e0fbe0723a11e2b4b802e7a",
+    "source_sha256": "4232ac2f85ba1246cc0ea668a7ea1dd699ec497724b58c658ee6f17b0065f067",
+    "source": "VIIVERSION-Instagram-RU-CTA-price10.png",
+    "price_usd": 10
   },
   "en-product.webp": {
     "width": 1200,
     "height": 1200,
-    "sha256": "acac9f46ab9f9ab739f3753552c2f7caf28407eca6cc0356d0a769089d5f5321",
-    "source_sha256": "9b6ad38df1d3d78509b07a8d5d62cd32bd1662f0b4a4dec79ec613e3634dfe7c",
-    "source": "04-commercial-product-card.png"
+    "sha256": "342c86e953995c4c39f08e3e2492f2748838af601727fa719e6e9f79b394e1f0",
+    "source_sha256": "c434608ef6717ac5827e48c1accdc5e2d8e695935171da9f7a3c5ceac8c44d66",
+    "source": "04-commercial-product-card-price10.png",
+    "price_usd": 10
   },
   "en-architecture.webp": {
     "width": 1280,
@@ -65,9 +69,10 @@
   "ru-cover.webp": {
     "width": 1024,
     "height": 1280,
-    "sha256": "0bea69a896cfe18545534397f236ca1d65fb0822938256b1ee2969c48c559578",
-    "source_sha256": "92fdd0cfaa1aacf5f860b7a22ab534f98bbdd64fcaa71060e8e489848533a04b",
-    "source": "VIIVERSION-Threads-RU-cover.png"
+    "sha256": "9c72e71c2efa8aa4ed40a3b26e791b1c9519448129b8feb7d45971e98205fc21",
+    "source_sha256": "cabcc00f0178f68c608ba2d3b5731c2678852acfaf839fb2ca336324c5a3e52d",
+    "source": "VIIVERSION-Threads-RU-cover-price10.png",
+    "price_usd": 10
   },
   "ci-evidence.webp": {
     "width": 964,

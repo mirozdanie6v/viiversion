@@ -96,10 +96,20 @@ import hashlib
 import json
 dot_assets = json.loads((dot_source / 'marketing-assets.json').read_text(encoding='utf-8'))
 assert len(dot_assets) >= 10
+# Keep every visible USD amount and price-bearing image synchronized across locales.
+dot_prices = {
+    int(amount)
+    for lang in ('ru', 'en')
+    for amount in re.findall(r'\$(\d+)\b', (dot_source / f'{lang}.html').read_text(encoding='utf-8'))
+}
+assert len(dot_prices) == 1, f'DDS price mismatch: {dot_prices}'
+dot_price = next(iter(dot_prices))
 for dot_name, dot_meta in dot_assets.items():
     assert re.fullmatch(r'[a-z0-9-]+\.webp', dot_name)
     dot_asset = dot_source / dot_name
     assert hashlib.sha256(dot_asset.read_bytes()).hexdigest() == dot_meta['sha256'], dot_name
+    if 'price_usd' in dot_meta:
+        assert dot_meta['price_usd'] == dot_price, f'DDS artwork price mismatch: {dot_name}'
     shutil.copyfile(dot_asset, dot_media / dot_name)
 shutil.copyfile(dot_source / 'product.css', PUBLIC / 'dot-development-system' / 'product.css')
 for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-development-system')):
