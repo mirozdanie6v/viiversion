@@ -174,7 +174,7 @@ export default {
       const stored = await stub.fetch("https://lead-store.internal/store", { method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify(lead) });
       const result = await stored.json();
       if (!stored.ok) return json(result, stored.status);
-      if (env.LEADS_WEBHOOK_URL) {
+      if (env.LEADS_WEBHOOK_URL && !lead.isTest) {
         ctx.waitUntil(fetch(env.LEADS_WEBHOOK_URL, { method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({ type:"viiversion_lead", lead:{ id:lead.id, createdAt:lead.createdAt, name:lead.name, contact:lead.contact, company:lead.company, interest:lead.interest, task:lead.task, page:lead.page, source:lead.source, campaign:lead.campaign } }) }).catch(() => {}));
       }
       return json({ ok:true, id:result.id, probe:Boolean(result.probe), notification:result.notification||"pending" }, 201);

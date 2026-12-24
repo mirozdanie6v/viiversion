@@ -1,0 +1,25 @@
+name: Disaster recovery tooling
+on:
+  push:
+    branches: [viiversion]
+    paths: ['scripts/dr/**', 'scripts/infra/**', 'src/worker.js', '.github/workflows/disaster-recovery-check.yml']
+  pull_request:
+    branches: [viiversion]
+    paths: ['scripts/dr/**', 'scripts/infra/**', 'src/worker.js', '.github/workflows/disaster-recovery-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node --test scripts/dr/*.test.mjs
+      - run: node --test scripts/infra/*.test.mjs
+      - run: python -m unittest discover -s scripts/dr -p 'test_*.py'
