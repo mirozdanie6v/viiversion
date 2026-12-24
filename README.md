@@ -88,6 +88,14 @@ Mobile-first menu discovery, dining-space selection, reservation steps, guest in
 
 ## Proprietary software & AI engineering
 
+### VIIVERSION Dot Development System v1.1.2
+
+**Development workflow toolkit** · GitHub + Dot · $10 one-time purchase
+
+When an AI coding session is interrupted, keep the last verified project state and the next task in GitHub. The toolkit includes setup instructions, project rules, a task queue, saved state and verification tools. It uses your own authorized Dot and GitHub access; AI usage limits still apply.
+
+[**Get the toolkit — $10**](https://viiversion.com/en/dot-development-system/) · [Русская версия](https://viiversion.com/dot-development-system/) · [Try the free MIT recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)
+
 ### Universal Proposal Orchestrator / Proposal Studio
 
 **Agent-plugin package** · AI orchestration · Document automation
