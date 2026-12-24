@@ -127,6 +127,7 @@ for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-deve
     dot_offer = json.loads(dot_schema[0])['offers']
     assert dot_offer['priceCurrency'] == 'USD' and dot_offer['price'] == dot_price
     assert dot_offer['url'] == dot_checkout
+    assert dot_offer['availability'] == 'https://schema.org/InStock'
     dot_destination = PUBLIC / dot_path
     dot_destination.mkdir(parents=True, exist_ok=True)
     (dot_destination / 'index.html').write_text(dot_html.replace('<!--VII_PRODUCT_LOGO-->', dot_mark.group(0)), encoding='utf-8')
