@@ -118,6 +118,10 @@ for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-deve
     assert dot_html.count('<h1>') == 1 and f'<html lang="{dot_lang}">' in dot_html
     dot_checkout = 'https://nakopay.com/l/plink_p8xtib652l'
     assert dot_html.count(f'href="{dot_checkout}"') == 2
+    # Keep the live early-tester campaign fully reachable from both localized hero sections.
+    assert dot_html.count('id="dds20"') == 1 and dot_html.count('href="#dds20"') == 1
+    assert dot_html.count('href="mailto:info@viiversion.com?subject=DDS20"') == 1
+    assert dot_html.count('href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1"') == 1
     dot_schema = re.findall(r'<script type="application/ld\+json">(.*?)</script>', dot_html, re.S)
     assert len(dot_schema) == 1
     dot_offer = json.loads(dot_schema[0])['offers']
