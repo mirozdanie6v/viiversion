@@ -12,7 +12,7 @@
       "id": "RS-02",
       "title": "Visual concept based on actual brand",
       "status": "active",
-      "note": "Exact seven original rendered DOMs and all 19 images recovered; v1.8 isolated design preview prepared, owner-domain deploy and visual acceptance pending; images are unverified third-party references."
+      "note": "v1.8 live verified HTTP 200 and 19/19 exact images. Owner reported broken layout; nested image buttons in original second screen invalidated HTML5 parsing. v1.9 repair on same link and alias pending live verification; fixed numeric nav, one active slide only, all 19 original bytes retained."
     },
     {
       "id": "RS-03",
