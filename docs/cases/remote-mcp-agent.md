@@ -10,6 +10,8 @@ An AI-chat control center for monitoring enrolled Windows servers and UserGate n
 
 *Architecture summary and verified live read-only result count; this is not a customer screenshot.*
 
+**[60-second technical walkthrough — actual synthetic transport result](remote-mcp-technical-demo.md)** · [Discuss an isolated diagnostic pilot](mailto:info@viiversion.com?subject=Infrastructure%20pilot)
+
 ## What the operator can do
 
 - Check the health of an enrolled Windows server or workstation.

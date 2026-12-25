@@ -6,6 +6,10 @@
 
 **[Product details](https://viiversion.com/proposal-studio/)** · [Commercial listing — confirm current availability](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Licensing enquiries](mailto:info@viiversion.com?subject=Proposal%20Studio)
 
+**[Read the synthetic sample proposal](proposal-studio-sample.md)** · [Request package and delivery details](mailto:info@viiversion.com?subject=Proposal%20Studio%20license)
+
+The sample is a newly authored, fictional example of the workflow, not a recovered commercial-runtime output or customer document.
+
 ## What it does
 
 Turn an initial client brief into a structured proposal workflow: research the business, diagnose needs, compare options, design a technical solution and commercial model, review the findings independently, and prepare the proposal content and document.
