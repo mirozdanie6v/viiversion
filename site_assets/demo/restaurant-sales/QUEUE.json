@@ -6,13 +6,13 @@
       "id": "RS-01",
       "title": "Verify original menu, prices, photos, Maps and competitors",
       "status": "deferred",
-      "evidence_status": "Partial evidence accepted for concept by user; original menu pending."
+      "evidence_status": "Six owner-supplied Maps/menu screenshots received; original price variants conflict on some entries; 15 matching values transcribed, 16 pending restaurant confirmation. Photo rights not independently verified."
     },
     {
       "id": "RS-02",
       "title": "Visual concept based on actual brand",
       "status": "active",
-      "note": "v1.8 live verified HTTP 200 and 19/19 exact images. Owner reported broken layout; nested image buttons in original second screen invalidated HTML5 parsing. v1.9 repair on same link and alias pending live verification; fixed numeric nav, one active slide only, all 19 original bytes retained."
+      "note": "v20 candidate: actual original photos/Maps/menu, 7 screens, separate menu-v2 and QR; image generation 429, professional AFTER remains pending. Static validation passed; live and owner review pending."
     },
     {
       "id": "RS-03",
