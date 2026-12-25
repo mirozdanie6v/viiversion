@@ -174,9 +174,9 @@ These are the specialized AI assistants and engineering tools we build for our o
 | **VIIVERSION Marketing & Sales Director** | Researches markets, customers and competitors, reviews offers and helps plan sales campaigns. Produces researched recommendations, outreach drafts and actionable next steps. |
 | **VIIVERSION Web Engineering Lead** | Coordinates website design, implementation and quality checks. Produces a structured delivery plan, inspected interface changes and verification findings, rather than just a mockup. |
 | **[Demo Studio](docs/cases/demo-studio.md)** | Runs repeatable browser scenarios, records the working interface and assembles an edited product walkthrough. The result is a demonstration video generated from real application interaction; public toolkit. |
-| **[Event Video Human Editor](docs/cases/event-video-human-editor.md)** | Analyzes video footage and structures visual evidence for editors to locate relevant scenes and plan a cut. Research prototype; fully automated editing is not claimed. |
-| **[Mini App Factory](docs/cases/mini-app-factory.md)** | Turns structured product requirements into application development tasks, coordinates specialists and generates versioned previews with QA evidence. Under development; controlled release remains outstanding. |
-| **VIIVERSION Brain / Mark** | Designed to organize company knowledge, decisions, objectives and open tasks so an AI management assistant can resume from persistent state. Internal system under development; operational deployment is not certified. |
+| **[Event Video Human Editor](docs/cases/event-video-human-editor.md)** | Local AI editor research: reconstructs event semantics from video and speech and is designed to prepare an editing plan for Premiere/After Effects. Full automated editing remains in development. |
+| **[Mini App Factory](docs/cases/mini-app-factory.md)** | Coordinates AI engineering specialists to turn a business brief into versioned client code, a working preview and browser QA evidence. Controlled release is in development. |
+| **VIIVERSION Brain / Mark** | AI company management system designed to audit business state, diagnose blockers, assign work, check outcomes and resume from persistent checkpoints. In development. |
 
 **Your team can have its own purpose-built AI assistants.** We develop similar tools around your operating rules, documents, data sources and software, with explicit expected outputs and verification. [Tell us what you want to automate](mailto:info@viiversion.com).
 
@@ -197,32 +197,45 @@ Have a recurring business or technical problem that off-the-shelf software does 
 
 ## Research & Development — What We're Building
 
-### Mini App Factory — contract-driven AI engineering platform
+### Mini App Factory — automated software production platform
 
 **Proprietary platform under development** · Durable Objects · Workflows · Workers AI · MCP
 
-A multi-agent engineering platform designed to turn structured product requirements into inspectable software releases, reducing the work of coordinating specialists, maintaining consistent implementation and verifying the result. It combines executable contracts, isolated specialists, reusable capabilities, versioned client code, immutable previews and browser QA evidence. Foundation through preview QA gates G0–G9 are documented as complete; controlled release and end-to-end validation remain outstanding.
+A business submits its requirements for a client-facing application or website. The Factory is designed to break the work into structured engineering tasks, coordinate independent AI specialists, assemble client-specific source code in GitHub, build an immutable application preview and test the actual interface in a browser. Instead of one model claiming that a screen is finished, the persistent orchestration layer records handoffs, build lineage and test evidence; a separate release decision controls publication.
+
+The foundation through preview QA gates G0–G9 is documented as complete; controlled production release and the first end-to-end Golden Run remain outstanding.
 
 [![Mini App Factory engineering case](docs/assets/mini-app-factory-cover.svg)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
 
 [Read the detailed architecture and implementation case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
 
-### Digital Human and virtual consultants
+### MARK / VIIVERSION Brain — AI company management system
 
-- **Digital Human / digital avatars** — multimedia research and implementation prototype for speech-driven digital presenters and avatar generation, intended for customer information, training and product presentations. Internal Python and Node verification passed; visual quality and commercial acceptance remain outstanding. Private media and implementation remain private.
-- **Virtual consultants** — guest-facing concierge and consultation prototype modules for hospitality and travel, designed to guide customers through services and hand structured requests to staff. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) show the interfaces; live AI response quality and provider integration are not certified.
+An AI management runtime designed to audit the company's current goals, assets and open tasks, diagnose blockers, decide priorities, assign work and verify outcomes. The management loop records its decisions and results, then resumes from a persistent checkpoint across sessions. The objective is a company-specific AI management system that can coordinate work rather than simply answer isolated questions. Internal development; a fully operational autonomous management loop is not certified.
 
-### VPN platform
+### Event Video Human Editor — an AI editor that understands an event
 
-**VPN platform engineering** — collaborative R&D for a commercial VPN platform designed around repeatable connectivity and operational management. Architecture/design baseline documented; an isolated proof of concept is the next gate. Production readiness and commercial availability are not established.
+A local multimodal editing system designed to analyze raw footage, audio, transcripts, people, scenes and actions together. Its goal is to reconstruct the event narrative, identify meaningful moments and relevant visual coverage, and prepare a professionally structured edit plan for Premiere/After Effects. The existing research prototype uses vision-language models and OpenCV for semantic analysis; end-to-end automatic editing and production acceptance remain in development.
 
-### Other engineering R&D
+[Engineering research case](docs/cases/event-video-human-editor.md)
 
-- **VIIVERSION Brain / Mark** — persistent company knowledge and task state, designed to preserve business decisions, priorities and open work for AI assistants across sessions. Internal development; operational deployment not certified.
-- **VIIVERSION AI Engineer** — controlled WordPress change automation with typed plans, approvals, verification and undo, designed to make changes inspectable and reversible. Under development.
-- **Event Video Human Editor** — local semantic video-analysis research prototype designed to identify relevant footage and structure editing evidence, reducing manual search through source clips.
+### Digital Human — speech-driven digital presenters
 
-[Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
+Research into generating synthetic presenter video and avatar appearances from speech and visual assets. Intended applications include multilingual product presentations, customer information and training, with generated presenter footage rather than traditional studio recording for every version. Internal Python and Node checks passed; visual quality and commercial acceptance remain outstanding. Private media and code remain private.
+
+### Virtual consultants — customer-facing industry AI
+
+Designed to guide users through a business's services and products, understand customer needs and provide staff with the context of a request. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) demonstrate hospitality and travel consultation interfaces. Live model behavior and provider integrations require separate verification.
+
+### SEREGA VPN — commercial network platform
+
+Commercial VPN platform architecture with planned centrally managed network nodes, control-plane services, node agents, client applications and reliability/security testing. The architecture baseline is documented; isolated proof-of-concept and production release remain outstanding.
+
+### VIIVERSION AI Engineer — controlled website operations
+
+A WordPress engineering agent designed to turn change requests into typed plans, require approval, snapshot the relevant state, apply changes, verify the result and undo when needed. The objective is safe, inspectable website administration rather than arbitrary unverified edits. Under development.
+
+[Engineering case](docs/cases/ai-engineer.md) · [Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
 
 <!-- case-library-navigation:start -->
 ## Case library
