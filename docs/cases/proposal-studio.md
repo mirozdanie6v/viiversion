@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 
-**[Product details](https://viiversion.com/proposal-studio/)** · [Commercial listing — confirm current availability](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Licensing enquiries](mailto:info@viiversion.com?subject=Proposal%20Studio)
+**[Product details](https://viiversion.com/en/proposal-studio/)** · [Commercial listing — confirm current availability](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Licensing enquiries](mailto:info@viiversion.com?subject=Proposal%20Studio)
 
 **[Read the synthetic sample proposal](proposal-studio-sample.md)** · [Request package and delivery details](mailto:info@viiversion.com?subject=Proposal%20Studio%20license)
 
@@ -37,4 +37,4 @@ The toolkit coordinates seven AI skills with bounded revisions, structured artif
 
 These are internal package checks, not proof of successful installation by an unrelated buyer, generated proposal quality for every business, marketplace approval or confirmed payment/delivery. Host authorization and available tools remain separate requirements.
 
-[Product information](https://viiversion.com/proposal-studio/) · [Support](https://viiversion.com/proposal-studio/support/) · [Discuss a similar automation](mailto:info@viiversion.com)
+[Product information](https://viiversion.com/en/proposal-studio/) · [Support](https://viiversion.com/proposal-studio/support/) · [Discuss a similar automation](mailto:info@viiversion.com)

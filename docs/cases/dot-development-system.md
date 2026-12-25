@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 
-**[Try the free demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · **[Apply for one of 20 free full licenses](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1)**
+**[Try the free demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Open $10 checkout](https://nakopay.com/l/plink_p8xtib652l) · **[Apply for one of 20 free full licenses](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1)**
 
 ![15-second project recovery demonstration](https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif)
 

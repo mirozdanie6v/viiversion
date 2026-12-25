@@ -6,7 +6,7 @@ Product cases, reusable engineering tools and documented proprietary research. E
 
 ## Infrastructure & integrations
 
-- **[AI Control Center for Windows Servers & UserGate](remote-mcp-agent.md)** — Anonymized client case: live Windows and UserGate read-only diagnostics verified; administrative functions in controlled testing.
+- **[AI Control Center for Windows Servers & UserGate](remote-mcp-agent.md)** — Anonymized client case: live Windows and UserGate read-only diagnostics verified; administrative functions in controlled testing. [60-second transport walkthrough](remote-mcp-technical-demo.md).
 - **[Bókun Connector](../../README.md#integrations)** — Implemented integration backend; confirmed unpaid provider test booking and separate API readback, not a public production checkout certification.
 
 ## Engineering products
@@ -15,7 +15,7 @@ Product cases, reusable engineering tools and documented proprietary research. E
 
 - **[VIIVERSION Demo Studio](demo-studio.md)** — Public engineering toolkit.
 - **[Clinic Application Framework](clinic-framework.md)** — Reusable public framework.
-- **[Proposal Studio — commercial proposal automation](proposal-studio.md)** — Implemented agent-plugin package; public product information.
+- **[Proposal Studio — commercial proposal automation](proposal-studio.md)** — Implemented agent-plugin package; public product information and [synthetic sample proposal](proposal-studio-sample.md).
 
 ## In development / R&D
 
