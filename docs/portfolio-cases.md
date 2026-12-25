@@ -6,6 +6,20 @@ The portfolio distinguishes commercial client projects, inspectable prototypes, 
 
 [**Browse the expanded case library: detailed product pages, recordings and technical evidence**](cases/README.md)
 
+## Infrastructure & integrations
+
+### Remote MCP Agent — Windows and network-security diagnostics
+
+**Verified client diagnostics; administrative functions in controlled testing.** A Windows infrastructure agent connects explicitly enrolled machines to an authenticated MCP gateway. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
+
+[Anonymized case and evidence boundaries](cases/remote-mcp-agent.md)
+
+### Bókun Connector
+
+**Implemented connector; controlled live API pilot verified.** Connects tour catalogues, product details, availability and checkout contracts to Bókun. A deliberately labelled, unpaid test booking was confirmed by the provider API and read back separately on 4 October 2026; typecheck, 17 tests, and deployment checks passed. Public checkout and ongoing client production usage are separate and not certified.
+
+[Public integration service](../integration-service/README.md) · [Application case](cases/lovetravel.md)
+
 ## Client solutions
 
 ### The Cloud — restaurant reservation experience
@@ -38,7 +52,7 @@ The interface demonstrates the guest journey; live reservation delivery, deposit
 | G-Beauty | Landing, booking and demo workspace | [Prototype](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/) · [Source](https://github.com/mirozdanie6v/gbeauty-production) |
 | Russian Information Center | Travel customer journey and sales-system concept | [Concept](https://rusinfocenter.viiversion.com/) · [Source](https://github.com/mirozdanie6v/rusinfocenter) |
 
-## Proprietary software & engineering tools
+## Working products & engineering tools
 
 ### Universal Proposal Orchestrator / VIIVERSION Proposal Studio
 
@@ -63,6 +77,14 @@ Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → M
 
 [Source and setup](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Actual recorded walkthroughs](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos)
 
+### Clinic Application Framework
+
+**Reusable public engineering framework.** Client configuration, provider adapters and shared runtime data generation for customer applications and operational workflows.
+
+[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
+
+## In development / R&D
+
 ### Mini App Factory
 
 **Proprietary platform under development.** Contract-driven multi-agent engineering for client-specific Mini Apps and web experiences. Persistent Cloudflare orchestration coordinates isolated Workers AI specialists, validates handoffs, maintains client-code lineage and generates immutable previews with browser QA evidence. G0–G9 are documented as complete; controlled production release and the end-to-end Golden Run remain outstanding.
@@ -71,6 +93,14 @@ Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → M
 
 [Read the full engineering case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
 
+### Digital Human / digital avatars
+
+**Research and implementation prototype.** Speech-driven video and synthetic-presenter workflows, with internal Python and Node checks. Commercial visual acceptance has not been established; implementation and personal media are private.
+
+### Virtual consultants
+
+**Prototype modules.** Hospitality concierge and travel consultation interfaces are documented in [LUME](cases/lume.md) and [Love Travel](cases/lovetravel.md). Live AI-provider integration and response quality are not certified.
+
 ### VIIVERSION AI Engineer
 
 **Proprietary engineering product under development.** Verified WordPress change workflow built around typed plans, deterministic approvals, snapshots, execution, result verification and undo. Production readiness and reliability benchmarks are not claimed.
@@ -78,12 +108,6 @@ Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → M
 ### Event Video Human Editor
 
 **Research and engineering prototype.** Local semantic video analysis using vision-language models and OpenCV, creating structured evidence for editorial decisions. Full automated editing is not claimed.
-
-### Clinic Application Framework
-
-**Reusable public engineering framework.** Client configuration, provider adapters and shared runtime data generation for customer applications and operational workflows.
-
-[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
 
 ---
 

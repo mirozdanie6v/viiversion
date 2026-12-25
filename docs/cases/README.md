@@ -4,6 +4,11 @@
 
 Product cases, reusable engineering tools and documented proprietary research. Each page distinguishes what is implemented, what can be inspected publicly and what still requires integration.
 
+## Infrastructure & integrations
+
+- **[Remote MCP Agent](remote-mcp-agent.md)** — Anonymized client case: live Windows and UserGate read-only diagnostics verified; administrative functions in controlled testing.
+- **[Bókun Connector](../../README.md#integrations)** — Implemented integration backend; confirmed unpaid provider test booking and separate API readback, not a public production checkout certification.
+
 ## Commerce & rental
 
 - **[AutoWorld Georgia](autoworld.md)** — Commercial client project.
@@ -34,6 +39,10 @@ Product cases, reusable engineering tools and documented proprietary research. E
 - **[Clinic Application Framework](clinic-framework.md)** — Reusable public framework.
 - **[VIIVERSION — corporate engineering website](viiversion-website.md)** — Public company website.
 - **[Universal Proposal Orchestrator / Proposal Studio](proposal-studio.md)** — Implemented agent-plugin package; public product information.
+## In development / R&D
+
+- **Digital Human / digital avatars** — multimedia research and avatar-generation prototype; commercial acceptance not complete.
+- **Virtual consultants** — prototype interfaces demonstrated in [LUME](lume.md) and [Love Travel](lovetravel.md); live AI behavior not certified.
 - **[VIIVERSION AI Engineer](ai-engineer.md)** — Proprietary product under development.
 - **[Event Video Human Editor](event-video-human-editor.md)** — Research and engineering prototype.
 - **[Mini App Factory](mini-app-factory.md)** — Proprietary platform under development.

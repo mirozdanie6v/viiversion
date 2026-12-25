@@ -15,6 +15,7 @@ We build digital products and connect them to the systems businesses already use
 - **Travel & activities:** [MAX TOUR Mini App](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) · [Love Travel](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lovetravel.md) · [Russian Information Center](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/rusinfocenter.md) · [TRUE SURF](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [MAX TOUR website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour-website.md).
 - **Hospitality:** [LUME](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lume.md) · [The Cloud](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/the-cloud.md).
 - **Health & beauty:** [AVE Dental](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ave-dental.md) · [PET NIKA](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/pet-nika.md) · [G-Beauty](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/g-beauty.md).
+- **Infrastructure & integrations:** [Remote MCP Agent](docs/cases/remote-mcp-agent.md) · [Bókun Connector](#integrations).
 - **Engineering products:** [Proposal Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/proposal-studio.md) · [Demo Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md) · [Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md) · [AI Engineer](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ai-engineer.md) · [Event Video Human Editor](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/event-video-human-editor.md) · [Clinic Framework](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/clinic-framework.md) · [VIIVERSION website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/viiversion-website.md).
 
 <!-- case-library-navigation:end -->
@@ -22,6 +23,22 @@ We build digital products and connect them to the systems businesses already use
 ## Quick engineering services
 
 - [**CSV ↔ JSON data conversion**](docs/cases/data-converter.md) — a bounded, validated file-conversion pilot from USD 5 equivalent. Direct enquiries: [info@viiversion.com](mailto:info@viiversion.com?subject=CSV%20JSON%20conversion%20pilot).
+
+## Selected infrastructure engineering
+
+### Remote MCP Agent — Windows and network-security diagnostics
+
+**Verified client diagnostics; administrative functions in controlled testing.** A Windows infrastructure agent connects explicitly enrolled machines to an authenticated MCP gateway. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
+
+[Anonymized engineering case and evidence boundaries](docs/cases/remote-mcp-agent.md)
+
+## Integrations
+
+### Bókun Connector — tour and booking systems
+
+**Implemented connector; controlled live API pilot verified.** Connects tour catalogues, product details, availability and checkout contracts to Bókun. A deliberately labelled, unpaid test booking was confirmed by the provider API and read back separately on 4 October 2026; typecheck, 17 tests, and deployment checks passed. Public checkout and ongoing client production usage are separate and not certified.
+
+[Public integration service](integration-service/README.md) · [Travel application case](docs/cases/lovetravel.md)
 
 ## Selected work
 
@@ -86,7 +103,7 @@ Mobile-first menu discovery, dining-space selection, reservation steps, guest in
 - **G-Beauty** — beauty booking and operational prototype. [Application](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/).
 - **Russian Information Center** — travel sales system concept. [Application](https://rusinfocenter.viiversion.com/).
 
-## Proprietary software & AI engineering
+## Working products & engineering tools
 
 ### VIIVERSION Dot Development System v1.1.2
 
@@ -114,6 +131,14 @@ AI-assisted scenario generation, automated browser capture, semantic timelines a
 
 [Source and quick start](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Real recorded walkthroughs](docs/assets/demos/README.md)
 
+### Clinic Application Framework
+
+**Reusable public engineering framework.** Client configuration, data adapters and shared runtime generation.
+
+[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
+
+## In development / R&D
+
 ### Mini App Factory — contract-driven AI engineering platform
 
 **Proprietary platform under development** · Durable Objects · Workflows · Workers AI · MCP
@@ -124,11 +149,15 @@ A persistent multi-agent engineering system for producing client-specific Mini A
 
 [Read the detailed architecture and implementation case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
 
-### Other engineering products
+### Digital Human and virtual consultants
+
+- **Digital Human / digital avatars** — multimedia research and implementation prototype for synthetic presenters, speech-driven video and avatar generation. Internal Python and Node verification passed; visual quality and commercial acceptance remain outstanding. Private media and implementation remain private.
+- **Virtual consultants** — guest-facing concierge and consultation prototype modules for hospitality and travel. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) show the interfaces; live AI response quality and provider integration are not certified.
+
+### Other engineering R&D
 
 - **VIIVERSION AI Engineer** — verified WordPress change automation with typed plans, approvals, verification and undo. Under development.
 - **Event Video Human Editor** — local semantic video-analysis research prototype.
-- **[Clinic Application Framework](https://github.com/mirozdanie6v/clinic_template)** — reusable configuration, data adapters and runtime data generation.
 
 [Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
 
