@@ -30,9 +30,9 @@ Install our toolkit and work on projects in Dot much like you do in Codex and ad
 
 <a id="infrastructure-monitoring--automated-task-dispatch"></a>
 
-### 2. AI Control Center for Windows Servers & UserGate
+### 2. Server Monitoring & IT Request Automation — Windows Server & UserGate
 
-**Live client diagnostics verified.** An operator can inspect Windows servers and network-security equipment from one AI chat. The system routes authorized diagnostic requests to enrolled machines, tracks their execution and retrieves results centrally. The underlying MCP connector and device-scoped queue separate operator access from device execution. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
+**Live client diagnostics verified.** A system for monitoring IT infrastructure and handling technical requests from one AI chat. It dispatches authorized tasks to the appropriate Windows server or UserGate system, executes diagnostic operations, tracks progress and collects findings centrally to support faster request resolution. The underlying MCP connector and device-scoped queue separate operator access from device execution. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
 
 [Anonymized engineering case and evidence boundaries](docs/cases/remote-mcp-agent.md)
 
@@ -46,8 +46,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 
 **Full-stack interactive demo.**
 
-- AI-consultant module: captures trip requirements, dates, travelers, pickup and budget; returns an indicative quote and saves a manager brief. The demo uses a deterministic dialogue layer, with an API-ready integration path.
-- Tour booking, server-side pricing, shared D1 order database, separate customer, manager, administrator and owner workflows, publishing group departures and assignment of operational tasks.
+- **AI consultant — customer qualification and quoting:** captures trip requirements, dates, travelers, pickup and budget; returns an indicative quote and saves a manager brief so staff can follow up with qualified requests. The demo uses a deterministic dialogue layer, with an API-ready integration path.
+- **Booking and operations — centralize tour sales:** server-side pricing, shared D1 order database, separate customer, manager, administrator and owner workflows, publishing group departures and assignment of operational tasks.
 
 [Try demo](https://max-tour.viiversion.com/) · [Watch actual walkthrough](docs/assets/demos/max-tour.gif) · [Architecture & code](docs/cases/max-tour.md)
 
@@ -55,8 +55,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 
 **Commercial client application.**
 
-- Automated Telegram-channel catalogue import and scheduled updates: extraction, normalization, deduplication, price/media reconciliation and authenticated catalogue upserts.
-- Vehicle discovery and enquiry workflow, bot integration, Node.js backend with YDB and Yandex Object Storage.
+- **Automated catalogue synchronization — keep vehicle listings current:** scheduled Telegram imports, extraction, normalization, deduplication, price/media reconciliation and authenticated catalogue upserts reduce manual catalogue maintenance.
+- **Sales workflow — connect buyers with the sales team:** vehicle discovery, customer enquiries and bot integration, backed by Node.js, YDB and Yandex Object Storage.
 
 [Open product](https://awgcars.ru/) · [Watch actual walkthrough](docs/assets/demos/autoworld.gif) · [Architecture & code](docs/cases/autoworld.md)
 
@@ -64,8 +64,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 
 **Working demo.**
 
-- Multilingual vehicle catalogue, date selection, daily/weekly/monthly tariff calculator, booking requests and role-specific staff and owner views.
-- Typed booking lifecycle from request to issue and return; production availability and shared operational data require the client's integration.
+- **Rental pricing and booking — help customers select vehicles and rental dates:** multilingual fleet catalogue, daily/weekly/monthly tariff calculator and booking requests.
+- **Rental operations — organize handover and return:** typed booking lifecycle and role-specific staff and owner views. Production availability and shared operational data require the client's integration.
 
 [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Watch actual walkthrough](docs/assets/demos/uniq-smart-rent.gif) · [Architecture & code](docs/cases/uniq-smart-rent.md)
 
