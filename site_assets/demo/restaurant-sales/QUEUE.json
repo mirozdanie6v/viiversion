@@ -12,7 +12,7 @@
       "id": "RS-02",
       "title": "Visual concept based on actual brand",
       "status": "active",
-      "note": "v20 live verified (1cecef5, deploy 51843466405, 7 screens, 21 images, slider, menu language/category 31 positions). Minor text/alt correction pending CI. Artistic AFTER remains blocked ImageGen 429; graphic/seasonal design references not final; physical mobile and owner acceptance pending."
+      "note": "Owner rejected V20 and menu-v2; immediate rollback uses existing unchanged V19 and menu.html. New links point to prior versions. No further development until new explicit direction. Deployment/live verification pending."
     },
     {
       "id": "RS-03",
