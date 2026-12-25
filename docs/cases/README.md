@@ -11,7 +11,7 @@ Product cases, reusable engineering tools and documented proprietary research. E
 
 ## Engineering products
 
-- **[Dot Development System](../../README.md#viiversion-dot-development-system-v112)** — Project recovery and development workflow toolkit; free public demo.
+- **[Dot Development System](dot-development-system.md)** — Project recovery and development workflow toolkit; free public demo.
 
 - **[VIIVERSION Demo Studio](demo-studio.md)** — Public engineering toolkit.
 - **[Clinic Application Framework](clinic-framework.md)** — Reusable public framework.

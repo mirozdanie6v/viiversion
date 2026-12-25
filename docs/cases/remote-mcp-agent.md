@@ -6,6 +6,15 @@ An AI-chat control center for monitoring enrolled Windows servers and UserGate n
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 
+## What the operator can do
+
+- Check the health of an enrolled Windows server or workstation.
+- Request system, PowerShell and network information from that device.
+- Read the status, licensing information, interfaces and bounded policy data of an authorized UserGate integration.
+- Track a queued request until an actual device result is returned, rather than treating a gateway response as completed work.
+
+**Example workflow (illustrative, not a customer transcript):** request the target device's health and network inventory, wait for completed results, then inspect UserGate status. Review the evidence before deciding whether a separate administrative action is necessary.
+
 ## Engineering problem
 
 An infrastructure operator needs to inspect enrolled Windows environments and network-security systems without exposing the internal network or routinely switching tools. The solution separates remote requests, device execution and returned evidence. It is not an unrestricted remote shell.
@@ -36,6 +45,27 @@ The gateway validates structured operations and enforces device scope; a bounded
 | Development administrative contract tests | Scoped operations and authorization verified through controlled fixtures and regressions. | No claim that live administrative changes or all security tasks are complete. |
 
 The team reviewed exact internal run records and operation results. Customer identity, private repository, credentials, network details and raw logs are intentionally withheld. The evidence table is a summarized internal engineering record, not a customer quotation or a public test suite.
+
+## What was actually demonstrated
+
+The dated acceptance record shows a live enrolled Windows Server returning completed results for ten diagnostic operations. A later repeat confirmed three representative operations end-to-end:
+
+| Operator action | Observed result |
+| --- | --- |
+| Check agent health | Completed device response |
+| Inspect network inventory | Completed, structured inventory response |
+| Read UserGate status | Completed read-only status response |
+
+These are anonymized result summaries, not a fabricated recording or a public live endpoint. The customer's internal network, raw logs, source and credentials are intentionally not shared.
+
+## What a new deployment would involve
+
+1. Agree the systems, authorized devices, diagnostic needs and required operational permissions.
+2. Configure an isolated enrollment and access scope for the new environment.
+3. Demonstrate representative read-only requests and actual completed results in that environment.
+4. Accept administrative changes separately, with scoped authorization and a reviewed test plan.
+
+[Discuss your infrastructure workflow](mailto:info@viiversion.com?subject=Infrastructure%20automation)
 
 ## Current boundaries
 

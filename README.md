@@ -22,7 +22,7 @@ Install our toolkit and work on projects in Dot much like you do in Codex and ad
 
 **20 full licenses free for developers.** We are offering the first 20 eligible developers the full Dot Development System v1.1.2 with installation instructions, at no cost. [Request a free license](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1) · **[Buy the full toolkit — $10 one-time](https://viiversion.com/en/dot-development-system/)**
 
-[Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Русская версия](https://viiversion.com/dot-development-system/)
+[Product case, architecture and verified tests](docs/cases/dot-development-system.md) · [Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Русская версия](https://viiversion.com/dot-development-system/)
 
 <a id="selected-infrastructure-engineering"></a>
 
