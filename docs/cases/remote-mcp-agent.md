@@ -1,8 +1,8 @@
-# Infrastructure monitoring & automated task dispatch
+# AI Control Center for Windows Servers & UserGate
 
 **Anonymized client engineering case** · Windows servers · network security · task queue
 
-A central system for monitoring enrolled servers and network-security equipment, dispatching authorized diagnostic tasks to the correct machine and collecting the results. The system provides remote execution visibility without exposing the internal network. The underlying connector uses MCP.
+An AI-chat control center for monitoring enrolled Windows servers and UserGate network-security systems, dispatching authorized diagnostic tasks to the correct machine and collecting the results. The system provides remote execution visibility without exposing the internal network. The underlying connector uses MCP.
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 

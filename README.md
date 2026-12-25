@@ -6,27 +6,88 @@ We build specialized software that connects devices, data and business systems, 
 
 [Company website](https://viiversion.com/) · [Русская версия](https://ru.viiversion.com/) · [Discuss a project](mailto:info@viiversion.com)
 
-<a id="selected-infrastructure-engineering"></a>
+<a id="working-products--engineering-tools"></a>
 
-## Infrastructure engineering
+## Featured products
 
-<a id="remote-mcp-agent--windows-and-network-security-diagnostics"></a>
+<a id="viiversion-dot-development-system-v112"></a>
 
-### Infrastructure monitoring & automated task dispatch
-
-**Live client diagnostics verified.** Our software routes authorized diagnostic tasks to enrolled Windows servers, executes them locally and retrieves results centrally. The underlying MCP connector and device-scoped queue separate operator access from device execution. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
-
-[Anonymized engineering case and evidence boundaries](docs/cases/remote-mcp-agent.md)
-
-## Working products & engineering tools
-
-### VIIVERSION Dot Development System v1.1.2
+### 1. Dot Development System — Upgrade Dot into a Development & Automation Workspace
 
 **Development workflow toolkit** · GitHub + Dot · $10 one-time purchase
 
-When an AI coding session is interrupted, keep the last verified project state and the next task in GitHub. The toolkit includes setup instructions, project rules, a task queue, saved state and verification tools. It uses your own authorized Dot and GitHub access; AI usage limits still apply.
+Install our toolkit and work on projects in Dot much like you do in Codex and advanced ChatGPT modes: write code, build websites, edit GitHub repositories, run tests and continue from verified changes. Dot retains its existing browser, image creation and other available tools, so you can also automate everyday tasks in the same chat. When Codex usage is interrupted, Dot can resume the project from the last verified checkpoint without starting over. The v1.1.2 kit includes setup instructions, project rules, task queue, saved state and verification tools; uses your own authorized accounts and their available usage.
 
-[**Get the toolkit — $10**](https://viiversion.com/en/dot-development-system/) · [Русская версия](https://viiversion.com/dot-development-system/) · [Try the free MIT recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)
+[**Get the toolkit — $10 once**](https://viiversion.com/en/dot-development-system/) · [Русская версия](https://viiversion.com/dot-development-system/) · [Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif)
+
+<a id="selected-infrastructure-engineering"></a>
+
+
+
+<a id="remote-mcp-agent--windows-and-network-security-diagnostics"></a>
+
+<a id="infrastructure-monitoring--automated-task-dispatch"></a>
+
+### 2. AI Control Center for Windows Servers & UserGate
+
+**Live client diagnostics verified.** An operator can inspect Windows servers and network-security equipment from one AI chat. The system routes authorized diagnostic requests to enrolled machines, tracks their execution and retrieves results centrally. The underlying MCP connector and device-scoped queue separate operator access from device execution. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
+
+[Anonymized engineering case and evidence boundaries](docs/cases/remote-mcp-agent.md)
+
+<a id="selected-work"></a>
+
+## Industry Solutions & Developed Modules
+
+These products and prototypes demonstrate implemented business workflows and reusable software modules, not just interface design.
+
+### MAX TOUR — tour operator system
+
+**Full-stack interactive demo.**
+
+- AI-consultant module: captures trip requirements, dates, travelers, pickup and budget; returns an indicative quote and saves a manager brief. The demo uses a deterministic dialogue layer, with an API-ready integration path.
+- Tour booking, server-side pricing, shared D1 order database, separate customer, manager, administrator and owner workflows, publishing group departures and assignment of operational tasks.
+
+[Try demo](https://max-tour.viiversion.com/) · [Watch actual walkthrough](docs/assets/demos/max-tour.gif) · [Architecture & code](docs/cases/max-tour.md)
+
+### AutoWorld Georgia — automotive sales platform
+
+**Commercial client application.**
+
+- Automated Telegram-channel catalogue import and scheduled updates: extraction, normalization, deduplication, price/media reconciliation and authenticated catalogue upserts.
+- Vehicle discovery and enquiry workflow, bot integration, Node.js backend with YDB and Yandex Object Storage.
+
+[Open product](https://awgcars.ru/) · [Watch actual walkthrough](docs/assets/demos/autoworld.gif) · [Architecture & code](docs/cases/autoworld.md)
+
+### UNIQ Smart Rent — vehicle rental operations
+
+**Working demo.**
+
+- Multilingual vehicle catalogue, date selection, daily/weekly/monthly tariff calculator, booking requests and role-specific staff and owner views.
+- Typed booking lifecycle from request to issue and return; production availability and shared operational data require the client's integration.
+
+[Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Watch actual walkthrough](docs/assets/demos/uniq-smart-rent.gif) · [Architecture & code](docs/cases/uniq-smart-rent.md)
+
+### Other customer-service solutions
+
+Working interface prototypes and industry-specific modules for restaurant reservations, clinic booking, veterinary customer management, surf-school booking, beauty services and travel. The complete case library identifies each prototype's status and scope, with demonstrations and source links where available.
+
+[Explore all client solution cases](docs/cases/README.md)
+
+## Integrations
+
+### UserGate — firewall and network-management integration
+
+Reads network-security system status, interfaces and rules through an enrolled Windows agent, returning structured diagnostic results. Read-only operations were verified on a live customer environment. Administrative changes remain in controlled testing.
+
+[System architecture and tested scope](docs/cases/remote-mcp-agent.md)
+
+### Bókun Connector — tour and booking systems
+
+**Implemented connector; controlled live API pilot verified.** Connects tour catalogues, product details, availability and checkout contracts to Bókun. A deliberately labelled, unpaid test booking was confirmed by the provider API and read back separately on 4 October 2026; typecheck, 17 tests, and deployment checks passed. Public checkout and ongoing client production usage are separate and not certified.
+
+[Public integration service](integration-service/README.md) · [Travel application case](docs/cases/lovetravel.md)
+
+## Other engineering products & tools
 
 <a id="universal-proposal-orchestrator--proposal-studio"></a>
 
@@ -51,20 +112,6 @@ AI-assisted scenario generation, automated browser capture, semantic timelines a
 **Reusable public engineering framework.** Client configuration, data adapters and shared runtime generation.
 
 [Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
-
-## Integrations
-
-### UserGate — firewall and network-management integration
-
-Reads network-security system status, interfaces and rules through an enrolled Windows agent, returning structured diagnostic results. Read-only operations were verified on a live customer environment. Administrative changes remain in controlled testing.
-
-[System architecture and tested scope](docs/cases/remote-mcp-agent.md)
-
-### Bókun Connector — tour and booking systems
-
-**Implemented connector; controlled live API pilot verified.** Connects tour catalogues, product details, availability and checkout contracts to Bókun. A deliberately labelled, unpaid test booking was confirmed by the provider API and read back separately on 4 October 2026; typecheck, 17 tests, and deployment checks passed. Public checkout and ongoing client production usage are separate and not certified.
-
-[Public integration service](integration-service/README.md) · [Travel application case](docs/cases/lovetravel.md)
 
 ## Internal engineering tools
 
@@ -110,71 +157,6 @@ A persistent multi-agent engineering system for producing client-specific Mini A
 
 [Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
 
-## Selected work
-
-Application development examples and industry demos. These supplement our systems engineering and integration work, rather than defining it.
-
-### AutoWorld Georgia — automotive sales platform
-
-**Commercial client project** · Telegram Mini App · Backend & cloud integration
-
-Vehicle catalog, customer enquiries and sales workflows integrated with Telegram. The backend uses Node.js, Yandex Serverless Containers, YDB Serverless and object storage.
-
-[![AutoWorld public vehicle catalog](docs/assets/demos/autoworld.webp)](docs/assets/demos/autoworld.gif)
-
-*Actual public catalog walkthrough. Open the image to load the short animation.*
-
-[Open product](https://awgcars.ru/) · [Telegram bot](https://t.me/AutoWorld_Georgia_bot) · [Technical repository](https://github.com/mirozdanie6v/autoworld)
-
-### MAX TOUR — travel sales and operations
-
-**Full-stack interactive demo** · Cloudflare Workers & D1
-
-Tour catalog, booking, server-side pricing, isolated demo sessions and connected customer, manager, administrator and owner workflows. Real database persistence in the demo; live payment and production staff authorization are not connected.
-
-<p><a href="https://max-tour.viiversion.com/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/max-tour.webp" width="660" alt="MAX TOUR product screenshot"></a></p>
-
-[Open interactive demo](https://max-tour.viiversion.com/) · [Technical repository](https://github.com/mirozdanie6v/MAX-TOUR)
-
-### UNIQ Smart Rent — rental operations
-
-**Working demo** · TypeScript · Cloudflare · Multilingual UX
-
-Vehicle catalog, pricing estimates, booking lifecycle and role-specific views for customers, staff and owners. Live availability and operational integrations require business data and configuration.
-
-<p><a href="https://uniq-smart-rent.mirozdanie6v.workers.dev/"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/viiversion/site_assets/cases/uniq-smart-rent.webp" width="660" alt="UNIQ Smart Rent product screenshot"></a></p>
-
-[Open interactive demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Technical repository](https://github.com/mirozdanie6v/uniq-smart-rent)
-
-### The Cloud — restaurant reservations
-
-**Interactive prototype** · Hospitality · Guest reservation flow
-
-Branded restaurant booking experience, designed around a direct table-request journey and staff confirmation.
-
-[Open prototype](https://thecloud.viiversion.com/) · [Case overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#the-cloud--restaurant-reservation-experience)
-
-### LUME — Sky Dining & Bar
-
-**Interactive prototype** · Hospitality · Multilingual guest application
-
-Mobile-first menu discovery, dining-space selection, reservation steps, guest interface and concierge experience in English, Russian and Vietnamese.
-
-[Open prototype](https://lume.viiversion.com/) · [Case overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#lume--sky-dining--bar)
-
-<p><a href="docs/cases/lume.md"><img src="docs/assets/demos/lume.webp" width="245" alt="LUME — actual guest interface"></a> <a href="docs/cases/the-cloud.md"><img src="docs/assets/demos/the-cloud.webp" width="245" alt="The Cloud — actual guest interface"></a></p>
-
-[LUME walkthrough and engineering case](docs/cases/lume.md) · [The Cloud walkthrough and engineering case](docs/cases/the-cloud.md)
-
-### More client solutions
-
-- **Love Travel** — travel catalog, consultation and Bókun integration demo. [Application](https://lovetravel.viiversion.com/) · [Source](https://github.com/mirozdanie6v/LoveTravel-).
-- **AVE Dental** — multilingual clinic booking prototype. [Application](https://ave-dental-miniapp.vercel.app/).
-- **PET NIKA** — veterinary client and admin prototype. [Application](https://pet-nika.viiversion.com/) · [Source](https://github.com/mirozdanie6v/pet-nika).
-- **TRUE SURF** — booking and client profile prototype. [Application](https://truesurf-app.viiversion.com/) · [Source](https://github.com/mirozdanie6v/true-surf).
-- **G-Beauty** — beauty booking and operational prototype. [Application](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/).
-- **Russian Information Center** — travel sales system concept. [Application](https://rusinfocenter.viiversion.com/).
-
 <!-- case-library-navigation:start -->
 ## Case library
 
@@ -184,7 +166,7 @@ Mobile-first menu discovery, dining-space selection, reservation steps, guest in
 - **Travel & activities:** [MAX TOUR Mini App](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) · [Love Travel](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lovetravel.md) · [Russian Information Center](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/rusinfocenter.md) · [TRUE SURF](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [MAX TOUR website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour-website.md).
 - **Hospitality:** [LUME](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lume.md) · [The Cloud](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/the-cloud.md).
 - **Health & beauty:** [AVE Dental](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ave-dental.md) · [PET NIKA](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/pet-nika.md) · [G-Beauty](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/g-beauty.md).
-- **Infrastructure & integrations:** [Infrastructure monitoring & task dispatch](docs/cases/remote-mcp-agent.md) · [Bókun Connector](#integrations).
+- **Infrastructure & integrations:** [AI Control Center for Windows Servers & UserGate](docs/cases/remote-mcp-agent.md) · [Bókun Connector](#integrations).
 - **Engineering products:** [Proposal Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/proposal-studio.md) · [Demo Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md) · [Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md) · [AI Engineer](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ai-engineer.md) · [Event Video Human Editor](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/event-video-human-editor.md) · [Clinic Framework](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/clinic-framework.md) · [VIIVERSION website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/viiversion-website.md).
 
 <!-- case-library-navigation:end -->

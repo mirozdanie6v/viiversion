@@ -6,7 +6,7 @@ Product cases, reusable engineering tools and documented proprietary research. E
 
 ## Infrastructure & integrations
 
-- **[Infrastructure monitoring & automated task dispatch](remote-mcp-agent.md)** — Anonymized client case: live Windows and UserGate read-only diagnostics verified; administrative functions in controlled testing.
+- **[AI Control Center for Windows Servers & UserGate](remote-mcp-agent.md)** — Anonymized client case: live Windows and UserGate read-only diagnostics verified; administrative functions in controlled testing.
 - **[Bókun Connector](../../README.md#integrations)** — Implemented integration backend; confirmed unpaid provider test booking and separate API readback, not a public production checkout certification.
 
 ## Engineering products
@@ -31,7 +31,7 @@ Product cases, reusable engineering tools and documented proprietary research. E
 
 - **[Internal engineering tools](../../README.md#internal-engineering-tools)** — VIIVERSION Editor, Marketing & Sales Director, Web Engineering Lead; Demo Studio and semantic video analysis; application-generation and persistent organizational AI R&D (VIIVERSION Brain / Mark).
 
-## Commerce & rental
+## Industry solutions — commerce & rental
 
 - **[AutoWorld Georgia](autoworld.md)** — Commercial client project.
 - **[UNIQ Smart Rent](uniq-smart-rent.md)** — Working rental demo.
