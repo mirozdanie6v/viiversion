@@ -131,6 +131,8 @@ Versioned project state, task queues, recovery checkpoints and verification work
 
 ## Commercial Products — Available for Licensing
 
+Acquire a reusable product rather than paying to develop every component from scratch. We can adapt a licensed product to your business workflows, brand and authorized integrations, or design the additional modules you need.
+
 | Product | Purpose | Listing |
 | --- | --- | --- |
 | **Dot Development System** | Development workflow, recovery and AI-assisted task automation | [$10 — product](https://viiversion.com/en/dot-development-system/) |
@@ -176,23 +178,30 @@ These are the specialized AI assistants and engineering tools we build for our o
 | **[Mini App Factory](docs/cases/mini-app-factory.md)** | Turns structured product requirements into application development tasks, coordinates specialists and generates versioned previews with QA evidence. Under development; controlled release remains outstanding. |
 | **VIIVERSION Brain / Mark** | Designed to organize company knowledge, decisions, objectives and open tasks so an AI management assistant can resume from persistent state. Internal system under development; operational deployment is not certified. |
 
-**We built these for our own work. We can develop a similar tool for your workflows, data and tasks.** [Tell us what you want to automate](mailto:info@viiversion.com).
+**Your team can have its own purpose-built AI assistants.** We develop similar tools around your operating rules, documents, data sources and software, with explicit expected outputs and verification. [Tell us what you want to automate](mailto:info@viiversion.com).
 
 ## Custom Engineering & Integrations
 
-We develop specialized software for business and technical operations, not just standalone interfaces. Areas include infrastructure monitoring and technical request automation, company-specific operational and data systems, AI assistants that work with documents or customer inquiries, and integration of CRM, ERP, booking platforms, databases and external APIs.
+Have a recurring business or technical problem that off-the-shelf software does not solve? We can license or adapt an existing product, engineer a focused integration, or build a custom system around the way your team works.
 
-Our modules and internal tools can be adapted to client requirements, with agreed scope, security constraints, testing and deployment verification.
+- **Infrastructure operations:** automate diagnostic requests, task dispatch and evidence collection.
+- **Business systems:** organize orders, bookings, catalogues, staff workflows and data across existing software.
+- **AI assistants:** use approved documents and business rules for research, customer consultation and repeatable work.
+- **Integrations:** connect CRM, ERP, booking platforms, databases and authorized external APIs.
+
+**Bring us the workflow, not a finished specification.** We can define the scope together, agree a testable first delivery and validate it against real operating requirements.
 
 [Discuss a project](mailto:info@viiversion.com)
 
-## In development / R&D
+<a id="in-development--rd"></a>
+
+## Research & Development — What We're Building
 
 ### Mini App Factory — contract-driven AI engineering platform
 
 **Proprietary platform under development** · Durable Objects · Workflows · Workers AI · MCP
 
-A persistent multi-agent engineering system for producing client-specific Mini Apps and web experiences. It combines executable contracts, isolated specialists, reusable capabilities, versioned client code, immutable previews and browser QA evidence. Foundation through preview QA gates G0–G9 are documented as complete; controlled release and end-to-end validation remain outstanding.
+A multi-agent engineering platform designed to turn structured product requirements into inspectable software releases, reducing the work of coordinating specialists, maintaining consistent implementation and verifying the result. It combines executable contracts, isolated specialists, reusable capabilities, versioned client code, immutable previews and browser QA evidence. Foundation through preview QA gates G0–G9 are documented as complete; controlled release and end-to-end validation remain outstanding.
 
 [![Mini App Factory engineering case](docs/assets/mini-app-factory-cover.svg)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
 
@@ -200,17 +209,18 @@ A persistent multi-agent engineering system for producing client-specific Mini A
 
 ### Digital Human and virtual consultants
 
-- **Digital Human / digital avatars** — multimedia research and implementation prototype for synthetic presenters, speech-driven video and avatar generation. Internal Python and Node verification passed; visual quality and commercial acceptance remain outstanding. Private media and implementation remain private.
-- **Virtual consultants** — guest-facing concierge and consultation prototype modules for hospitality and travel. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) show the interfaces; live AI response quality and provider integration are not certified.
+- **Digital Human / digital avatars** — multimedia research and implementation prototype for speech-driven digital presenters and avatar generation, intended for customer information, training and product presentations. Internal Python and Node verification passed; visual quality and commercial acceptance remain outstanding. Private media and implementation remain private.
+- **Virtual consultants** — guest-facing concierge and consultation prototype modules for hospitality and travel, designed to guide customers through services and hand structured requests to staff. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) show the interfaces; live AI response quality and provider integration are not certified.
 
 ### VPN platform
 
-**VPN platform engineering** — collaborative R&D for a commercial VPN platform; architecture/design baseline documented, isolated proof-of-concept is the next gate. Production readiness and commercial availability are not established.
+**VPN platform engineering** — collaborative R&D for a commercial VPN platform designed around repeatable connectivity and operational management. Architecture/design baseline documented; an isolated proof of concept is the next gate. Production readiness and commercial availability are not established.
 
 ### Other engineering R&D
 
-- **VIIVERSION AI Engineer** — verified WordPress change automation with typed plans, approvals, verification and undo. Under development.
-- **Event Video Human Editor** — local semantic video-analysis research prototype.
+- **VIIVERSION Brain / Mark** — persistent company knowledge and task state, designed to preserve business decisions, priorities and open work for AI assistants across sessions. Internal development; operational deployment not certified.
+- **VIIVERSION AI Engineer** — controlled WordPress change automation with typed plans, approvals, verification and undo, designed to make changes inspectable and reversible. Under development.
+- **Event Video Human Editor** — local semantic video-analysis research prototype designed to identify relevant footage and structure editing evidence, reducing manual search through source clips.
 
 [Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
 
