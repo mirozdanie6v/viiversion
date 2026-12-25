@@ -1,3 +1,5 @@
+[![VIIVERSION — Systems Engineering](docs/assets/github-banner-compact.svg)](https://viiversion.com/)
+
 # VIIVERSION — Systems Engineering
 
 **Infrastructure automation · AI engineering · Enterprise integrations**
@@ -22,7 +24,9 @@ Install our toolkit and work on projects in Dot much like you do in Codex and ad
 
 **20 full licenses free for developers.** We are offering the first 20 eligible developers the full Dot Development System v1.1.2 with installation instructions, at no cost. [Request a free license](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1) · **[Buy the full toolkit — $10 one-time](https://viiversion.com/en/dot-development-system/)**
 
-[Product case, architecture and verified tests](docs/cases/dot-development-system.md) · [Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Русская версия](https://viiversion.com/dot-development-system/)
+<a href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif" alt="Actual DDS recovery demonstration — 15 seconds" width="480"></a>
+
+**Verified internal package acceptance:** 14/14 offline regression checks; 17 package files. [Product case, architecture and verified tests](docs/cases/dot-development-system.md) · [Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Русская версия](https://viiversion.com/dot-development-system/)
 
 <a id="selected-infrastructure-engineering"></a>
 
@@ -35,6 +39,8 @@ Install our toolkit and work on projects in Dot much like you do in Codex and ad
 ### 2. Server Monitoring & IT Request Automation — Windows Server & UserGate
 
 **Live client diagnostics verified.** A system for monitoring IT infrastructure and handling technical requests from one AI chat. It dispatches authorized tasks to the appropriate Windows server or UserGate system, executes diagnostic operations, tracks progress and collects findings centrally to support faster request resolution. The underlying MCP connector and device-scoped queue separate operator access from device execution. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
+
+[![Anonymized actual diagnostic architecture, 10/10 read-only operations verified](docs/assets/remote-mcp-evidence.svg)](docs/cases/remote-mcp-agent.md)
 
 [Anonymized engineering case and evidence boundaries](docs/cases/remote-mcp-agent.md)
 
@@ -51,6 +57,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 - **AI consultant — customer qualification and quoting:** captures trip requirements, dates, travelers, pickup and budget; returns an indicative quote and saves a manager brief so staff can follow up with qualified requests. The demo uses a deterministic dialogue layer, with an API-ready integration path.
 - **Booking and operations — centralize tour sales:** server-side pricing, shared D1 order database, separate customer, manager, administrator and owner workflows, publishing group departures and assignment of operational tasks.
 
+<a href="docs/assets/demos/max-tour.gif"><img src="docs/assets/demos/max-tour.webp" width="520" alt="MAX TOUR — actual recorded interface"></a>
+
 [Try demo](https://max-tour.viiversion.com/) · [Watch actual walkthrough](docs/assets/demos/max-tour.gif) · [Architecture & code](docs/cases/max-tour.md)
 
 ### AutoWorld Georgia — automotive sales platform
@@ -60,6 +68,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 - **Automated catalogue synchronization — keep vehicle listings current:** scheduled Telegram imports, extraction, normalization, deduplication, price/media reconciliation and authenticated catalogue upserts reduce manual catalogue maintenance.
 - **Sales workflow — connect buyers with the sales team:** vehicle discovery, customer enquiries and bot integration, backed by Node.js, YDB and Yandex Object Storage.
 
+<a href="docs/assets/demos/autoworld.gif"><img src="docs/assets/demos/autoworld.webp" width="520" alt="AutoWorld Georgia — actual recorded interface"></a>
+
 [Open product](https://awgcars.ru/) · [Watch actual walkthrough](docs/assets/demos/autoworld.gif) · [Architecture & code](docs/cases/autoworld.md)
 
 ### UNIQ Smart Rent — vehicle rental operations
@@ -68,6 +78,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 
 - **Rental pricing and booking — help customers select vehicles and rental dates:** multilingual fleet catalogue, daily/weekly/monthly tariff calculator and booking requests.
 - **Rental operations — organize handover and return:** typed booking lifecycle and role-specific staff and owner views. Production availability and shared operational data require the client's integration.
+
+<a href="docs/assets/demos/uniq-smart-rent.gif"><img src="docs/assets/demos/uniq-smart-rent.webp" width="520" alt="UNIQ Smart Rent — actual recorded interface"></a>
 
 [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Watch actual walkthrough](docs/assets/demos/uniq-smart-rent.gif) · [Architecture & code](docs/cases/uniq-smart-rent.md)
 
