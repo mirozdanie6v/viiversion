@@ -49,6 +49,17 @@
       "status": "PENDING",
       "priority": "P2",
       "task": "Review hreflang-less bilingual legal/support and RU-only AutoWorld case; do not point to non-existent translations"
+    },
+    {
+      "id": "SEO-09",
+      "status": "SUBMITTED",
+      "priority": "P0",
+      "task": "Observe Google indexing result for /en/proposal-studio/; request accepted into priority queue on 2026-12-26; do not resubmit"
+    },
+    {
+      "id": "SEO-10",
+      "status": "SCHEDULED",
+      "task": "Daily read-only SEO/GEO monitor; first scheduled 2026-12-27 morning ICT"
     }
   ]
 }
