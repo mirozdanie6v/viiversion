@@ -154,12 +154,30 @@ A persistent multi-agent engineering system for producing client-specific Mini A
 - **Digital Human / digital avatars** — multimedia research and implementation prototype for synthetic presenters, speech-driven video and avatar generation. Internal Python and Node verification passed; visual quality and commercial acceptance remain outstanding. Private media and implementation remain private.
 - **Virtual consultants** — guest-facing concierge and consultation prototype modules for hospitality and travel. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) show the interfaces; live AI response quality and provider integration are not certified.
 
+### VPN platform
+
+**VPN platform engineering** — collaborative R&D for a commercial VPN platform; architecture/design baseline documented, isolated proof-of-concept is the next gate. Production readiness and commercial availability are not established.
+
 ### Other engineering R&D
 
 - **VIIVERSION AI Engineer** — verified WordPress change automation with typed plans, approvals, verification and undo. Under development.
 - **Event Video Human Editor** — local semantic video-analysis research prototype.
 
 [Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
+
+## Internal engineering tools
+
+We build and maintain specialized assistants and reusable engineering components for our own delivery process. These are examples of the types of systems we can implement for clients; internal tool availability does not imply public product or commercial release readiness.
+
+| Tool | Purpose and maturity |
+| --- | --- |
+| **VIIVERSION Editor** | Internal language and UX/content review skills for Russian, English and Vietnamese B2B communication. |
+| **VIIVERSION Marketing & Sales Director** | Internal specialist for market research, positioning, sales and commercial quality reviews; evidence-based recommendations. |
+| **VIIVERSION Web Engineering Lead** | Internal coordinated web delivery skills spanning UX, design systems, frontend engineering, verification and release review. |
+| **[Demo Studio](docs/cases/demo-studio.md)** | Public toolkit used to capture and assemble product walkthroughs via repeatable browser scenarios and video rendering. |
+| **[Event Video Human Editor](docs/cases/event-video-human-editor.md)** | Internal semantic video analysis and editorial research prototype; full automated editing is not claimed. |
+| **[Mini App Factory](docs/cases/mini-app-factory.md)** | Internal application-generation platform under development; controlled release remains outstanding. |
+| **VIIVERSION Brain / Mark** | Internal organizational AI and persistent decision-state runtime under development. Project model and recovery/checkpoint contracts are documented; operational deployment is not certified. |
 
 ## Engineering capabilities
 

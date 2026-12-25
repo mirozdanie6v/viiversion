@@ -101,6 +101,10 @@ Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → M
 
 **Prototype modules.** Hospitality concierge and travel consultation interfaces are documented in [LUME](cases/lume.md) and [Love Travel](cases/lovetravel.md). Live AI-provider integration and response quality are not certified.
 
+### VPN platform engineering
+
+**Collaborative R&D; design baseline documented.** Isolated proof-of-concept and production readiness are not established; commercial availability is not claimed.
+
 ### VIIVERSION AI Engineer
 
 **Proprietary engineering product under development.** Verified WordPress change workflow built around typed plans, deterministic approvals, snapshots, execution, result verification and undo. Production readiness and reliability benchmarks are not claimed.
@@ -108,6 +112,20 @@ Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → M
 ### Event Video Human Editor
 
 **Research and engineering prototype.** Local semantic video analysis using vision-language models and OpenCV, creating structured evidence for editorial decisions. Full automated editing is not claimed.
+
+## Internal engineering tools
+
+We build and maintain specialized assistants and reusable engineering components for our own delivery process. These are examples of the types of systems we can implement for clients; internal tool availability does not imply public product or commercial release readiness.
+
+| Tool | Purpose and maturity |
+| --- | --- |
+| **VIIVERSION Editor** | Internal language and UX/content review skills for Russian, English and Vietnamese B2B communication. |
+| **VIIVERSION Marketing & Sales Director** | Internal specialist for market research, positioning, sales and commercial quality reviews; evidence-based recommendations. |
+| **VIIVERSION Web Engineering Lead** | Internal coordinated web delivery skills spanning UX, design systems, frontend engineering, verification and release review. |
+| **[Demo Studio](cases/demo-studio.md)** | Public toolkit used to capture and assemble product walkthroughs via repeatable browser scenarios and video rendering. |
+| **[Event Video Human Editor](cases/event-video-human-editor.md)** | Internal semantic video analysis and editorial research prototype; full automated editing is not claimed. |
+| **[Mini App Factory](cases/mini-app-factory.md)** | Internal application-generation platform under development; controlled release remains outstanding. |
+| **VIIVERSION Brain / Mark** | Internal organizational AI and persistent decision-state runtime under development. Project model and recovery/checkpoint contracts are documented; operational deployment is not certified. |
 
 ---
 

@@ -41,11 +41,17 @@ Product cases, reusable engineering tools and documented proprietary research. E
 - **[Universal Proposal Orchestrator / Proposal Studio](proposal-studio.md)** — Implemented agent-plugin package; public product information.
 ## In development / R&D
 
+- **VPN platform engineering** — collaborative R&D for a commercial VPN platform; architecture/design baseline documented, isolated proof-of-concept is the next gate. Production readiness and commercial availability are not established.
+
 - **Digital Human / digital avatars** — multimedia research and avatar-generation prototype; commercial acceptance not complete.
 - **Virtual consultants** — prototype interfaces demonstrated in [LUME](lume.md) and [Love Travel](lovetravel.md); live AI behavior not certified.
 - **[VIIVERSION AI Engineer](ai-engineer.md)** — Proprietary product under development.
 - **[Event Video Human Editor](event-video-human-editor.md)** — Research and engineering prototype.
 - **[Mini App Factory](mini-app-factory.md)** — Proprietary platform under development.
+
+## Internal engineering tools
+
+- **[Internal engineering tools](../../README.md#internal-engineering-tools)** — VIIVERSION Editor, Marketing & Sales Director, Web Engineering Lead; Demo Studio and semantic video analysis; application-generation and persistent organizational AI R&D (VIIVERSION Brain / Mark).
 
 ## Small commercial services
 
