@@ -8,7 +8,9 @@ We build specialized software that connects devices, data and business systems, 
 
 <a id="working-products--engineering-tools"></a>
 
-## Featured products
+<a id="featured-products"></a>
+
+## Flagship Engineering Products
 
 <a id="viiversion-dot-development-system-v112"></a>
 
@@ -69,6 +71,24 @@ These products and prototypes demonstrate implemented business workflows and reu
 
 [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Watch actual walkthrough](docs/assets/demos/uniq-smart-rent.gif) · [Architecture & code](docs/cases/uniq-smart-rent.md)
 
+### Arima Hotel — hotel reservations and operations
+
+**Working hotel demo.**
+
+- **Availability and booking — help guests find room options:** room catalogue, selected dates and availability checks within a demo reservation workflow.
+- **Manager dashboard — organize room and booking information:** dedicated management interface; the current demonstration is not a live hotel reservation system.
+
+[Try hotel demo](https://viiversion-arima-v2.viiversion.workers.dev/)
+
+### Clinic Application Framework — healthcare application foundation
+
+**Reusable public engineering framework.**
+
+- **Client configuration and integration adapters:** reuse application structure while generating clinic-specific service data from approved configuration and data sources.
+- **Appointment journeys:** connect customer-facing service discovery and booking entry points to project-specific providers. Clinical scheduling and patient-data handling require their own verified integration.
+
+[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template) · [Framework case](docs/cases/clinic-framework.md) · [AVE Dental: separate public prototype](https://ave-dental-miniapp.vercel.app/)
+
 ### Other customer-service solutions
 
 Working interface prototypes and industry-specific modules for restaurant reservations, clinic booking, veterinary customer management, surf-school booking, beauty services and travel. The complete case library identifies each prototype's status and scope, with demonstrations and source links where available.
@@ -77,45 +97,72 @@ Working interface prototypes and industry-specific modules for restaurant reserv
 
 ## Integrations
 
+### Bókun Connector — tour and activity booking platform
+
+Bókun manages tour products, scheduling, availability and reservations. Our connector brings its catalogues, product details and booking contracts into external travel applications. **Controlled live API pilot verified:** an unpaid test reservation was confirmed by the provider API and read back separately on 4 October 2026; typecheck, 17 tests and deployment checks passed. Live public checkout and ongoing production usage remain separate.
+
+[Integration service](integration-service/README.md) · [Travel application case](docs/cases/lovetravel.md)
+
 ### UserGate — firewall and network-management integration
 
 Reads network-security system status, interfaces and rules through an enrolled Windows agent, returning structured diagnostic results. Read-only operations were verified on a live customer environment. Administrative changes remain in controlled testing.
 
 [System architecture and tested scope](docs/cases/remote-mcp-agent.md)
 
-### Bókun Connector — tour and booking systems
+### Telegram — automated catalogue synchronization
 
-**Implemented connector; controlled live API pilot verified.** Connects tour catalogues, product details, availability and checkout contracts to Bókun. A deliberately labelled, unpaid test booking was confirmed by the provider API and read back separately on 4 October 2026; typecheck, 17 tests, and deployment checks passed. Public checkout and ongoing client production usage are separate and not certified.
+Scheduled import and normalization of vehicle listings, prices and media into an application catalogue, including reconciliation and authenticated updates. Implemented for AutoWorld Georgia to reduce manual catalogue maintenance.
 
-[Public integration service](integration-service/README.md) · [Travel application case](docs/cases/lovetravel.md)
+[Engineering case](docs/cases/autoworld.md)
 
-## Other engineering products & tools
+### WhatsApp Business API — business communication integration
+
+Implemented server-side message and delivery-status ingestion, signature validation and authenticated reply interfaces. Supports connecting existing business accounts through Meta's onboarding flow; production access and provider approval require configuration.
+
+[Integration service](integration-service/README.md)
+
+### GitHub + Dot — AI development workflow integration
+
+Versioned project state, task queues, recovery checkpoints and verification workflows bridge GitHub repositories and Dot, helping operators continue from verified work.
+
+[Public example](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge)
+
+<a id="other-engineering-products--tools"></a>
+
+## Commercial Products — Available for Licensing
+
+| Product | Purpose | Listing |
+| --- | --- | --- |
+| **Dot Development System** | Development workflow, recovery and AI-assisted task automation | [$10 — product](https://viiversion.com/en/dot-development-system/) |
+| **Proposal Studio** | Seven coordinated AI skills for commercial proposal production | [$149 — SideProjectors](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Product details](https://viiversion.com/en/proposal-studio/) |
+| **MAX TOUR** | Customizable tour booking and operational software | [$149 — SideProjectors](https://www.sideprojectors.com/project/124250/travel-booking-tour-management-source-code) |
+| **UNIQ Smart Rent** | Customizable vehicle booking and fleet management software | [$149 — SideProjectors](https://www.sideprojectors.com/project/124297/vehicle-rental-fleet-management-source-code) |
+
+Licensing terms apply. MAX TOUR and UNIQ are working MVP source-code offers, subject to final package verification and client-specific production configuration before delivery.
 
 <a id="universal-proposal-orchestrator--proposal-studio"></a>
 
 ### Proposal Studio — commercial proposal automation
 
-**AI-assisted business research, solution design and document automation**
+**AI-assisted business research, solution design and document automation.**
 
-A structured proposal-generation workflow, from business research and diagnosis through solution architecture, commercial modeling, independent quality reviews, design and PDF delivery. Includes validated artifact contracts and bounded revision loops.
+A structured commercial-proposal workflow: research, business analysis, capture strategy, solution architecture, commercial modeling, independent quality reviews and proposal preparation. Includes validated workflows, data schemas and packaging tools. The commercial package v1.0.8 passed 46 automated tests after extraction.
 
-[Product information](https://viiversion.com/proposal-studio/) · [Engineering overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#universal-proposal-orchestrator--viiversion-proposal-studio)
+[Commercial listing](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Product details](https://viiversion.com/en/proposal-studio/) · [Engineering overview](docs/portfolio-cases.md#universal-proposal-orchestrator--viiversion-proposal-studio)
 
-### VIIVERSION Demo Studio
+## Public Engineering Tools
+
+### VIIVERSION Demo Studio — automated product video presentations
 
 **Public engineering toolkit** · Playwright · FFmpeg · REST / MCP
 
-AI-assisted scenario generation, automated browser capture, semantic timelines and edited product videos.
+Turns a structured product walkthrough into a real browser recording with camera emphasis, semantic timelines and rendered demonstration videos. Useful for product marketing, documentation, QA evidence and client handovers.
 
-[Source and quick start](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Real recorded walkthroughs](docs/assets/demos/README.md)
+[Source and quick start](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Actual recorded walkthroughs](docs/assets/demos/README.md)
 
-### Clinic Application Framework
+<a id="internal-engineering-tools"></a>
 
-**Reusable public engineering framework.** Client configuration, data adapters and shared runtime generation.
-
-[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
-
-## Internal engineering tools
+## Built for Our Own Workflows
 
 These are the specialized AI assistants and engineering tools we build for our own work. They show how we turn repetitive business tasks into reusable, purpose-built workflows. Some are operating tools; others are prototypes or systems in development.
 
@@ -130,6 +177,14 @@ These are the specialized AI assistants and engineering tools we build for our o
 | **VIIVERSION Brain / Mark** | Designed to organize company knowledge, decisions, objectives and open tasks so an AI management assistant can resume from persistent state. Internal system under development; operational deployment is not certified. |
 
 **We built these for our own work. We can develop a similar tool for your workflows, data and tasks.** [Tell us what you want to automate](mailto:info@viiversion.com).
+
+## Custom Engineering & Integrations
+
+We develop specialized software for business and technical operations, not just standalone interfaces. Areas include infrastructure monitoring and technical request automation, company-specific operational and data systems, AI assistants that work with documents or customer inquiries, and integration of CRM, ERP, booking platforms, databases and external APIs.
+
+Our modules and internal tools can be adapted to client requirements, with agreed scope, security constraints, testing and deployment verification.
+
+[Discuss a project](mailto:info@viiversion.com)
 
 ## In development / R&D
 
