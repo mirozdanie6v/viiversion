@@ -6,6 +6,10 @@
 
 [Open application](https://max-tour.viiversion.com/) · [Public source and setup](https://github.com/mirozdanie6v/MAX-TOUR)
 
+**Commercial source-code license — listed at $149.** [View the offer](https://www.sideprojectors.com/project/124250/travel-booking-tour-management-source-code) · [Licensing enquiries](mailto:info@viiversion.com?subject=MAX%20TOUR)
+
+The public offer describes a working MVP for customization, with non-exclusive source-code licensing subject to final package verification and agreed delivery. It does not include the original domain, hosting account or live client data. No completed purchase or delivery is claimed; production authentication, integrations and payments require separate validation.
+
 ## Product purpose
 
 Connect tour discovery and booking with customer, manager, administrator and owner workflows.

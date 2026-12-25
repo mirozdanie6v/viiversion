@@ -1,21 +1,32 @@
-# Universal Proposal Orchestrator / Proposal Studio
+# Proposal Studio — AI-assisted commercial proposal production
 
-**Implemented agent-plugin package; public product information**
+**Reusable agent-plugin toolkit** · Seven coordinated AI skills · $149 advertised license price
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 
-## Product purpose
+**[Product details](https://viiversion.com/proposal-studio/)** · [Commercial listing — confirm current availability](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Licensing enquiries](mailto:info@viiversion.com?subject=Proposal%20Studio)
 
-A structured proposal workflow: business research, evidence-based diagnosis, solution architecture, commercial model, independent review, writing, design and PDF delivery.
+## What it does
+
+Turn an initial client brief into a structured proposal workflow: research the business, diagnose needs, compare options, design a technical solution and commercial model, review the findings independently, and prepare the proposal content and document.
+
+```mermaid
+flowchart LR
+    A["Client brief"] --> B["Research and diagnosis"]
+    B --> C["Strategy and solution design"]
+    C --> D["Commercial model"]
+    D --> E["Independent review gates"]
+    E --> F["Proposal content and document"]
+```
+
+The toolkit coordinates seven AI skills with bounded revisions, structured artifacts and review gates. It is designed to keep the evidence, decisions and draft aligned across steps rather than repeatedly asking a general chatbot to write an entire proposal.
 
 ## Engineering evidence
 
-Staged skill orchestration, typed artifact contracts, bounded revisions and offline package/schema validation.
+- Version 1.0.8 commercial archive extracted and tested: **46/46 automated tests passed** in the build workflow and a separate local regression run.
+- Package manifest, contract/schema validators, revision rules, packaging and ZIP verification were checked in the internal acceptance record.
+- The tested package includes separate licensing terms; source remains private.
 
-[Public product information](https://viiversion.com/proposal-studio/)
+These are internal package checks, not proof of successful installation by an unrelated buyer, generated proposal quality for every business, marketplace approval or confirmed payment/delivery. Host authorization and available tools remain separate requirements.
 
-## Current scope and integration limits
-
-Source is private. A store listing, release approval and measured customer results are not claimed.
-
-[Verification scope and known issues](verification-2026-11-30.md) · [Discuss a similar project](mailto:info@viiversion.com)
+[Product information](https://viiversion.com/proposal-studio/) · [Support](https://viiversion.com/proposal-studio/support/) · [Discuss a similar automation](mailto:info@viiversion.com)
