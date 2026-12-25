@@ -1,0 +1,19 @@
+# VIIVERSION SEO/GEO audit — public technical record
+## Scope and checks
+2026-12-26 ICT. Baseline 8a081e0a4360ca85c43e6c7ac961a50b73a239b9. Compared both hosts with generated code in scripts/build-product-site.py and scripts/build-proposal-pages.py, Worker config, current website rules and commercial decision matrix. Checked all 83 sitemap URLs, omitted EN Proposal Studio and mirror /, /en/, /software/. 87/87 HTTP 200; 87 titles, descriptions and exactly one H1; none with noindex in inspected HTML or selected response headers. All 83 sitemap URLs self-canonical. All declared RU/EN alternates on tested sitemap URLs resolve reciprocally. 8 pairs share title across different languages (case brands etc.; not necessarily defects); no duplicated descriptions. All observed img tags had alt attributes (quality not evaluated). 10/87 pages without JSON-LD: homepage pair on each host, RU AutoWorld, Proposal Studio RU/EN and 3 legal/support pages; not all require rich results. No claim of guaranteed indexability or ranking. Field CWV not yet available.
+
+## Prioritized changes
+- P0: existing https://viiversion.com/en/proposal-studio/ has 200, self-canonical and reciprocal hreflang, but absent from XML. Candidate minimal patch in scripts/build-product-site.py, unique anchor: `for route in ("/proposal-studio/","/proposal-studio/support/","/proposal-studio/privacy/","/proposal-studio/terms/"):` → add `"/en/proposal-studio/"` to tuple. Source audit 22 Dec identified same defect, no exact implementation-ready decision found. Do not apply before gate. Verify npm run build, XML parse, 84 unique locs, HTTP 200 and correct canonical. No layout change.
+- P1: approved DDS SEO landing work is already present; both DDS URLs in sitemap, localized Product/Offer schema. Both have no observed inbound link from other sitemap URLs except each other. DDS-HOME-FUNNEL-01 remains DRAFT. Do not implement without approval.
+- P1: homepage RU/EN lacks JSON-LD while other pages emit WebPage/Service/Product. Add accurate Organization and WebSite identity only after specific approved decision. Audit whether generic Product/Service markup matches actual commercial state; avoid any invented ratings/price.
+- P1: check real performance using free PageSpeed Insights and Lighthouse; optimize only verified bottlenecks. No synthetic latency claims.
+- P2: preserve mirror canonical consolidation; do not redirect mirror to main, break regional access, or add mirror URLs as canonicals without a separate strategy. Mirror robots and sitemap currently point to main. Legacy meta-refresh redirects and single-language/bilingual routes require separate review.
+
+## Semantic hypotheses (not volume estimates)
+Use existing matching landing pages: /en/products/ai-consultant/ for AI consultant / business AI assistant; /en/products/system-integration/ for systems integration / CRM API integration; /en/products/telegram-mini-app/ for Telegram mini app development; /en/industries/tourism/ for tour booking automation; /en/industries/hotels/ for hotel booking and operations; /en/industries/restaurants/ for restaurant digital workflows; /en/industries/clinics/ for clinic workflow integration; /en/dot-development-system/ for AI coding session recovery and Codex limits workflow (never bypass quota); /en/proposal-studio/ for proposal workflow software. RU equivalents on same domain. Validate actual query data, market and commercial proof before publication; no keyword stuffing or mass pages.
+
+## Google references
+https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+https://developers.google.com/search/docs/crawling-indexing/canonicalization
+https://developers.google.com/search/docs/specialty/international/localized-versions
+https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl

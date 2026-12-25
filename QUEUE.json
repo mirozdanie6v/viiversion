@@ -1,0 +1,54 @@
+{
+  "scope": "SEO/GEO audit; isolated branch only",
+  "baseline": "8a081e0a4360ca85c43e6c7ac961a50b73a239b9",
+  "tasks": [
+    {
+      "id": "SEO-01",
+      "status": "PASS",
+      "task": "Public sitemap crawl, robots, canonical, hreflang, headings and schema inventory"
+    },
+    {
+      "id": "SEO-02",
+      "status": "AWAITING_APPROVAL",
+      "priority": "P0",
+      "task": "Add existing /en/proposal-studio/ canonical URL to generated sitemap, preserve all other routes",
+      "accept": "Exactly 84 unique canonical URLs on build; live English URL HTTP 200; no unrelated visual or source changes"
+    },
+    {
+      "id": "SEO-03",
+      "status": "AWAITING_APPROVAL",
+      "priority": "P1",
+      "task": "Add accurate homepage Organization/WebSite JSON-LD, stable @id and reciprocal language metadata; no invented facts"
+    },
+    {
+      "id": "SEO-04",
+      "status": "DRAFT",
+      "priority": "P1",
+      "task": "Review DDS-HOME-FUNNEL-01; add localized internal links only after approved projection; preserve price and offer claims"
+    },
+    {
+      "id": "SEO-05",
+      "status": "PENDING",
+      "priority": "P1",
+      "task": "Run free mobile/desktop lab performance checks and collect CWV field data when available"
+    },
+    {
+      "id": "SEO-06",
+      "status": "PENDING",
+      "priority": "P1",
+      "task": "Audit schema types and rich-result eligibility; no fabricated reviews, offers, price or metrics"
+    },
+    {
+      "id": "SEO-07",
+      "status": "PENDING",
+      "priority": "P1",
+      "task": "Run Dot SEO/GEO protocol; track GSC private metrics and publish only approved factual content"
+    },
+    {
+      "id": "SEO-08",
+      "status": "PENDING",
+      "priority": "P2",
+      "task": "Review hreflang-less bilingual legal/support and RU-only AutoWorld case; do not point to non-existent translations"
+    }
+  ]
+}

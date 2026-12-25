@@ -1,0 +1,6 @@
+# SEO/GEO audit state — 2026-12-26
+Baseline: 8a081e0a4360ca85c43e6c7ac961a50b73a239b9, production branch viiversion. Audit branch: audit/seo-geo-20261226. Root AGENTS.md, STATE.md, QUEUE.json absent on both main and viiversion; the restaurant-sales scoped files are unrelated. These newly created root files apply only to this audit branch.
+
+Status: PUBLIC AUDIT VERIFIED; WEBSITE CODE CHANGE BLOCKED pending exact approved decision/authorization gate for new fixes. No production edits/deploy, no DNS/WAF changes. Source and existing commercial decision matrix inspected. Local clone hit TLS chain verification; no insecure bypass attempted. Current website baseline already serving.
+
+87 URL checks passed HTTP 200, title/description/H1 present, no noindex in sampled headers/meta. 83 sitemap entries, all self-canonical; mirror samples correctly canonicalize to principal domain. English Proposal Studio is publicly reachable, self-canonical and absent from sitemap. Both DDS routes present and isolated from other public internal links except their language pair; homepage entry decision DDS-HOME-FUNNEL-01 remains DRAFT. Homepage RU/EN missing JSON-LD. See docs/SEO_GEO_AUDIT_2026-12-26.md and QUEUE.json. GSC aggregate data and account details intentionally not published here.
