@@ -1,38 +1,64 @@
-[![VIIVERSION — Engineering and product development](https://raw.githubusercontent.com/mirozdanie6v/viiversion/refs/heads/main/docs/assets/github-banner.svg)](https://viiversion.com/)
+# VIIVERSION — Systems Engineering
 
-# VIIVERSION | Engineering & product development
+**Infrastructure automation · AI engineering · Enterprise integrations**
 
-We build digital products and connect them to the systems businesses already use. From customer-facing web and messaging applications to backend services, enterprise integrations and AI-enabled workflows.
+We build specialized software that connects devices, data and business systems, automates operational work, and supports reliable AI-assisted development.
 
-[**Company website**](https://viiversion.com/) · [**Русская версия**](https://ru.viiversion.com/) · [**Contact the team**](mailto:info@viiversion.com)
+[Company website](https://viiversion.com/) · [Русская версия](https://ru.viiversion.com/) · [Discuss a project](mailto:info@viiversion.com)
 
-<!-- case-library-navigation:start -->
-## Explore the case library
+<a id="selected-infrastructure-engineering"></a>
 
-**[All product and engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)** · [Verification and known issues](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/verification-2026-11-30.md)
+## Infrastructure engineering
 
-- **Commerce & rental:** [AutoWorld](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) · [UNIQ Smart Rent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md).
-- **Travel & activities:** [MAX TOUR Mini App](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) · [Love Travel](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lovetravel.md) · [Russian Information Center](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/rusinfocenter.md) · [TRUE SURF](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [MAX TOUR website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour-website.md).
-- **Hospitality:** [LUME](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lume.md) · [The Cloud](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/the-cloud.md).
-- **Health & beauty:** [AVE Dental](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ave-dental.md) · [PET NIKA](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/pet-nika.md) · [G-Beauty](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/g-beauty.md).
-- **Infrastructure & integrations:** [Remote MCP Agent](docs/cases/remote-mcp-agent.md) · [Bókun Connector](#integrations).
-- **Engineering products:** [Proposal Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/proposal-studio.md) · [Demo Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md) · [Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md) · [AI Engineer](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ai-engineer.md) · [Event Video Human Editor](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/event-video-human-editor.md) · [Clinic Framework](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/clinic-framework.md) · [VIIVERSION website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/viiversion-website.md).
+<a id="remote-mcp-agent--windows-and-network-security-diagnostics"></a>
 
-<!-- case-library-navigation:end -->
+### Infrastructure monitoring & automated task dispatch
 
-## Quick engineering services
-
-- [**CSV ↔ JSON data conversion**](docs/cases/data-converter.md) — a bounded, validated file-conversion pilot from USD 5 equivalent. Direct enquiries: [info@viiversion.com](mailto:info@viiversion.com?subject=CSV%20JSON%20conversion%20pilot).
-
-## Selected infrastructure engineering
-
-### Remote MCP Agent — Windows and network-security diagnostics
-
-**Verified client diagnostics; administrative functions in controlled testing.** A Windows infrastructure agent connects explicitly enrolled machines to an authenticated MCP gateway. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
+**Live client diagnostics verified.** Our software routes authorized diagnostic tasks to enrolled Windows servers, executes them locally and retrieves results centrally. The underlying MCP connector and device-scoped queue separate operator access from device execution. In a live customer environment, ten diagnostic operations completed successfully on Windows Server and PowerShell 4, including read-only UserGate checks. Dedicated development tests cover queue isolation, result handling, authorization and administrative contracts; production administrative acceptance and a second installation are not established.
 
 [Anonymized engineering case and evidence boundaries](docs/cases/remote-mcp-agent.md)
 
+## Working products & engineering tools
+
+### VIIVERSION Dot Development System v1.1.2
+
+**Development workflow toolkit** · GitHub + Dot · $10 one-time purchase
+
+When an AI coding session is interrupted, keep the last verified project state and the next task in GitHub. The toolkit includes setup instructions, project rules, a task queue, saved state and verification tools. It uses your own authorized Dot and GitHub access; AI usage limits still apply.
+
+[**Get the toolkit — $10**](https://viiversion.com/en/dot-development-system/) · [Русская версия](https://viiversion.com/dot-development-system/) · [Try the free MIT recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)
+
+<a id="universal-proposal-orchestrator--proposal-studio"></a>
+
+### Proposal Studio — commercial proposal automation
+
+**AI-assisted business research, solution design and document automation**
+
+A structured proposal-generation workflow, from business research and diagnosis through solution architecture, commercial modeling, independent quality reviews, design and PDF delivery. Includes validated artifact contracts and bounded revision loops.
+
+[Product information](https://viiversion.com/proposal-studio/) · [Engineering overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#universal-proposal-orchestrator--viiversion-proposal-studio)
+
+### VIIVERSION Demo Studio
+
+**Public engineering toolkit** · Playwright · FFmpeg · REST / MCP
+
+AI-assisted scenario generation, automated browser capture, semantic timelines and edited product videos.
+
+[Source and quick start](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Real recorded walkthroughs](docs/assets/demos/README.md)
+
+### Clinic Application Framework
+
+**Reusable public engineering framework.** Client configuration, data adapters and shared runtime generation.
+
+[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
+
 ## Integrations
+
+### UserGate — firewall and network-management integration
+
+Reads network-security system status, interfaces and rules through an enrolled Windows agent, returning structured diagnostic results. Read-only operations were verified on a live customer environment. Administrative changes remain in controlled testing.
+
+[System architecture and tested scope](docs/cases/remote-mcp-agent.md)
 
 ### Bókun Connector — tour and booking systems
 
@@ -40,7 +66,53 @@ We build digital products and connect them to the systems businesses already use
 
 [Public integration service](integration-service/README.md) · [Travel application case](docs/cases/lovetravel.md)
 
+## Internal engineering tools
+
+These are the specialized AI assistants and engineering tools we build for our own work. They show how we turn repetitive business tasks into reusable, purpose-built workflows. Some are operating tools; others are prototypes or systems in development.
+
+| Tool | What it does and what you get |
+| --- | --- |
+| **VIIVERSION Editor** | Reviews proposals, website text, interface labels and client messages in Russian, English and Vietnamese. Produces clearer, consistent copy subject to the team's approval. |
+| **VIIVERSION Marketing & Sales Director** | Researches markets, customers and competitors, reviews offers and helps plan sales campaigns. Produces researched recommendations, outreach drafts and actionable next steps. |
+| **VIIVERSION Web Engineering Lead** | Coordinates website design, implementation and quality checks. Produces a structured delivery plan, inspected interface changes and verification findings, rather than just a mockup. |
+| **[Demo Studio](docs/cases/demo-studio.md)** | Runs repeatable browser scenarios, records the working interface and assembles an edited product walkthrough. The result is a demonstration video generated from real application interaction; public toolkit. |
+| **[Event Video Human Editor](docs/cases/event-video-human-editor.md)** | Analyzes video footage and structures visual evidence for editors to locate relevant scenes and plan a cut. Research prototype; fully automated editing is not claimed. |
+| **[Mini App Factory](docs/cases/mini-app-factory.md)** | Turns structured product requirements into application development tasks, coordinates specialists and generates versioned previews with QA evidence. Under development; controlled release remains outstanding. |
+| **VIIVERSION Brain / Mark** | Designed to organize company knowledge, decisions, objectives and open tasks so an AI management assistant can resume from persistent state. Internal system under development; operational deployment is not certified. |
+
+**We built these for our own work. We can develop a similar tool for your workflows, data and tasks.** [Tell us what you want to automate](mailto:info@viiversion.com).
+
+## In development / R&D
+
+### Mini App Factory — contract-driven AI engineering platform
+
+**Proprietary platform under development** · Durable Objects · Workflows · Workers AI · MCP
+
+A persistent multi-agent engineering system for producing client-specific Mini Apps and web experiences. It combines executable contracts, isolated specialists, reusable capabilities, versioned client code, immutable previews and browser QA evidence. Foundation through preview QA gates G0–G9 are documented as complete; controlled release and end-to-end validation remain outstanding.
+
+[![Mini App Factory engineering case](docs/assets/mini-app-factory-cover.svg)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
+
+[Read the detailed architecture and implementation case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
+
+### Digital Human and virtual consultants
+
+- **Digital Human / digital avatars** — multimedia research and implementation prototype for synthetic presenters, speech-driven video and avatar generation. Internal Python and Node verification passed; visual quality and commercial acceptance remain outstanding. Private media and implementation remain private.
+- **Virtual consultants** — guest-facing concierge and consultation prototype modules for hospitality and travel. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) show the interfaces; live AI response quality and provider integration are not certified.
+
+### VPN platform
+
+**VPN platform engineering** — collaborative R&D for a commercial VPN platform; architecture/design baseline documented, isolated proof-of-concept is the next gate. Production readiness and commercial availability are not established.
+
+### Other engineering R&D
+
+- **VIIVERSION AI Engineer** — verified WordPress change automation with typed plans, approvals, verification and undo. Under development.
+- **Event Video Human Editor** — local semantic video-analysis research prototype.
+
+[Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
+
 ## Selected work
+
+Application development examples and industry demos. These supplement our systems engineering and integration work, rather than defining it.
 
 ### AutoWorld Georgia — automotive sales platform
 
@@ -103,83 +175,23 @@ Mobile-first menu discovery, dining-space selection, reservation steps, guest in
 - **G-Beauty** — beauty booking and operational prototype. [Application](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/).
 - **Russian Information Center** — travel sales system concept. [Application](https://rusinfocenter.viiversion.com/).
 
-## Working products & engineering tools
+<!-- case-library-navigation:start -->
+## Case library
 
-### VIIVERSION Dot Development System v1.1.2
+**[All product and engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)** · [Verification and known issues](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/verification-2026-11-30.md)
 
-**Development workflow toolkit** · GitHub + Dot · $10 one-time purchase
+- **Commerce & rental:** [AutoWorld](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) · [UNIQ Smart Rent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md).
+- **Travel & activities:** [MAX TOUR Mini App](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) · [Love Travel](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lovetravel.md) · [Russian Information Center](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/rusinfocenter.md) · [TRUE SURF](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [MAX TOUR website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour-website.md).
+- **Hospitality:** [LUME](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lume.md) · [The Cloud](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/the-cloud.md).
+- **Health & beauty:** [AVE Dental](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ave-dental.md) · [PET NIKA](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/pet-nika.md) · [G-Beauty](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/g-beauty.md).
+- **Infrastructure & integrations:** [Infrastructure monitoring & task dispatch](docs/cases/remote-mcp-agent.md) · [Bókun Connector](#integrations).
+- **Engineering products:** [Proposal Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/proposal-studio.md) · [Demo Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md) · [Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md) · [AI Engineer](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ai-engineer.md) · [Event Video Human Editor](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/event-video-human-editor.md) · [Clinic Framework](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/clinic-framework.md) · [VIIVERSION website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/viiversion-website.md).
 
-When an AI coding session is interrupted, keep the last verified project state and the next task in GitHub. The toolkit includes setup instructions, project rules, a task queue, saved state and verification tools. It uses your own authorized Dot and GitHub access; AI usage limits still apply.
+<!-- case-library-navigation:end -->
 
-[**Get the toolkit — $10**](https://viiversion.com/en/dot-development-system/) · [Русская версия](https://viiversion.com/dot-development-system/) · [Try the free MIT recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)
+## Quick engineering services
 
-### Universal Proposal Orchestrator / Proposal Studio
-
-**Agent-plugin package** · AI orchestration · Document automation
-
-A structured proposal-generation workflow, from business research and diagnosis through solution architecture, commercial modeling, independent quality reviews, design and PDF delivery. Includes validated artifact contracts and bounded revision loops.
-
-[Product information](https://viiversion.com/proposal-studio/) · [Engineering overview](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md#universal-proposal-orchestrator--viiversion-proposal-studio)
-
-### VIIVERSION Demo Studio
-
-**Public engineering toolkit** · Playwright · FFmpeg · REST / MCP
-
-AI-assisted scenario generation, automated browser capture, semantic timelines and edited product videos.
-
-[![Actual AutoWorld walkthrough recorded with Demo Studio](docs/assets/demos/autoworld.webp)](docs/assets/demos/autoworld.gif)
-
-[Source and quick start](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Real recorded walkthroughs](docs/assets/demos/README.md)
-
-### Clinic Application Framework
-
-**Reusable public engineering framework.** Client configuration, data adapters and shared runtime generation.
-
-[Source and implementation guide](https://github.com/mirozdanie6v/clinic_template)
-
-## In development / R&D
-
-### Mini App Factory — contract-driven AI engineering platform
-
-**Proprietary platform under development** · Durable Objects · Workflows · Workers AI · MCP
-
-A persistent multi-agent engineering system for producing client-specific Mini Apps and web experiences. It combines executable contracts, isolated specialists, reusable capabilities, versioned client code, immutable previews and browser QA evidence. Foundation through preview QA gates G0–G9 are documented as complete; controlled release and end-to-end validation remain outstanding.
-
-[![Mini App Factory engineering case](docs/assets/mini-app-factory-cover.svg)](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
-
-[Read the detailed architecture and implementation case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
-
-### Digital Human and virtual consultants
-
-- **Digital Human / digital avatars** — multimedia research and implementation prototype for synthetic presenters, speech-driven video and avatar generation. Internal Python and Node verification passed; visual quality and commercial acceptance remain outstanding. Private media and implementation remain private.
-- **Virtual consultants** — guest-facing concierge and consultation prototype modules for hospitality and travel. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) show the interfaces; live AI response quality and provider integration are not certified.
-
-### VPN platform
-
-**VPN platform engineering** — collaborative R&D for a commercial VPN platform; architecture/design baseline documented, isolated proof-of-concept is the next gate. Production readiness and commercial availability are not established.
-
-### Other engineering R&D
-
-- **VIIVERSION AI Engineer** — verified WordPress change automation with typed plans, approvals, verification and undo. Under development.
-- **Event Video Human Editor** — local semantic video-analysis research prototype.
-
-[Full case and technology catalog](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)
-
-## Internal engineering tools
-
-These are the specialized AI assistants and engineering tools we build for our own work. They show how we turn repetitive business tasks into reusable, purpose-built workflows. Some are operating tools; others are prototypes or systems in development.
-
-| Tool | What it does and what you get |
-| --- | --- |
-| **VIIVERSION Editor** | Reviews proposals, website text, interface labels and client messages in Russian, English and Vietnamese. Produces clearer, consistent copy subject to the team's approval. |
-| **VIIVERSION Marketing & Sales Director** | Researches markets, customers and competitors, reviews offers and helps plan sales campaigns. Produces researched recommendations, outreach drafts and actionable next steps. |
-| **VIIVERSION Web Engineering Lead** | Coordinates website design, implementation and quality checks. Produces a structured delivery plan, inspected interface changes and verification findings, rather than just a mockup. |
-| **[Demo Studio](docs/cases/demo-studio.md)** | Runs repeatable browser scenarios, records the working interface and assembles an edited product walkthrough. The result is a demonstration video generated from real application interaction; public toolkit. |
-| **[Event Video Human Editor](docs/cases/event-video-human-editor.md)** | Analyzes video footage and structures visual evidence for editors to locate relevant scenes and plan a cut. Research prototype; fully automated editing is not claimed. |
-| **[Mini App Factory](docs/cases/mini-app-factory.md)** | Turns structured product requirements into application development tasks, coordinates specialists and generates versioned previews with QA evidence. Under development; controlled release remains outstanding. |
-| **VIIVERSION Brain / Mark** | Designed to organize company knowledge, decisions, objectives and open tasks so an AI management assistant can resume from persistent state. Internal system under development; operational deployment is not certified. |
-
-**We built these for our own work. We can develop a similar tool for your workflows, data and tasks.** [Tell us what you want to automate](mailto:info@viiversion.com).
+- [**CSV ↔ JSON data conversion**](docs/cases/data-converter.md) — a bounded, validated file-conversion pilot from USD 5 equivalent. Direct enquiries: [info@viiversion.com](mailto:info@viiversion.com?subject=CSV%20JSON%20conversion%20pilot).
 
 ## Engineering capabilities
 

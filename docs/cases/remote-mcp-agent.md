@@ -1,6 +1,8 @@
-# VIIVERSION Remote MCP Agent
+# Infrastructure monitoring & automated task dispatch
 
-**Anonymized client engineering case** · Windows infrastructure · MCP · network-security diagnostics
+**Anonymized client engineering case** · Windows servers · network security · task queue
+
+A central system for monitoring enrolled servers and network-security equipment, dispatching authorized diagnostic tasks to the correct machine and collecting the results. The system provides remote execution visibility without exposing the internal network. The underlying connector uses MCP.
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 

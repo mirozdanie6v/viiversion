@@ -6,8 +6,30 @@ Product cases, reusable engineering tools and documented proprietary research. E
 
 ## Infrastructure & integrations
 
-- **[Remote MCP Agent](remote-mcp-agent.md)** — Anonymized client case: live Windows and UserGate read-only diagnostics verified; administrative functions in controlled testing.
+- **[Infrastructure monitoring & automated task dispatch](remote-mcp-agent.md)** — Anonymized client case: live Windows and UserGate read-only diagnostics verified; administrative functions in controlled testing.
 - **[Bókun Connector](../../README.md#integrations)** — Implemented integration backend; confirmed unpaid provider test booking and separate API readback, not a public production checkout certification.
+
+## Engineering products
+
+- **[Dot Development System](../../README.md#viiversion-dot-development-system-v112)** — Project recovery and development workflow toolkit; free public demo.
+
+- **[VIIVERSION Demo Studio](demo-studio.md)** — Public engineering toolkit.
+- **[Clinic Application Framework](clinic-framework.md)** — Reusable public framework.
+- **[Proposal Studio — commercial proposal automation](proposal-studio.md)** — Implemented agent-plugin package; public product information.
+
+## In development / R&D
+
+- **VPN platform engineering** — collaborative R&D for a commercial VPN platform; architecture/design baseline documented, isolated proof-of-concept is the next gate. Production readiness and commercial availability are not established.
+
+- **Digital Human / digital avatars** — multimedia research and avatar-generation prototype; commercial acceptance not complete.
+- **Virtual consultants** — prototype interfaces demonstrated in [LUME](lume.md) and [Love Travel](lovetravel.md); live AI behavior not certified.
+- **[VIIVERSION AI Engineer](ai-engineer.md)** — Proprietary product under development.
+- **[Event Video Human Editor](event-video-human-editor.md)** — Research and engineering prototype.
+- **[Mini App Factory](mini-app-factory.md)** — Proprietary platform under development.
+
+## Internal engineering tools
+
+- **[Internal engineering tools](../../README.md#internal-engineering-tools)** — VIIVERSION Editor, Marketing & Sales Director, Web Engineering Lead; Demo Studio and semantic video analysis; application-generation and persistent organizational AI R&D (VIIVERSION Brain / Mark).
 
 ## Commerce & rental
 
@@ -33,27 +55,9 @@ Product cases, reusable engineering tools and documented proprietary research. E
 - **[PET NIKA](pet-nika.md)** — Veterinary application prototype.
 - **[G-Beauty Viễn Triều](g-beauty.md)** — Beauty-service prototype.
 
-## Engineering products
-
-- **[VIIVERSION Demo Studio](demo-studio.md)** — Public engineering toolkit.
-- **[Clinic Application Framework](clinic-framework.md)** — Reusable public framework.
-- **[VIIVERSION — corporate engineering website](viiversion-website.md)** — Public company website.
-- **[Universal Proposal Orchestrator / Proposal Studio](proposal-studio.md)** — Implemented agent-plugin package; public product information.
-## In development / R&D
-
-- **VPN platform engineering** — collaborative R&D for a commercial VPN platform; architecture/design baseline documented, isolated proof-of-concept is the next gate. Production readiness and commercial availability are not established.
-
-- **Digital Human / digital avatars** — multimedia research and avatar-generation prototype; commercial acceptance not complete.
-- **Virtual consultants** — prototype interfaces demonstrated in [LUME](lume.md) and [Love Travel](lovetravel.md); live AI behavior not certified.
-- **[VIIVERSION AI Engineer](ai-engineer.md)** — Proprietary product under development.
-- **[Event Video Human Editor](event-video-human-editor.md)** — Research and engineering prototype.
-- **[Mini App Factory](mini-app-factory.md)** — Proprietary platform under development.
-
-## Internal engineering tools
-
-- **[Internal engineering tools](../../README.md#internal-engineering-tools)** — VIIVERSION Editor, Marketing & Sales Director, Web Engineering Lead; Demo Studio and semantic video analysis; application-generation and persistent organizational AI R&D (VIIVERSION Brain / Mark).
-
 ## Small commercial services
+
+- **[VIIVERSION — corporate engineering website](viiversion-website.md)** — Public company website.
 
 - **[Data Converter — CSV ↔ JSON](data-converter.md)** — Manually ordered, validated file conversion; pilot enquiries welcome.
 - **[Document Engine — PDF production](document-engine.md)** — Manual document formatting pilot.
