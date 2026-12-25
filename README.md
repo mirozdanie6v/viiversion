@@ -227,9 +227,11 @@ Research into generating synthetic presenter video and avatar appearances from s
 
 Designed to guide users through a business's services and products, understand customer needs and provide staff with the context of a request. [LUME](docs/cases/lume.md) and [Love Travel](docs/cases/lovetravel.md) demonstrate hospitality and travel consultation interfaces. Live model behavior and provider integrations require separate verification.
 
-### SEREGA VPN — commercial network platform
+### Resilient VPN Infrastructure Platform
 
-Commercial VPN platform architecture with planned centrally managed network nodes, control-plane services, node agents, client applications and reliability/security testing. The architecture baseline is documented; isolated proof-of-concept and production release remain outstanding.
+A commercial network platform designed to separate the management plane from user traffic so gateways can continue operating under their last authorized configuration if centralized management is unavailable. The architecture includes network availability intelligence, gateway recovery and a unified interface for managing VPN engines.
+
+A central engineering goal is hot access-control updates: atomic user and device authorization changes, credential revocation and revision tracking without restarting the VPN service, including protection against restoring revoked access after a failure. Design baseline documented; isolated next-generation proof of concept, failover validation and production release remain outstanding.
 
 ### VIIVERSION AI Engineer — controlled website operations
 
