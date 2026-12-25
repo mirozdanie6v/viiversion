@@ -81,3 +81,6 @@ RS-02 active; RS-01 deferred, RS-03–07 pending. Prior implementation rejected.
 
 ## RS-05 photo-rich concept preview V4 — 2026-12-25
 Owner rejected text-dominant V3. New isolated noindex `basket-seafood/menu-v4-preview.html` uses 12 actual visually reviewed Pexels images, self-hosted with source attribution and explicit reference labels. No owner BEFORE photograph or earlier unverified stock reference reused. Four flagship combo photographs; 11 photo-assisted item cards; 31 original transcribed rows (15 matching prices; 16 ask). Photos are not exact Basket dishes; restaurant approval required. JavaScript compiled successfully. Existing V19, V3 and canonical menu untouched. Deployment/live interaction checks pending.
+
+## RS-05 premium image menu V5 — 2026-12-26
+Owner approved premium original food art direction. Five root-generated and visually checked JPEG illustrations (hero, C1–C4) replace only V4 hero and combo media in new isolated noindex `basket-seafood/menu-v5-preview.html`. Original 31 data entries and prices/detail preserved exactly (15 matching, 16 confirm); all CSS identical, JS syntax PASS. All images labeled as visual concepts; 1/2 lobster, 3/4 no lobster, Cajun vs Pad Pong distinct. Supporting stock photo credits retained. V19, canonical menu and V4 untouched. Deployment and live visual checks pending.
