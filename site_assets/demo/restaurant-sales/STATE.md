@@ -48,3 +48,7 @@ RS-02 active; RS-01 deferred, RS-03–07 pending. Prior implementation rejected.
 ## V1.6 artwork-driven preview — 2026-12-25
 - Recovered original approved v1.4 structure and matching художественный эскиз from Drive (SHA256 e07fda90761bbf1fb78a5f32e1604e1f5f9f44e2794b5039b02caf811511b3a9); separate `presentation-v16.html` preview uses original conceptual artwork as source for selected crop views. Existing v1.5, menu, index and DNS preserved.
 - VI/EN/RU, comparison, navigation, demo menu and commercial terms retained. 21 simulated screen/language renders, comparison state and category test passed. Genuine restaurant menu, prices and photographs still unverified, QR is a non-scanning concept. Preview deployment and real visual/user acceptance pending.
+
+## V1.6 preview verified — 2026-12-25
+- Preview source commits `5ee22867c7e28407b3ac4dd432ade3f71773aba5` and `79a576b1d0c41bd1217ccd0c408f4ee0d93e1743`; final deploy 51825801740, build/QA/smoke succeeded. Both HTTP routes returned 200; Worker source blob `7a0a758f4ed3aef58053c2ad41e2e15d22764af3`. Original PNG download SHA matches Drive.
+- Actual desktop browser verified all 7 screens and image loading, comparison after-only, RU locale, drink category and price 12.900.000 ₫. Visual issues in hero crop, menu sizing and seasonal image fixed and verified. Mobile physical acceptance and owner final approval remain pending. Public candidate: https://viiversion.com/demo/basket-seafood/presentation-v16?preview=79a576b. Original v1.5 unchanged; no actual restaurant content/QR claims.
