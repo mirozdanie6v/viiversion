@@ -6,6 +6,10 @@ An AI-chat control center for monitoring enrolled Windows servers and UserGate n
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 
+![Anonymized verified diagnostic workflow](../assets/remote-mcp-evidence.svg)
+
+*Architecture summary and verified live read-only result count; this is not a customer screenshot.*
+
 ## What the operator can do
 
 - Check the health of an enrolled Windows server or workstation.

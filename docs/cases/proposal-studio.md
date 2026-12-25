@@ -23,6 +23,10 @@ The toolkit coordinates seven AI skills with bounded revisions, structured artif
 
 ## Engineering evidence
 
+![Internal evaluation results for version 1.0.8](../assets/proposal-studio-evidence.svg)
+
+**Anonymized result summary:** all five positive runtime evaluations in isolated ephemeral sessions produced `proposal.md` and schema-valid `proposal-project.json` with the requested scope completed and matching content locks. All three negative runtime evaluations passed their expected boundaries. These file names and counts come from the archived internal acceptance record; the card summarizes evidence, not the appearance of an actual client proposal. No cleared customer PDF is available in this evidence set.
+
 - Version 1.0.8 commercial archive extracted and tested: **46/46 automated tests passed** in the build workflow and a separate local regression run.
 - Package manifest, contract/schema validators, revision rules, packaging and ZIP verification were checked in the internal acceptance record.
 - The tested package includes separate licensing terms; source remains private.

@@ -162,7 +162,9 @@ Licensing terms apply. MAX TOUR and UNIQ are working MVP source-code offers, sub
 
 A structured commercial-proposal workflow: research, business analysis, capture strategy, solution architecture, commercial modeling, independent quality reviews and proposal preparation. Includes validated workflows, data schemas and packaging tools. The commercial package v1.0.8 passed 46 automated tests after extraction.
 
-[Commercial listing](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Product details](https://viiversion.com/en/proposal-studio/) · [Engineering overview](docs/portfolio-cases.md#universal-proposal-orchestrator--viiversion-proposal-studio)
+[![Anonymized internal Proposal Studio evaluation results](docs/assets/proposal-studio-evidence.svg)](docs/cases/proposal-studio.md)
+
+[Product case and evidence](docs/cases/proposal-studio.md) · [Commercial listing](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Product details](https://viiversion.com/en/proposal-studio/) · [Engineering overview](docs/portfolio-cases.md#universal-proposal-orchestrator--viiversion-proposal-studio)
 
 ## Public Engineering Tools
 
