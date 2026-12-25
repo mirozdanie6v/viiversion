@@ -115,17 +115,19 @@ Goal + URL → Scenario → Browser capture → Semantic timeline → Edit → M
 
 ## Internal engineering tools
 
-We build and maintain specialized assistants and reusable engineering components for our own delivery process. These are examples of the types of systems we can implement for clients; internal tool availability does not imply public product or commercial release readiness.
+These are the specialized AI assistants and engineering tools we build for our own work. They show how we turn repetitive business tasks into reusable, purpose-built workflows. Some are operating tools; others are prototypes or systems in development.
 
-| Tool | Purpose and maturity |
+| Tool | What it does and what you get |
 | --- | --- |
-| **VIIVERSION Editor** | Internal language and UX/content review skills for Russian, English and Vietnamese B2B communication. |
-| **VIIVERSION Marketing & Sales Director** | Internal specialist for market research, positioning, sales and commercial quality reviews; evidence-based recommendations. |
-| **VIIVERSION Web Engineering Lead** | Internal coordinated web delivery skills spanning UX, design systems, frontend engineering, verification and release review. |
-| **[Demo Studio](cases/demo-studio.md)** | Public toolkit used to capture and assemble product walkthroughs via repeatable browser scenarios and video rendering. |
-| **[Event Video Human Editor](cases/event-video-human-editor.md)** | Internal semantic video analysis and editorial research prototype; full automated editing is not claimed. |
-| **[Mini App Factory](cases/mini-app-factory.md)** | Internal application-generation platform under development; controlled release remains outstanding. |
-| **VIIVERSION Brain / Mark** | Internal organizational AI and persistent decision-state runtime under development. Project model and recovery/checkpoint contracts are documented; operational deployment is not certified. |
+| **VIIVERSION Editor** | Reviews proposals, website text, interface labels and client messages in Russian, English and Vietnamese. Produces clearer, consistent copy subject to the team's approval. |
+| **VIIVERSION Marketing & Sales Director** | Researches markets, customers and competitors, reviews offers and helps plan sales campaigns. Produces researched recommendations, outreach drafts and actionable next steps. |
+| **VIIVERSION Web Engineering Lead** | Coordinates website design, implementation and quality checks. Produces a structured delivery plan, inspected interface changes and verification findings, rather than just a mockup. |
+| **[Demo Studio](cases/demo-studio.md)** | Runs repeatable browser scenarios, records the working interface and assembles an edited product walkthrough. The result is a demonstration video generated from real application interaction; public toolkit. |
+| **[Event Video Human Editor](cases/event-video-human-editor.md)** | Analyzes video footage and structures visual evidence for editors to locate relevant scenes and plan a cut. Research prototype; fully automated editing is not claimed. |
+| **[Mini App Factory](cases/mini-app-factory.md)** | Turns structured product requirements into application development tasks, coordinates specialists and generates versioned previews with QA evidence. Under development; controlled release remains outstanding. |
+| **VIIVERSION Brain / Mark** | Designed to organize company knowledge, decisions, objectives and open tasks so an AI management assistant can resume from persistent state. Internal system under development; operational deployment is not certified. |
+
+**We built these for our own work. We can develop a similar tool for your workflows, data and tasks.** [Tell us what you want to automate](mailto:info@viiversion.com).
 
 ---
 
