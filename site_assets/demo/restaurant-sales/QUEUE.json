@@ -30,7 +30,7 @@
       "id": "RS-05",
       "title": "Interactive multilingual presentation and menu",
       "status": "pending",
-      "note": "V5 owner rejected repetitive UX and no Russian. V6 isolated mobile-first menu: groups by lobster inclusion and price, two sauce selectors per group and swipe, RU/VI/EN for all item names, compact hero, sticky category controls, grouped drinks, no large repeated stock banners. All 31 original items/prices/VI/EN text preserved, 15 matching and 16 TBD. Existing canonical/V19/V5 untouched. CI/live browser verification pending."
+      "note": "V5 owner rejected repetitive UX and no Russian. V6 isolated mobile-first menu: groups by lobster inclusion and price, two sauce selectors per group and swipe, RU/VI/EN for all item names, compact hero, sticky category controls, grouped drinks, no large repeated stock banners. All 31 original items/prices/VI/EN text preserved, 15 matching and 16 TBD. Existing canonical/V19/V5 untouched. CI/live browser verification pending. V7 isolated review candidate: new clearly labeled original generated artwork for all 16 food positions, warmer palette, large photo cards and thumbnail sauce controls; prior 31 names/prices/details unchanged. Static/simulated tests pass; real browser/mobile/owner acceptance pending. No production deploy."
     },
     {
       "id": "RS-06",
