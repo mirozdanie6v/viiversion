@@ -26,7 +26,7 @@ Install our toolkit and work on projects in Dot much like you do in Codex and ad
 
 <a href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif" alt="Actual DDS recovery demonstration — 15 seconds" width="480"></a>
 
-**Verified internal package acceptance:** 14/14 offline regression checks; 17 package files. [Product case, architecture and verified tests](docs/cases/dot-development-system.md) · [Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Русская версия](https://viiversion.com/dot-development-system/)
+**Verified internal package acceptance:** 14/14 offline regression checks; 17 package files. The separate public MIT recovery example now has 6/6 reproducible offline acceptance checks and a synthetic 5-trial timing benchmark ([main CI](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/actions/runs/52005017282), [reproduction instructions](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/TESTING.md)). These are not AI throughput or commercial installation metrics. [Product case, architecture and verified tests](docs/cases/dot-development-system.md) · [Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Русская версия](https://viiversion.com/dot-development-system/)
 
 <a id="selected-infrastructure-engineering"></a>
 
@@ -61,6 +61,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 
 [Try demo](https://max-tour.viiversion.com/) · [Watch actual walkthrough](docs/assets/demos/max-tour.gif) · [Architecture & code](docs/cases/max-tour.md)
 
+**Engineering evidence, 26 Dec 2026:** [main CI](https://github.com/mirozdanie6v/MAX-TOUR/actions/runs/52005021758) passed 25/25 unit tests, production dependency audit (zero reported production vulnerabilities), build and local D1 migration/seed/idempotency checks. Dev-tool advisories are separate maintenance; this is not a production availability claim.
+
 ### AutoWorld Georgia — automotive sales platform
 
 **Commercial client application.**
@@ -70,7 +72,7 @@ These products and prototypes demonstrate implemented business workflows and reu
 
 <a href="docs/assets/demos/autoworld.gif"><img src="docs/assets/demos/autoworld.webp" width="520" alt="AutoWorld Georgia — actual recorded interface"></a>
 
-[Open product](https://awgcars.ru/) · [Watch actual walkthrough](docs/assets/demos/autoworld.gif) · [Architecture & code](docs/cases/autoworld.md)
+[Open product](https://awgcars.ru/) · [Watch actual walkthrough](docs/assets/demos/autoworld.gif) · [Architecture & code](docs/cases/autoworld.md) · [Successful catalog synchronization, 26 Dec 2026](https://github.com/mirozdanie6v/autoworld/actions/runs/51975181610)
 
 ### UNIQ Smart Rent — vehicle rental operations
 
@@ -82,6 +84,8 @@ These products and prototypes demonstrate implemented business workflows and reu
 <a href="docs/assets/demos/uniq-smart-rent.gif"><img src="docs/assets/demos/uniq-smart-rent.webp" width="520" alt="UNIQ Smart Rent — actual recorded interface"></a>
 
 [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Watch actual walkthrough](docs/assets/demos/uniq-smart-rent.gif) · [Architecture & code](docs/cases/uniq-smart-rent.md)
+
+**Engineering evidence, 26 Dec 2026:** [main CI](https://github.com/mirozdanie6v/uniq-smart-rent/actions/runs/52004179323) passed 17 unit tests, browser E2E at 8 viewport sizes, language switching in RU/VI/EN/KO/ZH, role operations and local UI smoke. Production configuration remains client-specific.
 
 ### Arima Hotel — hotel reservations and operations
 
