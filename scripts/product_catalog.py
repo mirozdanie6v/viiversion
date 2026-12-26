@@ -435,6 +435,10 @@ COMPOSITE_SYSTEMS = {
 }
 
 SOFTWARE_PRODUCTS = {
+    "dot-development-system": {
+        "ru": {"name": "VIIVERSION Dot Development System", "status": "ДОСТУПНЫЙ КОМПЛЕКТ", "summary": "Сохранение состояния проекта и продолжение AI-разработки с проверяемыми Git-коммитами. Официальные лимиты AI сохраняются.", "url": "/dot-development-system/"},
+        "en": {"name": "VIIVERSION Dot Development System", "status": "AVAILABLE TOOLKIT", "summary": "Preserve project state and resume AI-assisted development with verified Git commits. Official AI usage limits remain.", "url": "/en/dot-development-system/"},
+    },
     "proposal-studio": {
         "ru": {"name": "Proposal Studio", "status": "ДОСТУПНО", "summary": "Исследование, диагностика и сборка коммерческого предложения в одном процессе.", "url": "/proposal-studio/"},
         "en": {"name": "Proposal Studio", "status": "AVAILABLE", "summary": "Research, diagnosis and commercial proposal generation in one workflow.", "url": "/proposal-studio/"},

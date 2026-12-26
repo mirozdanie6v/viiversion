@@ -542,16 +542,17 @@ def badges(items):
 
 def case_card(lang, slug):
     c = CASES[slug][lang]
-    img=f"/assets/cases/{slug}.webp"
+    img=c.get("image", f"/assets/cases/{slug}.webp")
     case_href = "/cases/autoworld-georgia/" if slug == "autoworld-georgia" else loc(lang, "/cases/"+slug+"/")
     case_label = "View case (RU)" if slug == "autoworld-georgia" and lang == "en" else COPY[lang]["view_case"]
     if slug == "autoworld-georgia":
         img = "/assets/cases/autoworld-georgia.svg"
+    proof_label = ("Технический разбор" if lang == "ru" else "Technical walkthrough") if c.get("evidence_only") else COPY[lang]["view_demo"]
     return f'''<article class="card case-card">
       <div class="case-media"><img src="{img}" alt="{escape(c["name"])}" loading="lazy" onerror="this.parentElement.hidden=true"></div>
       <div class="case-top"><div><div class="kicker">{escape(c["industry"])}</div><h3>{escape(c["name"])}</h3></div><span class="status {c["status"]}">{escape(c["status_label"])}</span></div>
       <p>{escape(c["summary"])}</p>{badges(c["shows"])}
-      <div class="actions"><a class="btn btn-primary" href="{case_href}">{case_label}</a><a class="btn btn-secondary" href="{escape(c["demo"])}" target="_blank" rel="noopener">{COPY[lang]["view_demo"]}</a></div>
+      <div class="actions"><a class="btn btn-primary" href="{case_href}">{case_label}</a><a class="btn btn-secondary" href="{escape(c["demo"])}" target="_blank" rel="noopener">{proof_label}</a></div>
     </article>'''
 
 def product_card(lang, slug):
@@ -860,6 +861,17 @@ def case_page(lang,slug):
         from uniq_case import render_uniq_case
         return render_uniq_case(lang)
     c=COPY[lang]; d=CASES[slug][lang]
+    if slug in ("server-monitoring", "dot-development-system"):
+        if slug == "server-monitoring":
+            heading = "Что проверено" if lang=="ru" else "What was verified"
+            evidence = "22 декабря: 10/10 диагностических операций на подключённом сервере. 25 декабря: повторно получены ответы устройства о состоянии агента, сети и UserGate. Это точечные проверки только для чтения; массовая автоматизация заявок и административные изменения не заявлены как завершённые." if lang=="ru" else "22 December: 10/10 diagnostic operations on an enrolled server. 25 December: repeated device results for agent health, network inventory and UserGate status. These are point-in-time read-only checks; broad ticket automation and administrative changes are not claimed complete."
+            label = "Технический разбор" if lang=="ru" else "Technical walkthrough"
+        else:
+            heading = "Что проверено" if lang=="ru" else "What was verified"
+            evidence = "17 файлов комплекта v1.1.2; 14/14 офлайн-проверок, независимое восстановление состояния и сверка Git-коммита. Бесплатный воспроизводимый пример — 4/4. Официальные ограничения AI сохраняются; авторизация нового покупателя и фактическая платная выдача не подтверждены." if lang=="ru" else "Version 1.1.2 includes 17 files; 14/14 offline checks, independent state recovery and exact Git commit verification. The public reproducible example passed 4/4. Official AI usage limits remain; first-time buyer authorization and live paid delivery have not been verified."
+            label = "Бесплатный пример" if lang=="ru" else "Free example"
+        product = f'<a class="btn btn-primary" href="{escape(d["product"])}">{"Открыть продукт" if lang=="ru" else "Explore the product"} →</a>' if d.get("product") else ""
+        return hero(lang,d["status_label"],d["name"],d["summary"],"/cases/"+slug+"/",(c["cases"],"/cases/"))+f'<section class="section"><div class="wrap two-col"><div><h2>{heading}</h2><p>{escape(evidence)}</p>{badges(d["shows"])}<div class="actions">{product}<a class="btn btn-secondary" href="{escape(d["demo"])}" target="_blank" rel="noopener">{label} →</a></div></div><div class="case-media"><img src="{escape(d["image"])}" alt="{escape(d["name"])}" loading="lazy"></div></div></section>'
     return hero(lang,d["status_label"],f'{d["name"]} — {d["summary"]}',d["summary"],"/cases/"+slug+"/",(c["cases"],"/cases/"))+f'''<section class="section"><div class="wrap two-col"><div><div class="eyebrow">{c["product_use"]}</div><h2>{c["product_use"]}</h2>{badges(d["shows"])}<p style="margin-top:20px">{c["case_disclaimer"]}</p></div><div class="scope-box"><div class="eyebrow">{c["status"]}</div><h3><span class="status {d["status"]}">{escape(d["status_label"])}</span></h3><p>{escape(d["summary"])}</p><a class="btn btn-primary" href="{escape(d["demo"])}" target="_blank" rel="noopener">{c["view_demo"]} →</a></div></div></section><section class="section soft"><div class="wrap"><div class="section-head"><div><div class="eyebrow">{c["similar"]}</div><h2>{c["similar"]}</h2></div></div><a class="btn btn-primary" href="#contact" data-interest="{escape(d["name"])}" data-cta="case">{c["contact"]} →</a></div></section>'''
 
 def enterprise_page(lang):
