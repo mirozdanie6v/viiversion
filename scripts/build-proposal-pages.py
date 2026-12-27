@@ -112,6 +112,7 @@ for dot_name, dot_meta in dot_assets.items():
         assert dot_meta['price_usd'] == dot_price, f'DDS artwork price mismatch: {dot_name}'
     shutil.copyfile(dot_asset, dot_media / dot_name)
 shutil.copyfile(dot_source / 'product.css', PUBLIC / 'dot-development-system' / 'product.css')
+shutil.copyfile(dot_source / 'dds-analytics.js', PUBLIC / 'dot-development-system' / 'dds-analytics.js')
 for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-development-system')):
     dot_html = (dot_source / f'{dot_lang}.html').read_text(encoding='utf-8')
     assert dot_html.count('<!--VII_PRODUCT_LOGO-->') == 1
@@ -122,6 +123,8 @@ for dot_lang, dot_path in (('ru', 'dot-development-system'), ('en', 'en/dot-deve
     assert dot_html.count('id="dds20"') == 1
     assert dot_html.count('href="https://dds.viiversion.com/"') == 2
     assert 'href="mailto:info@viiversion.com?subject=DDS20"' not in dot_html
+    assert dot_html.count('<script defer src="/dot-development-system/dds-analytics.js"></script>') == 1
+    assert 'dashboard.viiversion.com/tracker.js' not in dot_html
     assert dot_html.count('href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1"') == 1
     dot_schema = re.findall(r'<script type="application/ld\+json">(.*?)</script>', dot_html, re.S)
     assert len(dot_schema) == 1
