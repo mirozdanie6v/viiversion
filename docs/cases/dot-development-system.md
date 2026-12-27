@@ -4,7 +4,7 @@
 
 [← All cases](README.md) · [Engineering portfolio](../../README.md)
 
-**[Open the new DDS web installer · 20 free developer licenses](https://dds.viiversion.com/)** · **[Try the free demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Open $10 checkout](https://nakopay.com/l/plink_p8xtib652l) · **[Apply for one of 20 free full licenses](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1)**
+**[Open the new DDS web installer · 20 free developer licenses](https://dds.viiversion.com/)** · **[Try the free demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Open $10 checkout](https://nakopay.com/l/plink_p8xtib652l) · **[Early-access details and feedback](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1)**
 
 ![15-second project recovery demonstration](https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif)
 
@@ -12,7 +12,7 @@
 
 ## New web installation experience — v1.2 early access
 
-[Open DDS](https://dds.viiversion.com/) and check live availability. The installer uses authorized GitHub OAuth, selects an isolated repository, creates an installation branch and verifies the actual commit and file contents. Connect GitHub in your own ChatGPT Dot to run a first task in the working branch. The license offer is account-bound and limited to twenty developers, with separate live counts for issued licenses and verified installations.
+[Open DDS](https://dds.viiversion.com/) and check live availability. The installer uses authorized GitHub OAuth, selects an isolated repository, creates an installation branch and verifies the actual commit and file contents. Connect GitHub in your own ChatGPT Dot to run a first task in the working branch. The license offer is account-bound and limited to twenty developers, with separate live counts for issued licenses and verified installations. Once the first 20 licenses are allocated, new buyers can purchase through the same installer for $10; NakoPay verifies the payment before activation on the signed-in GitHub account. [Public GitHub App](https://github.com/apps/viiversion-dds-installer) · [Product EN](https://viiversion.com/en/dot-development-system/) · [Product RU](https://viiversion.com/dot-development-system/).
 
 **Verified technical milestone:** in our own account, a real installer run wrote and independently read back 38/38 files, preserved main, completed an actual Dot task and recovered the recorded state without repeating the operation. The early-access external onboarding track is distinct from the existing v1.1.2 commercial download. No independent customer adoption count is claimed.
 
