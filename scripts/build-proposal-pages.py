@@ -147,3 +147,6 @@ for dot_url in dot_urls:
     assert dot_xml.count(dot_loc) == 1
 dot_sitemap.write_text(dot_xml, encoding='utf-8')
 print('PASS: standalone Dot Development System RU and EN pages generated.')
+
+# Yandex Webmaster ownership validation for the official VIIVERSION property.
+shutil.copyfile(ROOT / 'site_assets' / 'yandex_ab5ebb7350c4cc61.html', PUBLIC / 'yandex_ab5ebb7350c4cc61.html')
