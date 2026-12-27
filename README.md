@@ -24,6 +24,8 @@ Install our toolkit and work on projects in Dot much like you do in Codex and ad
 
 **New: the DDS web installation wizard.** [Open DDS](https://dds.viiversion.com/) — see the live **20 free developer license** offer, connect GitHub, choose an isolated private test project and follow the guided installation. Our verified owner pilot wrote 38/38 files into a separate branch, completed a real first Dot task and recovered the saved state without repeating the task. The web wizard is the v1.2 developer early-access track; the established v1.1.2 paid download remains available.
 
+After the first 20 free licenses, the installer offers a $10 NakoPay checkout with payment-verified GitHub account activation. [Public GitHub App](https://github.com/apps/viiversion-dds-installer) · [English product landing](https://viiversion.com/en/dot-development-system/) · [Russian landing](https://viiversion.com/dot-development-system/).
+
 **[Open the installer and check free licenses](https://dds.viiversion.com/)** · [Early-access information](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1) · **[Buy the full toolkit — $10 one-time](https://viiversion.com/en/dot-development-system/)**
 
 <a href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif" alt="Actual DDS recovery demonstration — 15 seconds" width="480"></a>
