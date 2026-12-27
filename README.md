@@ -22,7 +22,9 @@ We build specialized software that connects devices, data and business systems, 
 
 Install our toolkit and work on projects in Dot much like you do in Codex and advanced ChatGPT modes: write code, build websites, edit GitHub repositories, run tests and continue from verified changes. Dot retains its existing browser, image creation and other available tools, so you can also automate everyday tasks in the same chat. When Codex usage is interrupted, Dot can resume the project from the last verified checkpoint without starting over. The v1.1.2 kit includes setup instructions, project rules, task queue, saved state and verification tools; uses your own authorized accounts and their available usage.
 
-**20 full licenses free for developers.** We are offering the first 20 eligible developers the full Dot Development System v1.1.2 with installation instructions, at no cost. [Request a free license](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1) · **[Buy the full toolkit — $10 one-time](https://viiversion.com/en/dot-development-system/)**
+**New: the DDS web installation wizard.** [Open DDS](https://dds.viiversion.com/) — see the live **20 free developer license** offer, connect GitHub, choose an isolated private test project and follow the guided installation. Our verified owner pilot wrote 38/38 files into a separate branch, completed a real first Dot task and recovered the saved state without repeating the task. The web wizard is the v1.2 developer early-access track; the established v1.1.2 paid download remains available.
+
+**[Open the installer and check free licenses](https://dds.viiversion.com/)** · [Early-access information](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1) · **[Buy the full toolkit — $10 one-time](https://viiversion.com/en/dot-development-system/)**
 
 <a href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif" alt="Actual DDS recovery demonstration — 15 seconds" width="480"></a>
 
