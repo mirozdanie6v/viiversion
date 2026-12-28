@@ -501,6 +501,11 @@ def page(lang, title, desc, body, path="/", page_type="WebPage", interest=""):
     canonical = BASE + loc(lang, path)
     alt = BASE + alternate(lang, path)
     html_lang = "ru" if lang == "ru" else "en"
+    social_preview = ""
+    if path == "/cases/server-monitoring/":
+        social_image = BASE + "/assets/cases/server-monitoring-og.jpg"
+        social_alt = "Схема удалённой диагностики: подтверждены 10 из 10 операций только для чтения" if lang == "ru" else "Remote diagnostics workflow: ten of ten read-only diagnostic operations verified"
+        social_preview = f'\n      <meta property="og:image" content="{social_image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="{escape(social_alt)}"><meta name="twitter:image" content="{social_image}"><meta name="twitter:image:alt" content="{escape(social_alt)}">'
     return f'''<!doctype html><html lang="{html_lang}"><head>
       <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
       <title>{escape(title)}</title><meta name="description" content="{escape(desc)}">
@@ -511,7 +516,7 @@ def page(lang, title, desc, body, path="/", page_type="WebPage", interest=""):
       <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">
       <meta property="og:type" content="website"><meta property="og:url" content="{canonical}">
       <meta property="og:site_name" content="VIIVERSION">
-      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:card" content="summary_large_image">{social_preview}
       <link rel="stylesheet" href="/assets/viiversion.css">
       {structured_data(lang,title,path,page_type)}
     </head><body>{header(lang,path)}<main>{body}</main>{contact(lang,interest)}{footer(lang)}
@@ -870,8 +875,12 @@ def case_page(lang,slug):
             heading = "Что проверено" if lang=="ru" else "What was verified"
             evidence = "17 файлов комплекта v1.1.2; 14/14 офлайн-проверок, независимое восстановление состояния и сверка Git-коммита. Бесплатный воспроизводимый пример — 4/4. Официальные ограничения AI сохраняются; авторизация нового покупателя и фактическая платная выдача не подтверждены." if lang=="ru" else "Version 1.1.2 includes 17 files; 14/14 offline checks, independent state recovery and exact Git commit verification. The public reproducible example passed 4/4. Official AI usage limits remain; first-time buyer authorization and live paid delivery have not been verified."
             label = "Бесплатный пример" if lang=="ru" else "Free example"
+        verified_case = ""
+        if slug == "server-monitoring":
+            verified_label = "Подтверждённый кейс" if lang=="ru" else "Verified client case"
+            verified_case = f'<a class="btn btn-primary" href="https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md" target="_blank" rel="noopener">{verified_label} →</a>'
         product = f'<a class="btn btn-primary" href="{escape(d["product"])}">{"Открыть продукт" if lang=="ru" else "Explore the product"} →</a>' if d.get("product") else ""
-        return hero(lang,d["status_label"],d["name"],d["summary"],"/cases/"+slug+"/",(c["cases"],"/cases/"))+f'<section class="section"><div class="wrap two-col"><div><h2>{heading}</h2><p>{escape(evidence)}</p>{badges(d["shows"])}<div class="actions">{product}<a class="btn btn-secondary" href="{escape(d["demo"])}" target="_blank" rel="noopener">{label} →</a></div></div><div class="case-media"><img src="{escape(d["image"])}" alt="{escape(d["name"])}" loading="lazy"></div></div></section>'
+        return hero(lang,d["status_label"],d["name"],d["summary"],"/cases/"+slug+"/",(c["cases"],"/cases/"))+f'<section class="section"><div class="wrap two-col"><div><h2>{heading}</h2><p>{escape(evidence)}</p>{badges(d["shows"])}<div class="actions">{verified_case}{product}<a class="btn btn-secondary" href="{escape(d["demo"])}" target="_blank" rel="noopener">{label} →</a></div></div><div class="case-media"><img src="{escape(d["image"])}" alt="{escape(d["name"])}" loading="lazy"></div></div></section>'
     return hero(lang,d["status_label"],f'{d["name"]} — {d["summary"]}',d["summary"],"/cases/"+slug+"/",(c["cases"],"/cases/"))+f'''<section class="section"><div class="wrap two-col"><div><div class="eyebrow">{c["product_use"]}</div><h2>{c["product_use"]}</h2>{badges(d["shows"])}<p style="margin-top:20px">{c["case_disclaimer"]}</p></div><div class="scope-box"><div class="eyebrow">{c["status"]}</div><h3><span class="status {d["status"]}">{escape(d["status_label"])}</span></h3><p>{escape(d["summary"])}</p><a class="btn btn-primary" href="{escape(d["demo"])}" target="_blank" rel="noopener">{c["view_demo"]} →</a></div></div></section><section class="section soft"><div class="wrap"><div class="section-head"><div><div class="eyebrow">{c["similar"]}</div><h2>{c["similar"]}</h2></div></div><a class="btn btn-primary" href="#contact" data-interest="{escape(d["name"])}" data-cta="case">{c["contact"]} →</a></div></section>'''
 
 def enterprise_page(lang):
