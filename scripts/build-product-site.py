@@ -1047,6 +1047,7 @@ h1,h2,h3,.brand-word{font-family:Geologica,Onest,system-ui,sans-serif}
 .eyebrow,.kicker,.status{font-family:"JetBrains Mono",monospace;letter-spacing:.055em}
 .site-header{background:rgba(250,248,246,.96);border-color:var(--line)}
 .hero,.page-hero{background:#130E0C;color:#FAF8F6}
+.page-hero h1{color:inherit}
 .hero p,.page-hero p{color:#BBAEA6}
 .hero .eyebrow,.page-hero .eyebrow,.hero .text-link,.page-hero .text-link{color:#80C5FF}
 .page-hero .breadcrumb,.page-hero .breadcrumb a{color:#BBAEA6}
