@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "public_summary",
+  "as_of": "2026-12-30",
+  "scope": "Sanitized internal engineering snapshot; public CI is independently readable; proprietary evidence needs authorized repository access.",
+  "metrics": {
+    "commit_status_scan": 120,
+    "dot_reports": 36,
+    "dot_report_outcomes": {
+      "failure": 1,
+      "success": 35
+    },
+    "test_executions": {
+      "passed": 1122,
+      "total": 1124
+    },
+    "workflow_window": {
+      "start": "2026-12-21T18:54:17Z",
+      "end": "2026-12-23T12:12:32Z",
+      "runs": 267,
+      "outcomes": {
+        "failure": 19,
+        "success": 248
+      },
+      "unique_shas": 96
+    },
+    "queue_workflow_subset": {
+      "runs": 109,
+      "outcomes": {
+        "success": 109
+      },
+      "unique_shas": 50
+    },
+    "queue_records": {
+      "repositories": 4,
+      "done": 14,
+      "total": 37
+    },
+    "repository_count": 5
+  },
+  "public_runs": [
+    {
+      "repository": "mirozdanie6v/viiversion-ai-coding-recovery-challenge",
+      "id": 52005017282,
+      "sha": "b574362446ebf54fcceea0f6fd42ee5d769a08e5",
+      "conclusion": "success"
+    }
+  ]
+}

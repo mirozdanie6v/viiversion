@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc">
+<title id="title">DDS engineering evidence snapshot</title><desc id="desc">Three distinct metrics: Dot CI reports 35 of 36, repeated test executions 1122 of 1124, native workflow runs 248 of 267. Different denominators.</desc>
+<rect width="1000" height="440" rx="24" fill="#101827"/>
+<text x="48" y="48" font-family="Arial,sans-serif" font-size="20" font-weight="bold" letter-spacing="2" fill="#93c5fd">VIIVERSION / DDS</text>
+<text x="48" y="93" font-family="Arial,sans-serif" font-size="33" font-weight="bold" fill="#f1f5f9">Verified engineering activity</text>
+<text x="48" y="122" font-family="Arial,sans-serif" font-size="16" fill="#cbd5e1">Anonymized internal snapshot · 30 DEC 2026 · distinct denominators</text>
+<text x="48" y="171" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#dbeafe">DOT CI REPORTS</text>
+<text x="952" y="171" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#f8fafc" text-anchor="end">35/36 · 97.22%</text>
+<rect x="48" y="185" width="904" height="14" rx="7" fill="#b45309"/>
+<rect x="48" y="185" width="878.89" height="14" rx="7" fill="#93c5fd"/>
+<text x="48" y="251" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#dbeafe">TEST EXECUTIONS</text>
+<text x="952" y="251" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#f8fafc" text-anchor="end">1,122/1,124 · 99.82%</text>
+<rect x="48" y="265" width="904" height="14" rx="7" fill="#b45309"/>
+<rect x="48" y="265" width="902.39" height="14" rx="7" fill="#93c5fd"/>
+<text x="48" y="331" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#dbeafe">NATIVE WORKFLOW RUNS</text>
+<text x="952" y="331" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#f8fafc" text-anchor="end">248/267 · 92.88%</text>
+<rect x="48" y="345" width="904" height="14" rx="7" fill="#b45309"/>
+<rect x="48" y="345" width="839.67" height="14" rx="7" fill="#93c5fd"/>
+<text x="48" y="415" font-family="Arial,sans-serif" font-size="15" fill="#cbd5e1">Blue = successful · amber = unsuccessful · test executions include repeated runs.</text>
+</svg>

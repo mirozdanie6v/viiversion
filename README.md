@@ -18,6 +18,8 @@ We build specialized software that connects devices, data and business systems, 
 
 ### 1. Dot Development System — Upgrade Dot into a Development & Automation Workspace
 
+**[Engineering Evidence Report — observed DDS execution across real projects](docs/cases/dds-evidence/README.md).** An anonymized audit of client infrastructure records found 35/36 successful Dot CI reports, 1,122/1,124 successful regression test executions across revisions, and 248/267 successful native workflows in a defined branch window. Separate recorded task queues and evidence boundaries are documented in the report, with a read-only verifier.
+
 **Development workflow toolkit** · GitHub + Dot · $10 one-time purchase
 
 Install our toolkit and work on projects in Dot much like you do in Codex and advanced ChatGPT modes: write code, build websites, edit GitHub repositories, run tests and continue from verified changes. Dot retains its existing browser, image creation and other available tools, so you can also automate everyday tasks in the same chat. When Codex usage is interrupted, Dot can resume the project from the last verified checkpoint without starting over. The v1.1.2 kit includes setup instructions, project rules, task queue, saved state and verification tools; uses your own authorized accounts and their available usage.

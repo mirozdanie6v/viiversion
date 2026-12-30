@@ -2,7 +2,9 @@
 
 **Our own development system for ChatGPT Dot, for parallel engineering and automation workflows.** · Git-backed development · One-time commercial license
 
-[← All cases](README.md) · [Engineering portfolio](../../README.md)
+[← All cases](README.md) · [Engineering portfolio](../../README.md) · **[Engineering Evidence Report — measured real-project use](dds-evidence/README.md)**
+
+**Applied engineering evidence (30 Dec 2026):** 36 explicit Dot CI reports on client-infrastructure revisions (35 passed); 1,122/1,124 successful test executions across repeated regression runs. The full anonymized report separates observed failures, native CI and project queue records, includes verification code, and links to publicly reproducible evidence.
 
 **[Open the new DDS web installer · 20 free developer licenses](https://dds.viiversion.com/)** · **[Try the free demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)** · **[Get the full toolkit — $10](https://viiversion.com/en/dot-development-system/)** · [Open $10 checkout](https://nakopay.com/l/plink_p8xtib652l) · **[Early-access details and feedback](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1)**
 
